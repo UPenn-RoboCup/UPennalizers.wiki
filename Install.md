@@ -1,0 +1,1 @@
+This page contains instructions on how to install the program. Both on a personal computer for development or simulation and on all supported robot platforms.
