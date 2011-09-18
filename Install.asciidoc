@@ -8,9 +8,14 @@ First install the third party packages:
 
     sudo apt-get install build-essential liblua5.1-0-dev swig
 
+Then check out the git repository:
+
+    git clone https://github.com/UPenn-RoboCup/UPennalizers.git
+
 
 === Webots Simulator
 
-Download and install the http://www.cyberbotics.com/download[Webots Simulator].
-
-*NOTE:* If you choose to install Webots from the tar ball then you should install the Webots directory to +/usr/local/+ (alternatively you can just create a link, +webots+, in your +/usr/local/+ directory to wherever you decided to install Webots).
+.Webots Simulator
+. Download and install the http://www.cyberbotics.com/download[Webots Simulator].
+  - *NOTE:* If you choose to install Webots from the tar ball then you should install the Webots directory to +/usr/local/+ (alternatively you can just create a link, +webots+, in your +/usr/local/+ directory to wherever you decided to install Webots).
+. test2
