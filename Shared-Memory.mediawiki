@@ -1,4 +1,4 @@
-== Shared Memory Interface
+== Shared Memory Interface ==
 
 Luar is a multi-process architecture in that there are multiple processes running simultaneously and at different frequencies. Luar is composed of two main processes: a Motion process and a Cognitive process. The Motion process runs at about 100 updates a second (~100Hz) and the Cognitive process runs at about 30 updates a second (~30Hz). 
 
