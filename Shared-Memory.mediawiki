@@ -100,8 +100,8 @@ Testing the Test Comminication Manager:
 
 We can test the new tcm.lua module interactively Lua. First, make the tcm.lua file as shown above and open two terminals with an instance of Lua. Each line is a step in time.
 {| cellspacing="0" border="1"
-!style="width:50%"|Terminal 1
-!style="width:50%"|Terminal 2
+!style="width:10%"|Terminal 1
+!style="width:10%"|Terminal 2
 |-
 |
 <pre>
