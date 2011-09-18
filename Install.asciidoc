@@ -2,7 +2,7 @@ This page contains instructions on how to install the program.
 
 These instructions will go over how to setup a personal computer for development or simulation and on all supported robot platforms.
 
-### Personal Computer
+###Personal Computer
 
 First install the third party packages:
 
