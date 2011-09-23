@@ -30,4 +30,5 @@ There are two functions in util.lua that can be used to transform poses between 
 
 **util.pose_relative(pGlobal, pose)** - transform the pose _pGlobal_ into the frame defined by _pose_
 
+both of these functions use the vector form of a pose `{x, y, a}`
 
