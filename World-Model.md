@@ -43,32 +43,30 @@ Each robot calculates the position of the ball in its local robot frame. The cur
 
 First, get the ball location:
 
-`
-> ball = wcm.get_ball();
-> util.ptable(ball);
-y	-0.025673485446293
-x	0.91375672453896
-t	29.48
-vx	0
-vy	0
-`
+    > ball = wcm.get_ball();
+    > util.ptable(ball);
+    y	    -0.025673485446293
+    x	    0.91375672453896
+    t	    29.48 
+    vx	    0
+    vy	    0
+
 
 and the pose of the robot:
 
-`
-> robotPose = wcm.get_pose()
-> util.ptable(robotPose);
-y	-0.37558883234059
-x	-1.5945999399009
-a	-2.6230558191345
-`
+    > robotPose = wcm.get_pose()
+    > util.ptable(robotPose);
+    y	    -0.37558883234059
+    x	    -1.5945999399009
+    a	    -2.6230558191345
+
 
 The robot pose is relative to the world frame and the ball position is relative to the robot frame, so we can get the position of the ball in the world frame as follows:
 
-`
-> ballGlobal = util.pose_global({ball.x, ball.y, 0}, {robotPose.x, robotPose.y, robotPose.a});
-> print(ballGlobal)
-{-2.40096, -0.806157, -2.62306}
-`
+
+    > ballGlobal = util.pose_global({ball.x, ball.y, 0}, {robotPose.x, robotPose.y, robotPose.a});
+    > print(ballGlobal)
+    {-2.40096, -0.806157, -2.62306}
+
 
 **NOTE:** the ball is symmetric so its orientation is not defined. Here we are just using an angle of 0 for the orientation in the robot frame. The orientation in the world frame is not informative.
