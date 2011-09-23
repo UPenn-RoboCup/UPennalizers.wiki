@@ -32,3 +32,12 @@ There are two functions in util.lua that can be used to transform poses between 
 
 both of these functions use the vector form of a pose `{x, y, a}`
 
+## Example Usage
+
+The following are some example cases of how to transform data from one frame to another.
+
+# Ball
+
+Each robot calculates the position of the ball in its local robot frame. These
+
+**NOTE:** the ball is symmetric so its orientation is not defined. Here we are just using an angle of 0.
