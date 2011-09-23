@@ -69,4 +69,36 @@ The robot pose is relative to the world frame and the ball position is relative 
     {-2.40096, -0.806157, -2.62306}
 
 
-**NOTE:** the ball is symmetric so its orientation is not defined. Here we are just using an angle of 0 for the orientation in the robot frame. The orientation in the world frame is not informative.
+**NOTE:** The ball is symmetric so its orientation is not defined. Here we are just using an angle of 0 for the orientation in the robot frame. The orientation in the world frame is not informative.
+
+### Goal
+
+The goal positions are known and their position is fixed in the world frame. It is usually needed to get these positions relative to the robot frame. This example will go through the process of determining the angle of the attacking goal (useful in deciding if you should shoot the ball or not).
+
+First, get the pose of the goal:
+
+    > goalPose = wcm.get_goal_attack();
+    > print(goalPose);
+    {-3, 0, 0}
+
+and the robot's pose:
+
+    > robotPose = wcm.get_pose()
+    > util.ptable(robotPose);
+    y	    -0.37558883234059
+    x	    -1.5945999399009
+    a	    -2.6230558191345
+
+Now transform the goal pose into the robot's frame:
+
+    > goalRelative = util.pose_relative(goalPose, {robotPose.x, robotPose.y, robotPose.a})
+    > print(goalRelative)
+    {1.03451, -1.02275, 2.62306}
+
+Compute the angle of the goal relative to the robot:
+
+    > angleToGoal = math.atan2(goalRelative[2], goalRelative[1])
+    > print(angleToGoal*180.0/math.pi)
+    -44.672423493843
+
+Here the attacking goal is -45 deg from the robot.
