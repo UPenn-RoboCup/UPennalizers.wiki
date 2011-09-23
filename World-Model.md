@@ -34,10 +34,18 @@ both of these functions use the vector form of a pose `{x, y, a}`
 
 ## Example Usage
 
-The following are some example cases of how to transform data from one frame to another.
+The following are some example cases of how to transform data from one frame to another. All the values in the example are taken at the same time as the figure of the field above.
 
-# Ball
+### Ball
 
-Each robot calculates the position of the ball in its local robot frame. These
+Each robot calculates the position of the ball in its local robot frame. The current ball location is stored in shared memory.
+
+First, get the ball location:
+`
+> ball = wcm.get_ball_xy();
+> util.ptable(ball);
+1	0.91375672453896
+2	-0.025673485446293
+`
 
 **NOTE:** the ball is symmetric so its orientation is not defined. Here we are just using an angle of 0.
