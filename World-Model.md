@@ -22,5 +22,12 @@ The world frame is the global frame and is fixed to the center of the field. The
 
 There is also a robot frame attached to each robot. These frames are defined such that the origin is at the center of the robot with the x-axis forward and the y-axis to the left.
 
+## Transforming Data
+
+There are two functions in util.lua that can be used to transform poses between frames.
+
+**util.pose_global(pRelative, pose)** - transform the pose _pose_ in the _pRelative_ frame to the global frame
+
+**util.pose_relative(pGlobal, pose)** - transform the pose _pGlobal_ into the frame defined by _pose_
 
 
