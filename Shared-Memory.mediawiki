@@ -52,28 +52,28 @@ The following is how to setup an example Communication Manager we will call Test
 
 tcm.lua:
 
-  module(..., package.seeall);
+    module(..., package.seeall);
   
-  require('util');
-  require('vector');
+    require('util');
+    require('vector');
   
-  -- shared properties
-  shared = {};
-  shsize = {};
+    -- shared properties
+    shared = {};
+    shsize = {};
   
-  shared.segment1 = {};
-  shared.segment1.number_a = vector.zeros(1); -- vector of size 1 indicates a number
-  shared.segment1.vector_b = vector.zeros(3); -- vector of size > 1 indicates an array
-  shared.segment1.string_c = ' '; -- any string indicates a string (the actual value here is ignored when creating the block)
+    shared.segment1 = {};
+    shared.segment1.number_a = vector.zeros(1); -- vector of size 1 indicates a number
+    shared.segment1.vector_b = vector.zeros(3); -- vector of size > 1 indicates an array
+    shared.segment1.string_c = ' '; -- any string indicates a string (the actual value here is ignored when creating the block)
   
-  shared.segment2 = {};
-  shared.segment2.number_a = vector.zeros(1); -- vector of size 1 indicates a number
+    shared.segment2 = {};
+    shared.segment2.number_a = vector.zeros(1); -- vector of size 1 indicates a number
   
-  -- indicate segment size for segment2
-  shsize.segment2 = 2^12; -- bytes
+    -- indicate segment size for segment2
+    shsize.segment2 = 2^12; -- bytes
   
-  -- initialize shared memory segments/variables and create accessors/setters
-  util.init_shm_segment(getfenv(), _NAME, shared, shsize);
+    -- initialize shared memory segments/variables and create accessors/setters
+    util.init_shm_segment(getfenv(), _NAME, shared, shsize);
 
 This Communication Manager will have two shared memory segments indicated by the 'segment1' and 'segment2' fields in the table shared.
 The actual segment names for these will be 'tcmSegment1' and 'tcmSegment2' respectively and 'tcmSegment2' will have a total size of 2^12 bytes.
