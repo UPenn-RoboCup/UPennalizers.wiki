@@ -104,6 +104,7 @@ We can test the new tcm.lua module interactively Lua. First, make the tcm.lua fi
 !style="width:50%"|Terminal 2
 |-
 |
+
 <pre>
 > dofile('init.lua');
 > require('tcm')
