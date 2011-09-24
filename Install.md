@@ -1,4 +1,4 @@
-This page contains instructions on how to install the program. These instructions will go over how to setup a personal computer for development or simulation and on all supported robot platforms.
+This page contains instructions on how to install the program. These instructions will go over how to setup a personal computer for development or simulation.
 
 ### Personal Computer
 
@@ -27,3 +27,4 @@ Set the team to the WebotsController:
 
 ### Nao Robot
 
+If you are going to be using the code on the Nao robots you will need to [download the sdk](http://users.aldebaran-robotics.com/index.php?option=com_content&view=article&id=5&Itemid=17) provided by Aldebaran.
