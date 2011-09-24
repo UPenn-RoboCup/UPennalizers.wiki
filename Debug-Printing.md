@@ -1,5 +1,5 @@
-<h3>Calling standard lua print functions from within Debug,</h3>
-The Debug module provides a cleaner way of printing debug statements. The Debug module overwrites the standard lua print function, but it does store a reference to the original function in a variable called 'luaprint'. If you wish to call the original print function from within the Debug module, you must instead call 'luaprint'.
+<h3>Calling standard Lua print functions from within Debug</h3>
+The Debug module provides a cleaner way of printing debug statements. The Debug module overwrites the standard Lua print function, but it does store a reference to the original function in a variable called 'luaprint'. If you wish to call the original print function from within the Debug module, you must instead call 'luaprint'.
 
 The 'printf' command has also been overwritten. This functions in the same manner as the original 'printf', except that it, like the original `Debug.print` function, now accepts a debug level as its first argument.
 
@@ -33,7 +33,7 @@ Inside ./Player/Vision/detectBall.lua:
     Debug.vprint(1,1,'BALL DETECTED');
     ...
 
-Running lua on the robot:
+Running Lua on the robot:
 
     > dofile('init.lua')
     > require('Debug')
