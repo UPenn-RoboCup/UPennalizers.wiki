@@ -6,9 +6,9 @@ Table of Contents:
   * [[Walk Engine]]
   * [[Localization]]
 * Implementation/Code Reference
-  * Shared Memory
-  * World Model
-  * Debug Printing
+  * [[Shared Memory]]
+  * [[World Model]]
+  * [[Debug Printing]]
 * Misc.
   * [[Useful Links]]
 
