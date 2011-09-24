@@ -52,6 +52,7 @@ The following is how to setup an example Communication Manager we will call Test
 
 tcm.lua:
 
+<pre>
     module(..., package.seeall);
   
     require('util');
@@ -74,6 +75,7 @@ tcm.lua:
   
     -- initialize shared memory segments/variables and create accessors/setters
     util.init_shm_segment(getfenv(), _NAME, shared, shsize);
+</pre>
 
 This Communication Manager will have two shared memory segments indicated by the 'segment1' and 'segment2' fields in the table shared.
 The actual segment names for these will be 'tcmSegment1' and 'tcmSegment2' respectively and 'tcmSegment2' will have a total size of 2^12 bytes.
