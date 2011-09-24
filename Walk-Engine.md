@@ -1,4 +1,4 @@
-<h3>Locomotion</h3>
+## Overview
 
 A dynamic walk engine is responsible for the locomotion of the robot. This walk engine utilizes a ZMP controller to maintain static stability throughout a step.
 
