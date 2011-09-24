@@ -54,10 +54,10 @@ tcm.lua:
 
 <pre>
     module(..., package.seeall);
-  
+    
     require('util');
     require('vector');
-  
+    
     -- shared properties
     shared = {};
     shsize = {};
