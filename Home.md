@@ -1,4 +1,4 @@
-Table of Contents:
+**Table of Contents:**
 
 * Setup
   * [[Install the Project | Install]]
