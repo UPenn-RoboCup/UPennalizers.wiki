@@ -27,4 +27,4 @@ Set the team to the WebotsController:
 
 ### Nao Robot
 
-If you are going to be using the code on the Nao robots you will need to [download the sdk](http://users.aldebaran-robotics.com/) provided by Aldebaran. Version 1.10 is the last tested and verified working NaoQi release we use.
+If you are going to be using the code on the Nao robots you will need to [download the NaoQi SDK and Cross-Compilation Toolchain](http://users.aldebaran-robotics.com/) provided by Aldebaran. Version 1.10 is the last tested and verified working NaoQi release we use.
