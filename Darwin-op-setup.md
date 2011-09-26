@@ -153,7 +153,7 @@ _While the following steps can be done on the robot directly, it may be easier t
         sudo apt-get install build-essential wget subversion cmake swig libreadline6-dev g++ lua5.1  
 		
 
-**Downloading and Installing the Boost Libraries  **
+**Downloading and Installing the Boost Libraries**
 
 1. Download the latest version of boost from www.boost.org.  
 
