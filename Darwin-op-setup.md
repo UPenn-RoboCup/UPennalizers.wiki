@@ -14,7 +14,7 @@
 
 7. Restart robot.  
 
-8. Install Ubuntu 10.10 following on-screen prompts. Make the username and password something easy to remember, if you are     working in a large group.  We suggest ‘darwin’ as a username for each robot.  Be sure you name each robot’s computer something different though, if you plan to network them together.  
+8. Install Ubuntu 10.10 following on-screen prompts. Make the username and password something easy to remember, if you are working in a large group.  We suggest ‘darwin’ as a username for each robot.  Be sure you name each robot’s computer something different though, if you plan to network them together.  
 
 9. Restart robot.  
 
@@ -120,6 +120,7 @@
         sudo nano xorg.conf  
 		
 6. Type the following into the xorg.conf file:  
+
         Section "Monitor"  
           Identifier   "Monitor0"  
           HorizSync    31-81  
