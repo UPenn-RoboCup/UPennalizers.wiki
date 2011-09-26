@@ -1,19 +1,34 @@
 Installing Ubuntu 10.10 on Darwin OP
-1 Go to http://www.ubuntu.com/download/ubuntu/download and download Ubuntu version 10.10.  
-2 Create a USB stick out of the downloaded .iso file--follow the directions provided on the website.  
-3 Connect keyboard, mouse, and monitor to darwin OP.  
-4 Put USB boot stick into the darwin OP.  
-5 Turn on robot.  
-6 While booting, press F2 to enter BIOS menu, then select the “boot” menu, and move ‘USB key’ to the top of the menu.  
-7 Restart robot.  
-8 Install Ubuntu 10.10 following on-screen prompts. Make the username and password something easy to remember, if you are     working in a large group.  We suggest ‘darwin’ as a username for each robot.  Be sure you name each robot’s computer something different though, if you plan to network them together.  
-9 Restart robot.  
-10 While booting, press F2 to enter BIOS menu, then select the “boot” menu, and move “USB HDD” to the top of the menu. You may now remove the USB key with the Ubuntu distribution from the robot.
-Boot into robot. If asked, select the top option to load main Ubuntu partition.  
-11 To save some space on the robot’s hard drive, go to Applications-->Ubuntu Software Center-->Installed Software and remove each instance of an openoffice application.  
-12 To accomplish this faster, run ‘sudo apt-get remove openoffice.org-common’ in a terminal.  
-13 Now we must make sure the robot can log in automatically.  Go to System-->Administration-->Users and Groups.  Click ‘change’ next to the ‘Password’ option and check the ‘Don’t ask for password on login’ box. Go to System-->Administration-->Login Screen.  Click ‘unlock’.  Uncheck ‘Play Login Sound’ and select the ‘log in as <username>’ option.  Click ‘close’.  
-14 To disable the startup sound, go to System-->Preferences-->Startup Applications.  Uncheck GNOME Login Sound.  
+
+1) Go to http://www.ubuntu.com/download/ubuntu/download and download Ubuntu version 10.10.  
+
+2) Create a USB stick out of the downloaded .iso file--follow the directions provided on the website.  
+
+3) Connect keyboard, mouse, and monitor to darwin OP.  
+
+4) Put USB boot stick into the darwin OP.  
+
+5) Turn on robot.  
+
+6) While booting, press F2 to enter BIOS menu, then select the “boot” menu, and move ‘USB key’ to the top of the menu.  
+
+7) Restart robot.  
+
+8) Install Ubuntu 10.10 following on-screen prompts. Make the username and password something easy to remember, if you are     working in a large group.  We suggest ‘darwin’ as a username for each robot.  Be sure you name each robot’s computer something different though, if you plan to network them together.  
+
+9) Restart robot.  
+
+10) While booting, press F2 to enter BIOS menu, then select the “boot” menu, and move “USB HDD” to the top of the menu. You may now remove the USB key with the Ubuntu distribution from the robot.
+
+11) Boot into robot. If asked, select the top option to load main Ubuntu partition.  
+
+12) To save some space on the robot’s hard drive, go to Applications-->Ubuntu Software Center-->Installed Software and remove each instance of an openoffice application.  
+
+13) To accomplish this faster, run ‘sudo apt-get remove openoffice.org-common’ in a terminal.  
+
+14) Now we must make sure the robot can log in automatically.  Go to System-->Administration-->Users and Groups.  Click ‘change’ next to the ‘Password’ option and check the ‘Don’t ask for password on login’ box. Go to System-->Administration-->Login Screen.  Click ‘unlock’.  Uncheck ‘Play Login Sound’ and select the ‘log in as <username>’ option.  Click ‘close’.  
+
+15) To disable the startup sound, go to System-->Preferences-->Startup Applications.  Uncheck GNOME Login Sound.  
 
 
 Changing Darwin’s IP and setting up Secure Shell
