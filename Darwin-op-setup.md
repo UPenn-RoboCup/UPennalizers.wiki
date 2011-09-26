@@ -29,8 +29,8 @@ Installing Ubuntu 10.10 on Darwin OP
 14) Now we must make sure the robot can log in automatically.  Go to System-->Administration-->Users and Groups.  Click ‘change’ next to the ‘Password’ option and check the ‘Don’t ask for password on login’ box. Go to System-->Administration-->Login Screen.  Click ‘unlock’.  Uncheck ‘Play Login Sound’ and select the ‘log in as <username>’ option.  Click ‘close’.  
 
 15) To disable the startup sound, go to System-->Preferences-->Startup Applications.  Uncheck GNOME Login Sound.  
-  
-  
+                     
+                
 Changing Darwin’s IP and setting up Secure Shell  
 
 1) Go to System-->Preferences-->Network Connections.  
