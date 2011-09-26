@@ -2,6 +2,7 @@
 
 * Setup
   * [[Install the Project | Install]]
+  * [[Setup DARwIn OP | Darwin OP Setup]]
 * Approach Overview
   * [[Walk Engine]]
   * [[Localization]]
