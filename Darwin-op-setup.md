@@ -1,5 +1,5 @@
 Installing Ubuntu 10.10 on Darwin OP
-
+<br><br>
 1) Go to http://www.ubuntu.com/download/ubuntu/download and download Ubuntu version 10.10.  
 
 2) Create a USB stick out of the downloaded .iso file--follow the directions provided on the website.  
