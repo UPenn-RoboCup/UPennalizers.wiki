@@ -29,45 +29,69 @@ Installing Ubuntu 10.10 on Darwin OP
 14) Now we must make sure the robot can log in automatically.  Go to System-->Administration-->Users and Groups.  Click ‘change’ next to the ‘Password’ option and check the ‘Don’t ask for password on login’ box. Go to System-->Administration-->Login Screen.  Click ‘unlock’.  Uncheck ‘Play Login Sound’ and select the ‘log in as <username>’ option.  Click ‘close’.  
 
 15) To disable the startup sound, go to System-->Preferences-->Startup Applications.  Uncheck GNOME Login Sound.  
+  
+  
+Changing Darwin’s IP and setting up Secure Shell  
 
-
-Changing Darwin’s IP and setting up Secure Shell
 1) Go to System-->Preferences-->Network Connections.  
+
 2) Edit Auto eth0.  
+
 3) Rename Auto eth0 to ‘eth0 dhcp’ and uncheck the ‘connect automatically’ box.  
+
 4) Add a new wired connection called ‘auto darwinop’.  
+
 5) Check the ‘Connect Automatically’ check box if it is not selected already.  
+
 6) Move to the IPv4 settings tab and add a new address. Use ‘Manual” as the connection method.  
+
 7) Use 192.168.123.1 as your address, 255.255.255.0 as the netmask and 0.0.0.0 as the gateway (or your own settings, if you prefer).  
+
 8) Enable internet access on your Darwin OP.  This can be done by connecting to the internet wirelessly or through an ethernet cable. We recommend wireless if possible.  
+
 9) Open up a terminal and type ‘sudo apt-get install openssh-server’. Agree to install the package.  
+
 10) After everything has been downloaded and installed, you have completed the setup of IP and Secure shell.  
-
-
+  
+  
 Connecting to the robot via SSH using Ubuntu on Main Machine  
+
 1) Run an ethernet cable from the robot to your main machine.  
+
 2) Boot into Ubuntu on your main machine.  
+
 3) After boot, launch a terminal.  If you are using a version of Ubuntu which is 10.04 or later, do this using the key combination ctrl+alt+t.  
-4) Set your IP to be consistent with the IP you set for the robot.  If you used the IP suggested here, set it to 192.168.123.10.  
-        sudo ifconfig eth0 192.168.123.10
-5) To ssh into the robot, use an ssh command from your terminal.  If you used the IP suggested above, connect to darwin@192.168.123.1  
-        ssh darwin@192.168.123.1
-Congratulations; you are in the robot!
 
+4) Set your IP to be consistent with the IP you set for the robot.  If you used the IP suggested here, set it to 192.168.123.10.
+        sudo ifconfig eth0 192.168.123.10  
 
-Connecting to the robot via VNC using Ubuntu on Main Machine
-1) Open the System->Preferences->Remote Desktop
+5) To ssh into the robot, use an ssh command from your terminal.  If you used the IP suggested above, connect to darwin@192.168.123.1
+        ssh darwin@192.168.123.1  
+
+6) Congratulations; you are in the robot!
+  
+  
+Connecting to the robot via VNC using Ubuntu on Main Machine  
+
+1) Open the System->Preferences->Remote Desktop  
+
 2) Set the following: 
         “Allow other users to view your desktop”
         “Allow other users to control your desktop”
         “Require the user to enter this password: “ + password
-        “Configure network automatically to accept connections”
-3) Unset the others
-4) Now, to ensure that the keyring message never pops up again, do the following:
-5) In a terminal, type ‘rm ~/.gnome2/keyrings/login.keyring’
-6) Reboot
-7) Enter the “System->Preferences->Remote Desktop” dialog
-8) Start entering the password again
+        “Configure network automatically to accept connections”  
+
+3) Unset the others  
+
+4) Now, to ensure that the keyring message never pops up again, do the following:  
+
+        1) In a terminal, type ‘rm ~/.gnome2/keyrings/login.keyring’  
+
+        2) Reboot  
+
+        3) Enter the “System->Preferences->Remote Desktop” dialog  
+
+        4) Start entering the password again
 9) In the pop up window for the keyring password set, use a blank password, and accept the resulting “unsafe storage” message
 10) Contune typing your pasword, and close the Remote Desktop dialog.
 11) Reboot
