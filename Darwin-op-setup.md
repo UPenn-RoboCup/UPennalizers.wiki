@@ -63,11 +63,11 @@
 3. After boot, launch a terminal.  If you are using a version of Ubuntu which is 10.04 or later, do this using the key combination ctrl+alt+t.  
 
 4. Set your IP to be consistent with the IP you set for the robot.  If you used the IP suggested here, set it to 192.168.123.10.  
-        sudo ifconfig eth0 192.168.123.10  
+        `sudo ifconfig eth0 192.168.123.10`  
 		
 
 5. To ssh into the robot, use an ssh command from your terminal.  If you used the IP suggested above, connect to darwin@192.168.123.1  
-        ssh darwin@192.168.123.1  
+        `ssh darwin@192.168.123.1`  
 
 6. Congratulations; you are in the robot!  
   
@@ -104,20 +104,20 @@
 **Starting the Robot Without a Monitor Attached**  
 
 1. Open a terminal and navigate to /etc/default/.  
-        cd /etc/default  
+        `cd /etc/default`  
 		
 2. Edit grub.  Make sure you give yourself root permissions to do so.  
-        sudo nano grub  
+        `sudo nano grub`  
 		
 3. Change GRUB_CMDLINE_LINUX_DEFAULT=”quiet splash” to GRUB_CMDLINE_LINUX_DEFAULT=”quiet splash nomodeset”.  Save and exit the editor.  
-        ctrl-o then enter  
-        ctrl-x  
+        `ctrl-o then enter`  
+        `ctrl-x`  
 		
 4. Run update-grub  
-        sudo update-grub  
+        `sudo update-grub`  
 5. Create an xorg.conf file to handle the case of there not being a monitor.  Place this file in /etc/X11  
-        cd /etc/X11  
-        sudo nano xorg.conf  
+        `cd /etc/X11`  
+        `sudo nano xorg.conf`  
 		
 6. Type the following into the xorg.conf file:  
 
@@ -137,6 +137,7 @@
           Device     "Card0"  
           Monitor    "Monitor0"  
         EndSection  
+
 7.Reboot the robot.  
 
 
@@ -151,7 +152,7 @@ _While the following steps can be done on the robot directly, it may be easier t
 **Install Packages and Dependencies**  
   
 1. On the robot, run the following line in a terminal to install necessary dependencies on the robot.  
-        sudo apt-get install build-essential wget subversion cmake swig libreadline6-dev g++ lua5.1  
+        `sudo apt-get install build-essential wget subversion cmake swig libreadline6-dev g++ lua5.1`  
 		
 
 **Downloading and Installing the Boost Libraries**
@@ -159,41 +160,41 @@ _While the following steps can be done on the robot directly, it may be easier t
 1. Download the latest version of boost from www.boost.org.  
 
 2. Copy the archive onto the robot.  
+        `scp boost_1_47_0.tar.gz darwin@192.168.123.1:~/Desktop/`  
 
-3. scp boost_1_47_0.tar.gz darwin@192.168.123.1:~/Desktop/  
+3. Make sure you are in the correct directory of the Darwin (the Desktop)  
+        `cd ~/Desktop`  
+		
+4. Extract boost on the darwin.  
+        `tar -xvf boost_1_47_0.tar.gz`   
+		
+5. Move the boost folder to the /usr/local/ directory  
+        `sudo mv boost_1_47_0 /usr/local/`  
+		
+6. Change to the /usr/local/include directory and make a sym link to the boost files.  
+        `cd /usr/local/include`  
+        `sudo ln -s /usr/local/boost_1_47_0/boost boost`  
 
-4. Make sure you are in the correct directory of the Darwin (the Desktop)  
-        cd ~/Desktop  
-		
-5. Extract boost on the darwin.  
-        tar -xvf boost_1_47_0.tar.gz   
-		
-6. Move the boost folder to the /usr/local/ directory  
-        sudo mv boost_1_47_0 /usr/local/  
-		
-7. Change to the /usr/local/include directory and make a sym link to the boost files.  
-        cd /usr/local/include  
-        sudo ln -s /usr/local/boost_1_47_0/boost boost  
-8. After this, feel free to delete the tarball from the desktop.  
-        cd ~/Desktop  
-        rm boost_1_47_0.tar.gz  
+7. After this, feel free to delete the tarball from the desktop.  
+        `cd ~/Desktop`  
+        `rm boost_1_47_0.tar.gz`  
   
   
 
 **Downloading and Installing Lua Header Files/Dependencies**  
 
 1. Run the following to get lua 5.1 from the Lua website  
-        wget http://www.lua.org/ftp/lua-5.1.4.tar.gz  
+        `wget http://www.lua.org/ftp/lua-5.1.4.tar.gz`  
 		
 2. Navigate to the directory in which lua is saved and run the following  
-        tar -xvf lua-5.1.4.tar.gz  
+        `tar -xvf lua-5.1.4.tar.gz`  
 		
 3. Change to the lua directory  
-        cd lua-5.1.4  
+        `cd lua-5.1.4`  
 		
 4. Run the necessary ‘make’ commands  
-        make linux
-        sudo make install  
+        `make linux` 
+        `sudo make install`  
 		           
 				   
 
@@ -203,19 +204,20 @@ _While the following steps can be done on the robot directly, it may be easier t
 1. Download the latest version of the DARwIn open-source release at https://fling.seas.upenn.edu/~robocup/wiki/.  
 
 2. Copy the tarball to the robot.  
-        scp upenn_darwinop_1.0.tar.gz darwin@192.168.123.1:~/Desktop  
+        `scp upenn_darwinop_1.0.tar.gz darwin@192.168.123.1:~/Desktop`  
 		
 3. Navigate to the directory in which the code base is stored and run the following:  
-        tar -xvf upenn_darwinop_1.0.tar.gz  
+        `tar -xvf upenn_darwinop_1.0.tar.gz`  
 		
 4. Enter the ‘Lib’ directory of the open-source directory  
-        cd upenn_darwinop_1.0/Lib  
+        `cd upenn_darwinop_1.0/Lib`  
 		
 5. Run the following:  
-        make clean  
-        make setup_op  
+        `make clean`  
+        `make setup_op`  
+
 6. Run the following:  
-        sudo rm /lib/udev/rules.d/95-upower-wup.rules (Or comment out all lines in it - that’s what we did)  
+        `sudo rm /lib/udev/rules.d/95-upower-wup.rules`  
 		
 7. Reboot the robot.  
   
@@ -225,35 +227,37 @@ _While the following steps can be done on the robot directly, it may be easier t
 **Running the Open-Source Code**  
 
 1. Navigate to the Lib directory of the open source code.  
-        cd …./upenn_darwinop_1.0/Lib  
+        `cd …./upenn_darwinop_1.0/Lib`  
 		
 2. Run the following make command:  
-        make setup_op  
+        `make setup_op`  
 		
 3. Navigate to the Player/Lib directory  
-        cd …./upenn_darwinop_1.0/Player/Lib  
+        `cd …./upenn_darwinop_1.0/Player/Lib`  
 		
 4. Create a screen from which to run dcm. This will provide a means for the dcm to continue running even after you detach the screen (and even your computer!)  
-        screen -S dcm  
+        `screen -S dcm`  
 		
 5. Execute the following command:  
-        lua run_dcm.lua  
+        `lua run_dcm.lua`  
 		
 6. Detach the dcm screen.  
-        ctrl-A ctrl-D in quick succession.  
+        `ctrl-A ctrl-D in quick succession`  
 		
 7. Navigate to the Player directory  
-        cd …./upenn_darwinop_1.0/Player  
+        `cd …./upenn_darwinop_1.0/Player`  
 		
 8. Create a screen to control the robot.  
-        screen -S player  
+        `screen -S player`  
 		
 9. Execute a lua script to control the robot.  This can be any of test_vision.lua, player.lua, test_walk.lua, etc.  In this way, you can also create your own lua scripts.  
-        Ex: lua player.lua  
+        Ex: `lua player.lua`  
 		
 10. If you are running player, detach the screen by repeating step 6.  Otherwise, continue to step 11.  
 
-11. If you are running a test script, you can now control the robot via the terminal if your script is capable of doing so.  12) If you are running our supplied player code, you can now exit the ssh session and detach the ethernet cable from the robot.  To change states, press the middle button on the DARwIn’s back.  
+11. If you are running a test script, you can now control the robot via the terminal if your script is capable of doing so.  
+
+12. If you are running our supplied player code, you can now exit the ssh session and detach the ethernet cable from the robot.  To change states, press the middle button on the DARwIn’s back.  
   
   
 
@@ -271,21 +275,21 @@ _While the following steps can be done on the robot directly, it may be easier t
 **Running the Open Source with Webots**  
 
 1. Change disc to the Lib directory of the open source and run the following commands.  
-        cd …./upenn_darwinop_1.0/Lib  
-        make clean  
-        make setup_webots_op  
+        `cd …./upenn_darwinop_1.0/Lib`  
+        `make clean`  
+        `make setup_webots_op`  
 		
 2. Download the upenn_darwinop_1.0 webots world code from https://fling.seas.upenn.edu/~robocup/wiki/.  
 
 3. Change disc to the directory in which you stored the tarball and run the following:  
-        tar -xvf upenn_darwinop_1.0_webots.tar.gz  
+        `tar -xvf upenn_darwinop_1.0_webots.tar.gz`  
 		
 4. Move the open source directory to the webots project directory.  
-        mv upenn_darwinop_1.0_webots /usr/local/webots/projects  
+        `mv upenn_darwinop_1.0_webots /usr/local/webots/projects`  
 		
 5. Change to the controllers directory of the open source release and execute the following:  
-        cd /usr/local/webots/projects/upenn_darwinop_1.0_webots/controllers  
-        ln -s …./upenn_darwinop_1.0/WebotsController dop_lua  
+        `cd /usr/local/webots/projects/upenn_darwinop_1.0_webots/controllers`  
+        `ln -s …./upenn_darwinop_1.0/WebotsController dop_lua`  
 		
 6. Open webots.  
 
