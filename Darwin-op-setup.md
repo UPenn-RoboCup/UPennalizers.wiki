@@ -201,7 +201,7 @@ _While the following steps can be done on the robot directly, it may be easier t
 
 **Installing the Open-Source Code**  
 
-1. Download the latest version of the DARwIn open-source release at https://fling.seas.upenn.edu/~robocup/wiki/.  
+1. Download the latest version of the DARwIn open-source release at https://github.com/UPenn-RoboCup/UPennalizers.  
 
 2. Copy the tarball to the robot.  
         `scp upenn_darwinop_1.0.tar.gz darwin@192.168.123.1:~/Desktop`  
