@@ -32,3 +32,61 @@ vision.use_point_goal = 0;
 vision.ballColor = color.orange;
 vision.goal1Color = color.yellow;
 vision.goal2Color = color.cyan;
+
+##Locomotion##  
+walk.tStep = .xx  
+-- The tStep defines how long it will take for a robot to take its next step, in seconds 
+
+walk.bodyHeight = .xx  
+-- The body height of the robot, in meters; changing this will alter how high the robot's natural stance is  
+
+walk.stepHeight = .0xx  
+-- The height to which the robot raises its foot at each step. This parameter is very sensitive in terms of balance  
+
+walk.footY = .0xx  
+-- The width of the robot's rest stance in meters
+
+walk.supportX = 0.0xx
+-- The distance the ankles rest behind the torso, in meters
+
+walk.supportY = 0.00x
+-- How far from the center of the foot the center of mass is placed during each step
+
+walk.phSingle = {0.xx, 0.xx}
+--The ratio of double support time: single support time (standing on two feet vs. balancing on one foot)
+
+walk.maxX = {-.0x, .0x};
+walk.maxY = {-.0xx, .0xx};
+walk.maxZ = {-.x, .x};
+--The max range of velocity for the robot in m/s, in x,y,z
+
+walk.delay = X
+--The amount of seconds to delay walking after standing from fall
+
+--Parameters listed below are used in the gyro stabilization code
+--Parameters in the tables are {alpha, gyro gain, ~~, deadband}
+     --Alpha alters how quickly the torque is applied in response to perturbation
+     --Gain alters how much torque is applied in response to perturbation
+     --~~~
+     --Deadband defines the range of values that will not be considered as perturbation
+walk.ankleImuParamX={0.15, -0.40*walk.gyroFactor, 
+	1*math.pi/180, 5*math.pi/180};
+--This is used to apply torque in the X-direction from the ankles
+walk.kneeImuParamX={0.1, -0.3*walk.gyroFactor, 
+	.5*math.pi/180, 5*math.pi/180};
+--This is used to apply torque in the X-direction from the knees
+walk.ankleImuParamY={0.2, -2.7*walk.gyroFactor, 
+	.5*math.pi/180, 5*math.pi/180};
+--This is used to apply torque in the y-direction on the ankles
+walk.hipImuParamY={0.1, -0.3*walk.gyroFactor, 
+	.5*math.pi/180, 5*math.pi/180};
+--This is used to apply torque in the y-direction on the hip
+
+walk.imuOn = true;
+--Turn gyro-based stabilization on
+
+walk.fsrOn = true;
+--Turn foot sensor-based stabilization on
+
+walk.jointFeedbackOn = false;
+--Turn joint encoder-based feedback on
