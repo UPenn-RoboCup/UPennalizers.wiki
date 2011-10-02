@@ -11,3 +11,9 @@ This page contains links to external resources that you may find useful.
     * [Linux Intro Tutorials](http://www.linux-tutorial.info/toc)
     * [Glossary of Important Linux Terms](http://www.linux-tutorial.info/modules.php?name=MContent&obj=glossary)
     * [Description of a few Important Linux Commands](http://www-uxsup.csx.cam.ac.uk/pub/doc/suse/suse9.0/userguide-9.0/ch24s04.html)
+* Robocup
+    * [Official RoboCup Site](http://www.robocup.org/)
+    * [Official Standard Platform League (SPL) Site](http://www.tzi.de/spl/bin/view/Website/WebHome)
+* Aldebaran/Nao
+    * [Official Aldebaran Site](http://www.aldebaran-robotics.com/)
+    * [RoboCup Nao Support Page](http://users.aldebaran-robotics.com/)
