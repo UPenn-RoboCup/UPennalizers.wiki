@@ -1,13 +1,13 @@
 This page contains links to external resources that you may find useful.
 
 * Lua
-  * [Official Lua Site](http://www.lua.org/)
-  * [Beginner Lua Tutorial](http://lua-users.org/wiki/LuaTutorial)
-  * [Lua Crash Course](http://luatut.com/)
-  * [Interfacing Lua with C++](http://csl.sublevel3.org/lua/)
+    * [Official Lua Site](http://www.lua.org/)
+    * [Beginner Lua Tutorial](http://lua-users.org/wiki/LuaTutorial)
+    * [Lua Crash Course](http://luatut.com/)
+    * [Interfacing Lua with C++](http://csl.sublevel3.org/lua/)
 * Linux
-  * [Official Ubuntu Site](http://www.ubuntu.com/) (recommended distribution for beginners)
-    * [Installation Instructions](https://help.ubuntu.com/community/Installation)
-  * [Linux Intro Tutorials](http://www.linux-tutorial.info/toc)
-  * [Glossary of Important Linux Terms](http://www.linux-tutorial.info/modules.php?name=MContent&obj=glossary)
-  * [Description of a few Important Linux Commands](http://www-uxsup.csx.cam.ac.uk/pub/doc/suse/suse9.0/userguide-9.0/ch24s04.html)
+    * [Official Ubuntu Site](http://www.ubuntu.com/) (recommended distribution for beginners)
+        * [Installation Instructions](https://help.ubuntu.com/community/Installation) (32 bit ubuntu 9.10 or 10.04 is recommended)
+    * [Linux Intro Tutorials](http://www.linux-tutorial.info/toc)
+    * [Glossary of Important Linux Terms](http://www.linux-tutorial.info/modules.php?name=MContent&obj=glossary)
+    * [Description of a few Important Linux Commands](http://www-uxsup.csx.cam.ac.uk/pub/doc/suse/suse9.0/userguide-9.0/ch24s04.html)
