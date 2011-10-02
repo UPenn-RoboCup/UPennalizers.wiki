@@ -33,7 +33,7 @@ vision.ballColor = color.orange;
 vision.goal1Color = color.yellow;
 vision.goal2Color = color.cyan;
 
-##Locomotion##  
+## Locomotion ##  
 walk.tStep = .xx  
 -- The tStep defines how long it will take for a robot to take its next step, in seconds 
 
