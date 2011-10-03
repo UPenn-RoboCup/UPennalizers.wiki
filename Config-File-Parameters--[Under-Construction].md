@@ -1,6 +1,11 @@
 ## Under Construction ##
+The config file parameters are explained below. They are similar for OP.   
+
+### Config_Nao.lua
+TODO
 
 ## Vision ##
+#### TODO: Config_Nao_Camera.lua
 ### Config_Nao_Vision.lua ###
 
 color = {};  
@@ -61,6 +66,7 @@ vision.goal1Color = color.yellow;
 vision.goal2Color = color.cyan;
 
 ## Locomotion ##
+#### TODO: Config_Nao_Kick.lua
 ### Config_Nao_Walk.lua ###
 walk.tStep = .xx  
 -- The tStep defines how long it will take for a robot to take its next step, in seconds 
@@ -121,6 +127,7 @@ walk.jointFeedbackOn = false;
 
 ## Localization
 ### Config_Nao_World.lua
+#### TODO
 --Localization parameters 
 
 world={};  
