@@ -6,6 +6,7 @@
 * Approach Overview
   * [[Walk Engine]]
   * [[Localization]]
+  * [[Keyframing]]
 * Implementation/Code Reference
   * [[Shared Memory]]
   * [[World Model]]
