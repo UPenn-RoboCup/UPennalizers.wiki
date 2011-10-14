@@ -13,9 +13,9 @@
  * Nao  
     If you are going to be using the Nao, download the latest SDK provided by Aldebaran through their download center. Create a link in **/usr/local/include/** to the boost folder in the SDK. This will also work with the Webots simulation if you wish to use it.
   * Webots  
-    If you are going to be using just the Webots simulation (and not the Nao), download the latest version of Boost here:\\
-        \texttt{http://www.boost.org
-        Create a link to the Boost header files \texttt{boost\_1\_43\_0/boost} (your version may differ) in the \texttt{/usr/local/include/} directory.
+    If you are going to be using just the Webots simulation (and not the Nao), download the latest version of Boost here:  
+        http://www.boost.org  
+        Create a link to the Boost header files **boost\_1\_43\_0/boost** (your version may differ) in the **/usr/local/include/** directory.
     \end{itemize}
     \item Download and install cmake
   \end{itemize}
