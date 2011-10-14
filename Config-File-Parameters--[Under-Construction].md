@@ -155,6 +155,7 @@ turns on and off many of the detection algorithms, so certain expensive processe
     world.odomScale = {1.06, 1.06, 0.97};  
 
 -- filter weights  
+
     world.rGoalFilter = 0.02;  
     world.aGoalFilter = 0.05;  
     world.rPostFilter = 0.02;  
