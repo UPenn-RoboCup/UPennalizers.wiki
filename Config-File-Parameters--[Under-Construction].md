@@ -107,14 +107,11 @@ turns on and off many of the detection algorithms, so certain expensive processe
     walk.ankleImuParamX={0.15, -0.40*walk.gyroFactor,  
     	1*math.pi/180, 5*math.pi/180};  
 --This is used to apply torque in the X-direction from the ankles  
-    walk.kneeImuParamX={0.1, -0.3*walk.gyroFactor,   
-	.5*math.pi/180, 5*math.pi/180};  
+    walk.kneeImuParamX={0.1, -0.3*walk.gyroFactor, .5*math.pi/180, 5*math.pi/180};  
 --This is used to apply torque in the X-direction from the knees  
-    walk.ankleImuParamY={0.2, -2.7*walk.gyroFactor,   
-	.5*math.pi/180, 5*math.pi/180};  
+    walk.ankleImuParamY={0.2, -2.7*walk.gyroFactor, .5*math.pi/180, 5*math.pi/180};  
 --This is used to apply torque in the y-direction on the ankles  
-    walk.hipImuParamY={0.1, -0.3*walk.gyroFactor,    
-	.5*math.pi/180, 5*math.pi/180};   
+    walk.hipImuParamY={0.1, -0.3*walk.gyroFactor, .5*math.pi/180, 5*math.pi/180};  
 --This is used to apply torque in the y-direction on the hip   
   
     walk.imuOn = true;  
