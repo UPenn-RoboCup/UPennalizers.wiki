@@ -8,7 +8,7 @@ TODO
 #### TODO: Config_Nao_Camera.lua
 ### Config_Nao_Vision.lua ###
 
-color = {};  
+    color = {};  
 -- determines which binary digit signifies each of the colors used
 
 vision.maxFPS = 30;  
