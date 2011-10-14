@@ -8,19 +8,18 @@
 
 
 * Download and install Lua 5.1
- * You can download Lua here: \texttt{http://www.lua.org}
+ * You can download Lua here: http://www.lua.org
 * Download and install Boost C++ Libraries. This will depend on which version of the code you will use:
  * Nao  
-    If you are going to be using the Nao, download the latest SDK provided by Aldebaran through their download center. Create a link in **/usr/local/include/** to the boost folder in the SDK. This will also work with the Webots simulation if you wish to use it.
+    If you are going to be using the Nao, download the latest SDK provided by Aldebaran through their download center. Create a link in */usr/local/include/* to the boost folder in the SDK. This will also work with the Webots simulation if you wish to use it.
   * Webots  
     If you are going to be using just the Webots simulation (and not the Nao), download the latest version of Boost here:  
         http://www.boost.org  
-        Create a link to the Boost header files **boost\_1\_43\_0/boost** (your version may differ) in the **/usr/local/include/** directory.
-    \end{itemize}
-    \item Download and install cmake
-  \end{itemize}
+        Create a link to the Boost header files *boost\_1\_43\_0/boost* (your version may differ) in the */usr/local/include/* directory.
 
-  \subsection{Setting Up Webots}
+* Download and install cmake
+
+###Setting Up Webots
     If you are interested in using the Webots Nao Simulator then you must also do the following.
 
     \begin{itemize}
@@ -42,12 +41,12 @@
     \end{itemize}
 
 
-\section{Code Structure}
+##Code Structure
   
   The code is divided into two main components: high and low level processing. The low level code is mainly written in C/C++ and compiled into libraries that have Lua interfaces. These libraries are used mainly for device drivers and anything designed to execute quickly (e.g. image processing and forward/inverse kinematics calculations). The high level code is mainly scripted Lua. The high level code includes the robots behavioral state machines which use the low level libraries.
   The following will contain a brief description of the code following the provided directory structure. The low level code is rooted at the Lib directory and the high level code is rooted at the Player directory.
   
-  \subsection{Low Level (\texttt{./Lib})}
+###Low Level *./Lib*
 
     \begin{description}
 
@@ -79,7 +78,7 @@
     \end{description}
 
 
-  \subsection{High Level (\texttt{./Player})}
+###High Level *./Player*
   
     \texttt{player.lua} is the main entry point for the code and contains the robot's main loop.
     
@@ -106,7 +105,7 @@
         This is the code relating to the robots world model.
     \end{description}
 
-\section{Compiling}
+##Compiling
 
   There are three phases for getting the code running. The first is compiling all the necessary C/C++ libraries and the NaoQi module (if needed). The second is `setup', which consists of copying the necessary low level libraries and Lua files from the \texttt{./Lib} directory to the \texttt{./Player/Lib} directory so they can be used by the high level code. The final set is installing. This is only necessary for the Nao. If you are only using the Webots simulator you will not have to install anything. We provide Makefiles and scripts to complete all of these tasks assuming you have all external dependencies installed correctly.
 
@@ -132,7 +131,7 @@
       \end{enumerate}
   \end{description}
 
-\section{Running the Code}
+##Running the Code
 
   \begin{description}
 
@@ -182,10 +181,3 @@
       Again, make sure you are in \texttt{./Lib}\\
       \texttt{\$ make setup\_nao}\\
       Now, the libraries in \texttt{Player/Lib} are updated so that copying the entire \texttt{Player} directory onto the robot will run the newly compiled code. 
-
-
-    \end{description}
-
-  \end{description}
-
-\end{document}
