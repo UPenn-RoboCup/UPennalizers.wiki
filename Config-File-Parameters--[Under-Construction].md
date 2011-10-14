@@ -100,17 +100,20 @@ turns on and off many of the detection algorithms, so certain expensive processe
   
 --Parameters listed below are used in the gyro stabilization code  
 --Parameters in the tables are {alpha, gyro gain, xxx, deadband}  
-     --Alpha alters how quickly the torque is applied in response to perturbation  
-     --Gain alters how much torque is applied in response to perturbation  
-     --xxx  
-     --Deadband defines the range of values that will not be considered as perturbation  
-    walk.ankleImuParamX={0.15, -0.40*walk.gyroFactor,  
-    	1*math.pi/180, 5*math.pi/180};  
+--Alpha alters how quickly the torque is applied in response to perturbation  
+--Gain alters how much torque is applied in response to perturbation  
+--xxx  
+--Deadband defines the range of values that will not be considered as perturbation  
+
+    walk.ankleImuParamX={0.15, -0.40*walk.gyroFactor, 1*math.pi/180, 5*math.pi/180};  
 --This is used to apply torque in the X-direction from the ankles  
+
     walk.kneeImuParamX={0.1, -0.3*walk.gyroFactor, .5*math.pi/180, 5*math.pi/180};  
 --This is used to apply torque in the X-direction from the knees  
+
     walk.ankleImuParamY={0.2, -2.7*walk.gyroFactor, .5*math.pi/180, 5*math.pi/180};  
 --This is used to apply torque in the y-direction on the ankles  
+
     walk.hipImuParamY={0.1, -0.3*walk.gyroFactor, .5*math.pi/180, 5*math.pi/180};  
 --This is used to apply torque in the y-direction on the hip   
   
