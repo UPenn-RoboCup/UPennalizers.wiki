@@ -2,14 +2,14 @@ Until last year, our kicks consisted of scripted sequences of motions that were 
 
 So far, the strategy employed by our goalie robot has been to constantly reposition itself based on the ball position in order to "cover the angles". The goalie does not react to kicks from opposing players. One of the goals of this year will be to implement motions that the goalie carries out if an opponent kicks the ball towards it. Due to the relative fragility of the robots, diving to the floor is a dangerous option. Other options will have to be explored. Further, the goalie should be able to recover quickly after it has carried out a "save". One strategy would be to have the robot spreads its legs in order to block the ball.
 
-We define our kicks through a gyro-stabilized kick engine.  All of these files are accessible in the Config file and allows convenient parameter tweaking, and new kicks may be added easily.
+We define our kicks through a gyro-stabilized kick engine.  All of these files are accessible in the main Config file and allow convenient parameter tweaking.  New kicks can be defined with just a few lines of code.
 
 ## Kicking parameters
 
-in Config file:
-Parameters: (type, duration, {body position (y,x,z)}, {foot pos (y, x, z)}, foot height, foot angle)
+At the bottom the main Config file underneath the "Kick Parameters" comment, make an array of positions in the main _kick_ array:
+Parameters: {type, duration, {body position (y,x,z)}, {foot pos (y, x, z)}, foot height, foot angle}
 
-Types:
+**Types:**
 
 1. Body
 
@@ -24,7 +24,7 @@ Types:
 ***Note:** Foot positions are summative; if the first command gives a foot positions of {4,2,-5}, a second command of {-4,-2,5} will bring the foot back to its original position.
 
 ## Example kick code:
-
+>
 > kick.kickLeft={
 
 >         {1, .6, {0,0,0}          }, --Stabilize
