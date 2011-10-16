@@ -275,24 +275,24 @@ _While the following steps can be done on the robot directly, it may be easier t
 **Running the Open Source with Webots**  
 
 1. Change disc to the Lib directory of the open source and run the following commands.  
-        `cd …./upenn_darwinop_1.0/Lib`  
+        `cd …./upenn_humanoid_*.*/Lib`  
         `make clean`  
-        `make setup_webots_op`  
+        `make setup_webots_op`, or `make MODE=64 setup_webots_op` if running OSX or 64bit Linux   
 		
-2. Download the upenn_darwinop_1.0 webots world code from https://fling.seas.upenn.edu/~robocup/wiki/.  
+2. Download the upenn_humanoid_*.* webots world code from https://fling.seas.upenn.edu/~robocup/wiki/.  
 
 3. Change disc to the directory in which you stored the tarball and run the following:  
-        `tar -xvf upenn_darwinop_1.0_webots.tar.gz`  
+        `tar -xvf upenn_humanoid_*.*.tar.gz`  
 		
 4. Move the open source directory to the webots project directory.  
-        `mv upenn_darwinop_1.0_webots /usr/local/webots/projects`  
+        `mv upenn_humanoid_*.*/WebotsProject /usr/local/webots/projects`  
 		
 5. Change to the controllers directory of the open source release and execute the following:  
-        `cd /usr/local/webots/projects/upenn_darwinop_1.0_webots/controllers`  
-        `ln -s …./upenn_darwinop_1.0/WebotsController dop_lua`  
+        `cd /usr/local/webots/projects/WebotsProject/controllers`  
+        `ln -s …./upenn_humanoid_*.*/WebotsController dop_lua`  
 		
 6. Open webots.  
 
-7. Open the op1.wbt file in the /usr/local/webots/projects/upenn_darwinop_1.0_webots/worlds directory.  
+7. Open the op1.wbt file in the /usr/local/webots/projects/WebotsProject/worlds directory.  
 
 8. Press play.  
