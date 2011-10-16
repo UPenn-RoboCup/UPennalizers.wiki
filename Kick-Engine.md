@@ -21,7 +21,9 @@ Parameters: {type, duration, {body position (y,x,z)}, {foot pos (y, x, z)}, foot
 
 5. Right foot kick
 
-***Note:** Foot positions are summative; if the first command gives a foot positions of {4,2,-5}, a second command of {-4,-2,5} will bring the foot back to its original position.
+**Notes:**
+* Foot positions are summative; if the first command gives a foot positions of {4,2,-5}, a second command of {-4,-2,5} will bring the foot back to its original position.
+* You **must** define the **type, duration, and body position** for each command, though foot position, height, and angle may be left out if they are not required.
 
 ## Example kick code:
 >
