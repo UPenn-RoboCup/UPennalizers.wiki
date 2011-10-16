@@ -21,6 +21,17 @@ Types:
 
 5. Right foot kick
 
+## Example kick code:
+
+> kick.kickLeft={
+>         {1, .6, {0,0,0}          }, --Stabilize
+>         {1, 0.6, {0,-0.06,0}          }, --COM slide
+>         {2, 0.3, {0,-0.06,0} , {-0.07,-0.03,0}, 0.07 , 20*math.pi/180},--Lifting
+>         {4, 0.3, {0,-0.06,0} , {0.20,0,0},  0.04 , -10*math.pi/180},--Kicking
+>         {2, 0.6, {0,-0.06,0} , {-0.13,0.03,0}, 0, 0 }, --Landing
+>         {1, 0.6, {0.00,-0.0, 0}},--COM slide
+>         {1, 0.6, {0.00,-0.0, 0}},--Stabilize
+>         }
 
 
 ***Note:** Foot positions are summative; if the first command gives a foot positions of {4,2,-5}, a second command of {-4,-2,5} will bring the foot back to its original position.
