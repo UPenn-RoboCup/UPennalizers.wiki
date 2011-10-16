@@ -4,7 +4,7 @@ Keyframes are generated using the gen_motion.lua file in the Player folder.
 
 ## Commands
 
-* The **joint key commands** below will move the joints one way; using **<SHIFT>+command** will move it the other way.
+* The **joint key commands** below will move the joints one way; using **SHIFT+command** will move it the other way.
 * **+** increases the move resolution
 * **-** decreases the move resolution
 * **Space** toggles the hardness of the entire robot
