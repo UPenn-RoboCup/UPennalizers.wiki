@@ -8,12 +8,17 @@ Kicking parameters in Config file:
 Parameters: (type, duration, {body position (y,x,z)}, {foot pos (y, x, z)}, foot height, foot angle)
 
 Types:
+
 1. Body
+
 2. Left foot movement
+
 3. Right foot movement
+
 4. Left foot kick
+
 5. Right foot kick
 
 
 
-*Note: Foot positions are summative; if the first command gives a foot positions of {4,2,-5}, a second command of {-4,-2,5} will bring the foot back to its original position.
+***Note:** Foot positions are summative; if the first command gives a foot positions of {4,2,-5}, a second command of {-4,-2,5} will bring the foot back to its original position.
