@@ -2,7 +2,7 @@ Until last year, our kicks consisted of scripted sequences of motions that were 
 
 So far, the strategy employed by our goalie robot has been to constantly reposition itself based on the ball position in order to "cover the angles". The goalie does not react to kicks from opposing players. One of the goals of this year will be to implement motions that the goalie carries out if an opponent kicks the ball towards it. Due to the relative fragility of the robots, diving to the floor is a dangerous option. Other options will have to be explored. Further, the goalie should be able to recover quickly after it has carried out a "save". One strategy would be to have the robot spreads its legs in order to block the ball.
 
-We define our kicks through a gyro-stabilized kick engine.  All of these files are accessible in the main Config file and allow convenient parameter tweaking.  New kicks can be defined with just a few lines of code.
+We define our kicks through a gyro-stabilized kick engine.  All of these files are accessible in the main Config file and allow convenient parameter tweaking.  New kicks can be defined with just a few lines of code.  Kicks may be tested with the **test_kick.lua** script. (See bottom of page for details)
 
 ## Kicking parameters
 
@@ -51,3 +51,20 @@ At the bottom the main Config file underneath the "Kick Parameters" comment, mak
 >         }
 
 
+## Testing Kicks
+
+Running **test_kick.lua** boots the robot into an interactive, key-command driven state.
+
+### Key commands
+
+* **7**:sit down  **8**:stand up  **9**:walk
+* **i/j/l/,/h/;** : control walk velocity
+* **k** : walk in place
+* **[, ', /** : Reverse x, y, rotational directions
+* **1/2/3/4** : kick
+* **w/a/s/d/x** : control head
+* **r** : alter walk speed
+* **f/g** : alter step phase
+* **y/u** : alter step height
+* **c/v** : alter supportX
+* **b/n** : alter supportY
