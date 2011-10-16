@@ -7,7 +7,8 @@ We define our kicks through a gyro-stabilized kick engine.  All of these files a
 ## Kicking parameters
 
 At the bottom the main Config file underneath the "Kick Parameters" comment, make an array of positions in the main _kick_ array:
-Parameters: {type, duration, {body position (y,x,z)}, {foot pos (y, x, z)}, foot height, foot angle}
+
+**Parameters:** {type, duration, {body position (y,x,z)}, {foot pos (y, x, z)}, foot height, foot angle}
 
 **Types:**
 
@@ -29,19 +30,19 @@ Parameters: {type, duration, {body position (y,x,z)}, {foot pos (y, x, z)}, foot
 >
 >         kick.kickLeft={
 
->         {1, .6, {0,0,0}          }, --Stabilize
+>           {1, .6, {0,0,0}          }, --Stabilize
 
->         {1, 0.6, {0,-0.06,0}          }, --COM slide
+>           {1, 0.6, {0,-0.06,0}          }, --COM slide
 
->         {2, 0.3, {0,-0.06,0} , {-0.07,-0.03,0}, 0.07 , 20*math.pi/180},--Lifting
+>           {2, 0.3, {0,-0.06,0} , {-0.07,-0.03,0}, 0.07 , 20*math.pi/180},--Lifting
 
->         {4, 0.3, {0,-0.06,0} , {0.20,0,0},  0.04 , -10*math.pi/180},--Kicking
+>           {4, 0.3, {0,-0.06,0} , {0.20,0,0},  0.04 , -10*math.pi/180},--Kicking
 
->         {2, 0.6, {0,-0.06,0} , {-0.13,0.03,0}, 0, 0 }, --Landing
+>           {2, 0.6, {0,-0.06,0} , {-0.13,0.03,0}, 0, 0 }, --Landing
 
->         {1, 0.6, {0.00,-0.0, 0}},--COM slide
+>           {1, 0.6, {0.00,-0.0, 0}},--COM slide
 
->         {1, 0.6, {0.00,-0.0, 0}},--Stabilize
+>           {1, 0.6, {0.00,-0.0, 0}},--Stabilize
 
 >         }
 
