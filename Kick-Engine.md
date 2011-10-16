@@ -25,7 +25,7 @@ Parameters: {type, duration, {body position (y,x,z)}, {foot pos (y, x, z)}, foot
 
 ## Example kick code:
 >
-> kick.kickLeft={
+>         kick.kickLeft={
 
 >         {1, .6, {0,0,0}          }, --Stabilize
 
