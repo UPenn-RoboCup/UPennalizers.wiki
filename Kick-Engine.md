@@ -4,7 +4,9 @@ So far, the strategy employed by our goalie robot has been to constantly reposit
 
 We define our kicks through a gyro-stabilized kick engine.  All of these files are accessible in the Config file and allows convenient parameter tweaking, and new kicks may be added easily.
 
-Kicking parameters in Config file:
+## Kicking parameters
+
+in Config file:
 Parameters: (type, duration, {body position (y,x,z)}, {foot pos (y, x, z)}, foot height, foot angle)
 
 Types:
