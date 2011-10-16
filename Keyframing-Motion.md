@@ -1,0 +1,44 @@
+Keyframes are ways to mapping and interpolating servo motor positions to create uniform robotic motion.  Our robot uses keyframes in its getup motions and, previously, in our kicks.
+
+Keyframes are generated using the gen_motion.lua file in the Player folder.
+
+## Commands
+
+* The **joint key commands** below will move the joints one way; using **<SHIFT>+command** will move it the other way.
+* **+** Increases the move resolution
+* **-** Decreases the move resolution
+* **Space** toggles the hardness of the entire robot
+* **1** toggles right leg hardness
+* **2** toggles left leg hardness
+* **3** toggles right arm hardness
+* **4** toggles left arm hardness
+* **h** help
+* **Enter** saves the current joint angles
+* **\** removes the last recorded frame
+* **Esc** generates the keyframe and exits
+
+
+## Joint Names -> Joint Key Commands
+
+* HeadYaw -> z
+* HeadPitch -> x
+* LShoulderPitch -> q
+* LShoulderRoll -> w
+* LElbowYaw -> e
+* LElbowRoll -> r
+* LHipYawPitch -> t
+* LHipRoll -> a
+* LHipPitch -> s
+* LKneePitch -> d
+* LAnklePitch -> f
+* LAnkleRoll -> g
+* RHipYawPitch -> y
+* RHipRoll -> u
+* RHipPitch -> i
+* RKneePitch -> o
+* RAnklePitch -> p
+* RAnkleRoll -> j
+* RShoulderPitch -> k
+* RShoulderRoll -> l
+* RElbowYaw -> n
+* RElbowRoll -> m
