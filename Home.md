@@ -5,6 +5,7 @@
   * [[Setup DARwIn OP | Darwin OP Setup]]
 * Approach Overview
   * [[Walk Engine]]
+  * [[Kick Engine]]
   * [[Localization]]
   * [[Keyframing]]
 * Implementation/Code Reference
