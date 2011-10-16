@@ -1,6 +1,6 @@
 Keyframes are ways to mapping and interpolating servo motor positions to create uniform robotic motion.  Our robot uses keyframes in its getup motions and, previously, in our kicks.
 
-Keyframes are generated using the gen_motion.lua file in the Player folder.
+Keyframes are generated using the **gen_motion.lua** file in the Player folder and may be tested using the **test_keyframe.lua** or **test_keyframe2.lua** files.
 
 ## Commands
 
@@ -42,3 +42,9 @@ Keyframes are generated using the gen_motion.lua file in the Player folder.
 * RShoulderRoll -> l
 * RElbowYaw -> n
 * RElbowRoll -> m
+
+## Testing Keyframes
+
+**test_keyframe.lua** runs through the entire frame at real speed.  **test_keyframe2.lua** has the ability to run one frame at a time.  For both of these scripts, the syntax is:
+
+> lua test\_keyframe.lua  _filename_
