@@ -24,7 +24,9 @@ At the bottom the main Config file underneath the "Kick Parameters" comment, mak
 
 **Notes:**
 
-* Foot positions are summative; if the first command gives a foot positions of {4,2,-5}, a second command of {-4,-2,5} will bring the foot back to its original position.
+* Foot positions are **summative**; if the first command gives a foot position of {4, 2, -5}, a second command of {-4,-2,5} will bring the foot back to its original position.
+
+* Body positions **are not** summative; if the first command gives a body position of {0, 0, .3}, a second command of {0, 0, -.4} will move the body all the way to {0, 0, -.4}.
 
 * You **must** define the **type, duration, and body position** for each command, though foot position, height, and angle may be left out if they are not required.
 
