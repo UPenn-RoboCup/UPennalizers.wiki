@@ -7,10 +7,11 @@
   * [[Walk Engine]]
   * [[Kick Engine]]
   * [[Localization]]
-  * [[Keyframing-Motion]]
+
 * Implementation/Code Reference
   * [[Shared Memory]]
   * [[World Model]]
+  * [[Keyframing | Keyframing-Motion]]
   * [[Debug Printing]]
 * Misc.
   * [[Useful Links]]
