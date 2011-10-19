@@ -8,7 +8,7 @@
   * [[Kick Engine]]
   * [[Localization]]
 
-* Implementation/Code Reference
+* Implementation/Tutorials
   * [[Shared Memory]]
   * [[World Model]]
   * [[Keyframing | Keyframing-Motion]]
