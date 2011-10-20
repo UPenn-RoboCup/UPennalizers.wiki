@@ -4,7 +4,7 @@ This page contains instructions on how to install the program. These instruction
 
 First install the third party packages:
 
-    sudo apt-get install build-essential lua5.1 liblua5.1-0-dev swig libboost-dev
+    sudo apt-get install build-essential lua5.1 liblua5.1-0-dev swig libboost1.40-dev
 
 Then check out the git repository:
 
