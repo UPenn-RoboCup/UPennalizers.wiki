@@ -38,14 +38,23 @@ Next, run the following:
      sudo ln -s <the full path to your current robocup directory>/WebotsController nao_webots
 
 Now, open webots and do the following.
+
   1)Press stop
+
   2)Press open
+
   3)Open 'Nao1.wbt'
+
   4)On the left side bar, expand the 'Player1' menu
+
   5)Click on the Controller option
+
   6)Click the '...' button that appears on the bottom of the bar
+
   7)Select nao_webots
+
   8)Select OK
+
   9)Press play
 
 ### Nao Robot
