@@ -43,14 +43,15 @@ Each robot calculates the position of the ball in its local robot frame. The cur
 
 First, get the ball location:
 
-    > ball = wcm.get_ball();
-    > util.ptable(ball);
-    y	    -0.025673485446293
-    x	    0.91375672453896
-    t	    29.48 
-    vx	    0
-    vy	    0
-
+```lua
+> ball = wcm.get_ball();
+> util.ptable(ball);
+y     -0.025673485446293
+x     0.91375672453896
+t     29.48 
+vx    0
+vy    0
+```
 
 and the pose of the robot:
 
@@ -77,28 +78,36 @@ The goal positions are known and their position is fixed in the world frame. It 
 
 First, get the pose of the goal:
 
-    > goalPose = wcm.get_goal_attack();
-    > print(goalPose);
-    {-3, 0, 0}
+```lua
+> goalPose = wcm.get_goal_attack();
+> print(goalPose);
+{-3, 0, 0}
+```
 
 and the robot's pose:
 
-    > robotPose = wcm.get_pose()
-    > util.ptable(robotPose);
-    y	    -0.37558883234059
-    x	    -1.5945999399009
-    a	    -2.6230558191345
+```lua
+> robotPose = wcm.get_pose()
+> util.ptable(robotPose);
+y    -0.37558883234059
+x    -1.5945999399009
+a    -2.6230558191345
+```
 
 Now transform the goal pose into the robot's frame:
 
-    > goalRelative = util.pose_relative(goalPose, {robotPose.x, robotPose.y, robotPose.a})
-    > print(goalRelative)
-    {1.03451, -1.02275, 2.62306}
+```lua
+> goalRelative = util.pose_relative(goalPose, {robotPose.x, robotPose.y, robotPose.a})
+> print(goalRelative)
+{1.03451, -1.02275, 2.62306}
+```
 
 Compute the angle of the goal relative to the robot:
 
-    > angleToGoal = math.atan2(goalRelative[2], goalRelative[1])
-    > print(angleToGoal*180.0/math.pi)
-    -44.672423493843
+```lua
+> angleToGoal = math.atan2(goalRelative[2], goalRelative[1])
+> print(angleToGoal*180.0/math.pi)
+-44.672423493843
+```
 
 Here the attacking goal is -45 deg from the robot.
