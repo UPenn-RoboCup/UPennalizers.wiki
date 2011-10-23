@@ -7,5 +7,6 @@ We model the distribution as a discrete set of weighted samples, and the conditi
 When the algorithm is implemented on the robots, they are able to quickly incorporate visual landmarks and motion information to consistently estimate both the heading angle and translational coordinates on the field. Even after the robots are lifted (kidnapped) by the referees, they are able to quickly relocalize their positions when they see new visual cues.
 
 Useful Links:
+
 * [Particle Filter](http://en.wikipedia.org/wiki/Particle_filter)
 * [Rao Blackwell Theroem](http://en.wikipedia.org/wiki/Rao%E2%80%93Blackwell_theorem)
