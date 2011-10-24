@@ -6,7 +6,7 @@ Of course, there is data that need to be shared between these parallel processes
 In Luar all shared memory interfaces are handled by special Lua modules called _Communication Managers_. In general a communication manager will end with __*cm.lua__ (e.g. _vcm.lua_ is the Vision Communication Manager and handles all of the shared memory vision information). The Communication Manager is designed to standardize and abstract all shared memory interfacing and to make adding additional shared memory variables easily.
 
 <dl>
-<lh>Every Communication Manager has the following special variables.</lh>
+<lh>Every Communication Manager has the following special variables:</lh>
 <dt>shared</dt>
 <dd>
     - A table indicating the shared memory variables to define including the type and size of the variable.<br>
