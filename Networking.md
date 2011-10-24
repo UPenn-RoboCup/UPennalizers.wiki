@@ -29,7 +29,48 @@ sudo /sbin/ifconfig eth0 down
 sudo /sbin/ifconfig eth0 up 192.168.0.204
 ```
 
+## Wireless Interface
 
+The wireless network interface can be a little more involved and will depend on the type of network you are trying to connect to. This will go over two typical configurations you might encounter.
+
+These examples assume the wireless network interface is named wlan0.
+
+#### Static IP with No Password
+
+If you 
+
+#### Static IP with WEP
+
+In past RoboCup competitions the official fields have used wireless networks with WEP keys. This is one way to configure the robot using a wpa supplicant to connect to the network.
+
+The `/etc/network/interfaces` file should contain the following lines:
+```shell
+# Static wireless IP with WEP
+auto wlan0
+iface wlan0 inet manual
+up ifconfig wlan0 up
+up wpa_supplicant -iwlan0 -Dwext -c/etc/wpa_supplicant/wpa_supplicant.conf -B
+up sleep 1 && ifconfig wlan0 192.168.26.101 netmask 255.255.0.0 && route add -net default gw 192.168.254.6
+down killall wpa_supplicant
+down ifconfig wlan0 down
+```
+
+You will have to change the IP address (192.168.26.101) and default gateway IP (192.168.254.6) depending on the network you are connecting to.
+
+This configuration also requires you to create a new file `/etc/wpa_supplicant/wpa_supplicant.conf` with the following contents:
+```shell
+ctrl_interface=/var/run/wpa_supplicant
+ctrl_interface_group=0
+ap_scan=1
+
+network={
+  ssid="SPL-A"
+  key_mgmt=NONE
+  wep_key0=a1b0a1b0a1
+}
+```
+
+You will need to change the _ssid_ and _wep_key0_ values depending on the network configuration.
 
 ### Aldebaran Nao
 
