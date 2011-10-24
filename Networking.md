@@ -1,6 +1,6 @@
 __NOTE:__ It is always a good idea to make a backup copy of any system files you are changing.
 
-# Ethernet/Wired Interface
+## Ethernet/Wired Interface
 
 To make connecting to and working with the robots easy, we give each robot a static IP address.
 
