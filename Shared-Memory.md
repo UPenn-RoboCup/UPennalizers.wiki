@@ -5,16 +5,21 @@ Luar is a multi-process architecture in that there are multiple processes runnin
 Of course, there is data that need to be shared between these parallel processes. To accomplish this, Luar uses _shared memory_.
 In Luar all shared memory interfaces are handled by special Lua modules called _Communication Managers_. In general a communication manager will end with __*cm.lua__ (e.g. _vcm.lua_ is the Vision Communication Manager and handles all of the shared memory vision information). The Communication Manager is designed to standardize and abstract all shared memory interfacing and to make adding additional shared memory variables easily.
 
-Every Communication Manager has the following special variables.
-; shared
-: A table indicating the shared memory variables to define including the type and size of the variable.
-: Each member of the shared table indicates a new shared memory segment.
-: The variables in each segment are indicated by the members of each segment table. 
-; shsize
-: A table indicating the size of the shared memory segment to create.
-: You can indicated the total size of the segment by adding it as a key to this table with size of the segment as the value.
-: The key should be the same used in the shared table.
-: If no entry exists in the shsize table then the default size (2^16 bytes) is used.
+<dl>
+<lh>Every Communication Manager has the following special variables.</lh>
+<dt>shared</dt>
+<dd>
+- A table indicating the shared memory variables to define including the type and size of the variable.<br>
+- Each member of the shared table indicates a new shared memory segment.<br>
+- The variables in each segment are indicated by the members of each segment table.<br>
+</dd>
+<dt>shsize</dt><dd>
+- A table indicating the size of the shared memory segment to create.<br>
+- You can indicated the total size of the segment by adding it as a key to this table with size of the segment as the value.<br>
+- The key should be the same used in the shared table.<br>
+- If no entry exists in the shsize table then the default size (2^16 bytes) is used.<br>
+</dd>
+</dl>
 
 The second half of the communication managers in the creation of the shared memory segments and accessors for the data.
 This is handled by the ```util.init_shm_segment``` function. This functions will only create/destroy a segment or variable if it is needed.
@@ -35,21 +40,31 @@ get_[segment name]_[variable name]()
 set_[segment name]_[variable name](val)
 ```
 
+<dl>
+<lh>The following data types are supported:</lh>
+<dt>number</dt>
+<dd>
+    - single numbers are indicated by setting the value to a vector of length 1.<br>
+    - <b>NOTE:</b> the accessor will return the number not a vector of length 1.
+</dd>
+<dt>vector/array</dt>
+<dd>
+    - fixed length arrays by setting the value to a vector of length n > 1<br>
+    - the length of the array is specified by the size of the vector<br>
+    - vector.zeros(4) indicates to the program to create an array of length 4 in the shared memory
+</dd>
+<dt>string</dt>
+<dd>
+    - variable length strings indicated by setting the value to any string<br>
+    - the actual value set in the shared table is ignored, just the fact that it is a string is noted.
+</dd>
+<dt>c array</dt>
+<dd>
+    - fixed size c arrays indicated by setting the value to a number indicating the size in bytes of the array <br>
+    - The accessor/setter for a c array accept and return userdata
+</dd>
+</dl>
 
-The following data types are supported:
-; number
-: single numbers are indicated by setting the value to a vector of length 1.
-: NOTE: the accessor will return the number not a vector of length 1.
-; vector/array
-: fixed length arrays by setting the value to a vector of length n > 1
-: the length of the array is specified by the size of the vector
-: vector.zeros(4) indicates to the program to create an array of length 4 in the shared memory
-; string
-: variable length strings indicated by setting the value to any string
-: the actual value set in the shared table is ignored, just the fact that it is a string is noted.
-; c array
-: fixed size c arrays indicated by setting the value to a number indicating the size in bytes of the array
-: The accessor/setter for a c array accept and return userdata
 
 __NOTE:__ When using the setters you must give it a variable of the correct size. (unless it is for the string)
 
@@ -84,31 +99,64 @@ shsize.segment2 = 2^12; -- bytes
 util.init_shm_segment(getfenv(), _NAME, shared, shsize);
 ```
 
-This Communication Manager will have two shared memory segments indicated by the 'segment1' and 'segment2' fields in the table shared.
-The actual segment names for these will be 'tcmSegment1' and 'tcmSegment2' respectively and 'tcmSegment2' will have a total size of 2^12 bytes.
-The variables in each segment are:
-; tcmSegment1
-: number_a - which has a size of 1
-: vector_b - which has a size of 3
-: string_c - which is a variable length string
-; tcmSegment2
-: number_a - which has a size of 1
+This Communication Manager will have two shared memory segments indicated by the _segment1_ and _segment2_ fields in the table shared.
+The actual segment names for these will be _tcmSegment1_ and _tcmSegment2_ respectively and _tcmSegment2_ will have a total size of 2^12 bytes.
+<dl>
+<lh>The variables in each segment are:</lh>
+<dt>tcmSegment1</dt>
+<dd>
+    number_a - which has a size of 1</br>
+    vector_b - which has a size of 3</br>
+    string_c - which is a variable length string
+</dd>
+<dt>tcmSegment2</dt>
+<dd>
+    number_a - which has a size of 1
+</dd>
+</dl>
+
+
+<dl>
+<lh>The variables in each segment are:</lh>
+<dt>tcmSegment1</dt>
+<dd>
+    number_a - which has a size of 1</br>
+    vector_b - which has a size of 3</br>
+    string_c - which is a variable length string
+</dd>
+<dt>tcmSegment2</dt>
+<dd>
+    number_a - which has a size of 1
+</dd>
+</dl>
+
+<dl>
+<lh></lh>
+<dt>tcmSegment1</dt>
+<dd>
+    get_segment1_number_a()<br>
+    get_segment1_vector_b()<br>
+    get_segment1_string_c()<br>
+    set_segment1_number_a(val)<br>
+    set_segment1_vector_b(val)<br>
+    set_segment1_string_c(val)
+</dd>
+<dt>tcmSegment2</dt>
+<dd>
+    get_segment2_number_a()<br>
+    set_segment2_number_a(val)
+</dd>
+</dl>
+
+
 
 The initialization also automatically creates accessors and setters for the shared memory variables.
-; tcmSegment1
-: get_segment1_number_a()
-: get_segment1_vector_b()
-: get_segment1_string_c()
-: set_segment1_number_a(val)
-: set_segment1_vector_b(val)
-: set_segment1_string_c(val)
-; tcmSegment2
-: get_segment2_number_a()
-: set_segment2_number_a(val)
+
 
 Testing the Test Comminication Manager:
 
 We can test the new tcm.lua module interactively Lua. First, make the tcm.lua file as shown above and open two terminals with an instance of Lua. Each line is a step in time.
+
 
 <table border="1">
 
