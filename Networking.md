@@ -35,11 +35,11 @@ The wireless network interface can be a little more involved and will depend on 
 
 These examples assume the wireless network interface is named wlan0.
 
-#### Static IP with No Password
+### Static IP with No Password
 
 If you 
 
-#### Static IP with WEP
+### Static IP with WEP
 
 In past RoboCup competitions the official fields have used wireless networks with WEP keys. This is one way to configure the robot using a wpa supplicant to connect to the network.
 
@@ -72,7 +72,7 @@ network={
 
 You will need to change the _ssid_ and _wep_key0_ values depending on the network configuration.
 
-### Aldebaran Nao
+## Aldebaran Nao
 
 The Nao robots come with a special network manager pre-installed called _connman_. In order for these instructions to work you need to disable this program. If you followed the Nao setup instructions then this should have already been done.
 
