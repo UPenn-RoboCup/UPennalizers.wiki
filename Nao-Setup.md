@@ -1,3 +1,27 @@
+In order to run the code on the Nao robot there are a few dependencies that must be installed first. Unfortunately, due to the way the Nao OS is setup, installing external packages can be tedious. We have provided some scripts to help facilitate the process. This page will go over what these scripts are actually doing and how to use them.
+
+### Install Script
+
+In the `UPennalizers/Install` directory there is a script called _install_nao.sh_. This is a shell script that should work for any Unix based OS. To execute it:
+```shell
+cd UPennalizers/Install
+./install_nao.sh
+```
+This script will only work if run from the `UPennalizers/Install` directory.
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--
 ## Under Construction ##
 #UPennalizers RoboCup 2011 Open Source Release}
 ##Introduction
@@ -181,3 +205,4 @@
       Again, make sure you are in \texttt{./Lib}\\
       \texttt{\$ make setup\_nao}\\
       Now, the libraries in \texttt{Player/Lib} are updated so that copying the entire \texttt{Player} directory onto the robot will run the newly compiled code. 
+-->
