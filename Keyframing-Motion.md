@@ -3,22 +3,40 @@ Keyframes are ways to mapping and interpolating servo motor positions to create 
 Keyframes are generated using the **gen_motion.lua** file in the Player folder and may be tested using the **test_keyframe.lua** or **test_keyframe2.lua** files.  (See below for syntax)
 
 ## Commands
+<table border="1" align="center">
+<tr>
+<th>Key</th>
+<th>Action</th>
+<tr>
+<td>+</td><td>increases the move resolution</td>
+</tr><tr>
+<td>-</td><td>decreases the move resolution</td>
+</tr><tr>
+<td>Space</td><td>toggles the hardness of the entire robot</td>
+</tr><tr>
+<td>1</td><td>toggles right leg hardness</td>
+</tr><tr>
+<td>2</td><td>toggles left leg hardness</td>
+</tr><tr>
+<td>3</td><td>toggles right arm hardness</td>
+</tr><tr>
+<td>4</td><td>toggles left arm hardness</td>
+</tr><tr>
+<td>h</td><td>display help dialog</td>
+</tr><tr>
+<td>Enter</td><td>saves the current joint angles</td>
+</tr><tr>
+<td>\\</td><td>removes the last recorded frame</td>
+</tr><tr>
+<td>Esc</td><td>generates the keyframe and exits</td>
+</tr>
+</table> 
 
-* The **joint key commands** below will move the joints one way; using **SHIFT+command** will move it the other way.
-* **+** increases the move resolution
-* **-** decreases the move resolution
-* **Space** toggles the hardness of the entire robot
-* **1** toggles right leg hardness
-* **2** toggles left leg hardness
-* **3** toggles right arm hardness
-* **4** toggles left arm hardness
-* **h** help
-* **Enter** saves the current joint angles
-* **\\** removes the last recorded frame
-* **Esc** generates the keyframe and exits
 
 
 ## Joint Names -> Joint Key Commands
+
+The **joint key commands** below will move the joints one way; using **SHIFT+command** will move it the other way.
 
 * HeadYaw -> z
 * HeadPitch -> x
