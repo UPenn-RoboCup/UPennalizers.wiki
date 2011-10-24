@@ -5,8 +5,7 @@ Keyframes are generated using the **gen_motion.lua** file in the Player folder a
 ## Commands
 <table border="1" align="center">
 <tr>
-<th>Key</th>
-<th>Action</th>
+<th>Key</th><th>Action</th>
 <tr>
 <td>+</td><td>increases the move resolution</td>
 </tr><tr>
@@ -38,28 +37,55 @@ Keyframes are generated using the **gen_motion.lua** file in the Player folder a
 
 The **joint key commands** below will move the joints one way; using **SHIFT+command** will move it the other way.
 
-* HeadYaw -> z
-* HeadPitch -> x
-* LShoulderPitch -> q
-* LShoulderRoll -> w
-* LElbowYaw -> e
-* LElbowRoll -> r
-* LHipYawPitch -> t
-* LHipRoll -> a
-* LHipPitch -> s
-* LKneePitch -> d
-* LAnklePitch -> f
-* LAnkleRoll -> g
-* RHipYawPitch -> y
-* RHipRoll -> u
-* RHipPitch -> i
-* RKneePitch -> o
-* RAnklePitch -> p
-* RAnkleRoll -> j
-* RShoulderPitch -> k
-* RShoulderRoll -> l
-* RElbowYaw -> n
-* RElbowRoll -> m
+<table border="1" align="center">
+<tr>
+<th>Key</th><th>Joint</th>
+<tr>
+<td>z</td><td>HeadYaw</td>
+</tr><tr>
+<td>x</td><td>HeadPitch</td>
+</tr><tr>
+<td>q</td><td>LShoulderPitch</td>
+</tr><tr>
+<td>w</td><td>LShoulderRoll</td>
+</tr><tr>
+<td>e</td><td>LElbowYaw</td>
+</tr><tr>
+<td>r</td><td>LElbowRoll</td>
+</tr><tr>
+<td>t</td><td>LHipYawPitch</td>
+</tr><tr>
+<td>a</td><td>LHipRoll</td>
+</tr><tr>
+<td>s</td><td>LHipPitch</td>
+</tr><tr>
+<td>d</td><td>LKneePitch</td>
+</tr><tr>
+<td>f</td><td>LAnklePitch</td>
+</tr><tr>
+<td>g</td><td>LAnkleRoll</td>
+</tr><tr>
+<td>y</td><td>RHipYawPitch</td>
+</tr><tr>
+<td>u</td><td>RHipRoll</td>
+</tr><tr>
+<td>i</td><td>RHipPitch</td>
+</tr><tr>
+<td>o</td><td>RKneePitch</td>
+</tr><tr>
+<td>p</td><td>RAnklePitch</td>
+</tr><tr>
+<td>j</td><td>RAnkleRoll</td>
+</tr><tr>
+<td>k</td><td>RShoulderPitch</td>
+</tr><tr>
+<td>l</td><td>RShoulderRoll</td>
+</tr><tr>
+<td>n</td><td>RElbowYaw</td>
+</tr><tr>
+<td>m</td><td>RElbowRoll</td>
+</tr>
+</table>
 
 ## Testing Keyframes
 
