@@ -123,21 +123,7 @@ The actual segment names for these will be _tcmSegment1_ and _tcmSegment2_ respe
 
 
 <dl>
-<lh>The variables in each segment are:</lh>
-<dt>tcmSegment1</dt>
-<dd>
-    number_a - which has a size of 1<br>
-    vector_b - which has a size of 3<br>
-    string_c - which is a variable length string
-</dd>
-<dt>tcmSegment2</dt>
-<dd>
-    number_a - which has a size of 1
-</dd>
-</dl>
-
-<dl>
-<lh></lh>
+<lh>The initialization also automatically creates accessors and setters for the shared memory variables:</lh>
 <dt>tcmSegment1</dt>
 <dd>
     get_segment1_number_a()<br>
@@ -153,10 +139,6 @@ The actual segment names for these will be _tcmSegment1_ and _tcmSegment2_ respe
     set_segment2_number_a(val)
 </dd>
 </dl>
-
-
-
-The initialization also automatically creates accessors and setters for the shared memory variables.
 
 
 Testing the Test Comminication Manager:
