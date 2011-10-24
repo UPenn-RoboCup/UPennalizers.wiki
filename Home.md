@@ -4,6 +4,7 @@
   * [[Setup Development Workstation | Install]]
   * Robots:
       * [[Setup DARwIn OP | Darwin OP Setup]]
+      * [[Networking]]
 * Approach Overview
   * [[Walk Engine]]
   * [[Kick Engine]]
