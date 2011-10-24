@@ -111,8 +111,8 @@ The actual segment names for these will be _tcmSegment1_ and _tcmSegment2_ respe
 <lh>The variables in each segment are:</lh>
 <dt>tcmSegment1</dt>
 <dd>
-    number_a - which has a size of 1</br>
-    vector_b - which has a size of 3</br>
+    number_a - which has a size of 1<br>
+    vector_b - which has a size of 3<br>
     string_c - which is a variable length string
 </dd>
 <dt>tcmSegment2</dt>
@@ -126,8 +126,8 @@ The actual segment names for these will be _tcmSegment1_ and _tcmSegment2_ respe
 <lh>The variables in each segment are:</lh>
 <dt>tcmSegment1</dt>
 <dd>
-    number_a - which has a size of 1</br>
-    vector_b - which has a size of 3</br>
+    number_a - which has a size of 1<br>
+    vector_b - which has a size of 3<br>
     string_c - which is a variable length string
 </dd>
 <dt>tcmSegment2</dt>
