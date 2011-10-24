@@ -29,8 +29,8 @@ __IMPORTANT:__ This script will only work if run from the `UPennalizers/Install`
     * A number of pre-compiled libraries (for Lua, X11, espeak and more)
     * The `share` directory contents for espeak and X11
 1. Finally, the option to remove `connman` and `naopathe` from automatically starting on boot.
-    * `connman` is a network configuration program installed by Aldebaran. We recommend doing this and to configure network configuration through the `/etc/network/interfaces` file as shown [[here | Networking]].
-    * `naopathe` is the webpage interface provided by Aldebaran. We have found this to take up a lot of the robots CPU resources and recommend removing it from automatically starting.
+    * _connman_ is a network configuration program installed by Aldebaran. We recommend doing this and to configure network configuration through the `/etc/network/interfaces` file as shown [[here | Networking]].
+    * _naopathe_ is the webpage interface provided by Aldebaran. We have found this to take up a lot of the robots CPU resources and recommend removing it from automatically starting.
 
 
 
