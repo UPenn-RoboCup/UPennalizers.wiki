@@ -2,8 +2,8 @@
 
 Luar is a multi-process architecture in that there are multiple processes running simultaneously and at different frequencies. Luar is composed of two main processes: a Motion process and a Cognitive process. The Motion process runs at about 100 updates a second (~100Hz) and the Cognitive process runs at about 30 updates a second (~30Hz). 
 
-Of course, there is data that need to be shared between these parallel processes. To accomplish this, Luar uses ''shared memory''.
-In Luar all shared memory interfaces are handled by special Lua modules called ''Communication Managers''. In general a communication manager will end with *cm.lua (e.g. '''vcm.lua''' is the Vision Communication Manager and handles all of the shared memory vision information). The Communication Manager is designed to standardize and abstract all shared memory interfacing and to make adding additional shared memory variables easily.
+Of course, there is data that need to be shared between these parallel processes. To accomplish this, Luar uses _shared memory_.
+In Luar all shared memory interfaces are handled by special Lua modules called _Communication Managers_. In general a communication manager will end with __*cm.lua__ (e.g. _vcm.lua_ is the Vision Communication Manager and handles all of the shared memory vision information). The Communication Manager is designed to standardize and abstract all shared memory interfacing and to make adding additional shared memory variables easily.
 
 Every Communication Manager has the following special variables.
 ; shared
@@ -24,12 +24,16 @@ The accessors and setter functions are automatically created from the shared tab
 
 Simply put, the following entry:
 
-```shared.[segment name].[variable name]```
+```lua
+shared.[segment name].[variable name]
+```
 
 will result in the following function definitions to access and set the data respectively:
 
-```get_[segment name]_[variable name]()```
-```set_[segment name]_[variable name](val)```
+```lua
+get_[segment name]_[variable name]()
+set_[segment name]_[variable name](val)
+```
 
 
 The following data types are supported:
@@ -47,7 +51,7 @@ The following data types are supported:
 : fixed size c arrays indicated by setting the value to a number indicating the size in bytes of the array
 : The accessor/setter for a c array accept and return userdata
 
-'''NOTE:''' When using the setters you must give it a variable of the correct size. (unless it is for the string)
+__NOTE:__ When using the setters you must give it a variable of the correct size. (unless it is for the string)
 
 Example:
 
@@ -105,13 +109,18 @@ The initialization also automatically creates accessors and setters for the shar
 Testing the Test Comminication Manager:
 
 We can test the new tcm.lua module interactively Lua. First, make the tcm.lua file as shown above and open two terminals with an instance of Lua. Each line is a step in time.
-{| cellspacing="0" border="1"
-!style="width:50%"|Terminal 1
-!style="width:50%"|Terminal 2
-|-
-|
 
-<pre>
+<table border="1">
+
+<tr>
+<th>Terminal 01</th>
+<th>Terminal 02</th>
+</tr>
+
+<tr>
+
+<td>
+```lua
 > dofile('init.lua');
 > require('tcm')
 > tcm.set_segment1_number_a(4)
@@ -127,18 +136,18 @@ We can test the new tcm.lua module interactively Lua. First, make the tcm.lua fi
 > tcm.set_segment1_string_c('hello')
 > 
 > 
+> 
 > print(tcm.get_segment1_string_c())
 bye
-> 
 > 
 > print(tcm.get_segment2_number_a())
 2
 > 
-</pre>
+```
+</td>
 
-|
-
-<pre>
+<td>
+```lua
 > dofile('init.lua')
 > require('tcm')
 > 
@@ -161,6 +170,9 @@ WARNING: Input size 3 != current block size 5. Resizing string_c block.
 > 
 > 
 > 
-</pre>
+```
+</td>
 
-|}
+</tr>
+
+</table> 
