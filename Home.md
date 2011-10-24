@@ -4,6 +4,7 @@
   * [[Setup Development Workstation | Install]]
   * Robots:
       * [[Setup DARwIn OP | Darwin OP Setup]]
+      * [[Setup Nao | Nao Setup]]
       * [[Networking]]
 * Approach Overview
   * [[Walk Engine]]
