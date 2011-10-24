@@ -1,8 +1,9 @@
 ##**Table of Contents:**##
 
 * Setup
-  * [[Install the Project | Install]]
-  * [[Setup DARwIn OP | Darwin OP Setup]]
+  * [[Setup Development Workstation | Install]]
+  * Robots:
+      * [[Setup DARwIn OP Robot| Darwin OP Setup]]
 * Approach Overview
   * [[Walk Engine]]
   * [[Kick Engine]]
