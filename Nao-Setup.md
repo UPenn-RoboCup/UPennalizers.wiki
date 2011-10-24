@@ -5,15 +5,32 @@ In order to run the code on the Nao robot there are a few dependencies that must
 In the `UPennalizers/Install` directory there is a script called _install_nao.sh_. This is a shell script that should work for any Unix based OS. To execute it:
 ```shell
 cd UPennalizers/Install
-./install_nao.sh
+./install_nao.sh <path/to/usb/root/partition> <path/to/usb/user/partition>
 ```
-This script will only work if run from the `UPennalizers/Install` directory.
+
+The Nao OS is installed on the USB stick in two separate partitions. The _root_ partition that contains the system files and the _user_ partition that contains the home directories for the users. `<path/to/usb/root/partition>` and `<path/to/usb/user/partition>` refer to these partitions respectively.
+
+__IMPORTANT:__ This script will only work if run from the `UPennalizers/Install` directory.
 
 
+### The script is performing the following actions:
 
-
-
-
+1. Creates the `/usr/local` directory in the _root_ partition.
+1. Copies the contents of `UPennalizers/Install/dependencies/usr/local` into the new `/usr/local` directory. Including but not limited to:
+    * Pre-compiled Lua executable and library files
+    * [espeak](http://espeak.sourceforge.net/) executable.
+1. Copies the contents of `UPennalizers/Install/dependencies/etc` into the `/etc` directory of the _root_ partition. Including but not limited to:
+    * Example `/etc/network/interfaces` configurations
+    * Startup script for the UPennalizers code to `/etc/rc5.d`
+    * Default _ssh_ configuration files
+    * Example `wpa_supplicant.conf`
+1. Copies the remaining contents to `UPennalizers/Install/dependencies/usr` to the _root_ partitions `/usr` directory. Including but not limited to:
+    * The [screen](http://www.gnu.org/s/screen/) executables
+    * A number of pre-compiled libraries (for Lua, X11, espeak and more)
+    * The `share` directory contents for espeak and X11
+1. Finally, the option to remove `connman` and `naopathe` from automatically starting on boot.
+    * `connman` is a network configuration program installed by Aldebaran. We recommend doing this and to configure network configuration through the `/etc/network/interfaces` file as shown [[here | Networking]].
+    * `naopathe` is the webpage interface provided by Aldebaran. We have found this to take up a lot of the robots CPU resources and recommend removing it from automatically starting.
 
 
 
