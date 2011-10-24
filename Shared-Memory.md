@@ -72,7 +72,12 @@ set_[segment name]_[variable name](val)
 
 __NOTE:__ When using the setters you must give it a variable of the correct size. (unless it is for the string)
 
-### Example:
+
+
+***
+
+
+## Example:
 
 The following is how to setup an example Communication Manager we will call Test Communication Manager (tcm) with the lua module tcm.lua.
 
