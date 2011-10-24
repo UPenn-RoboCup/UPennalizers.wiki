@@ -37,7 +37,16 @@ These examples assume the wireless network interface is named wlan0.
 
 ### Static IP with No Password
 
-If you 
+To setup a static IP address for a wireless network without any required password can be done in a similar fashion as the wired interface through the `/etc/network/interfaces` file. The following is what we use on our RoboCup wireless router.
+```shell
+auto wlan0
+iface wlan0 inet static
+  address 192.168.1.101
+  netmask 255.255.254.0
+  network 192.168.1.0
+  gateway 192.168.1.1
+up iwconfig wlan0 essid robocup
+```
 
 ### Static IP with WEP
 
