@@ -9,15 +9,19 @@ In Luar all shared memory interfaces are handled by special Lua modules called _
 <lh>Every Communication Manager has the following special variables.</lh>
 <dt>shared</dt>
 <dd>
-- A table indicating the shared memory variables to define including the type and size of the variable.<br>
-- Each member of the shared table indicates a new shared memory segment.<br>
-- The variables in each segment are indicated by the members of each segment table.<br>
+    - A table indicating the shared memory variables to define including the type and size of the variable.<br>
+    - Each member of the shared table indicates a new shared memory segment.<br>
+    - The variables in each segment are indicated by the members of each segment table.<br>
+
 </dd>
-<dt>shsize</dt><dd>
-- A table indicating the size of the shared memory segment to create.<br>
-- You can indicated the total size of the segment by adding it as a key to this table with size of the segment as the value.<br>
-- The key should be the same used in the shared table.<br>
-- If no entry exists in the shsize table then the default size (2^16 bytes) is used.<br>
+<dt>shsize</dt>
+<dd>
+    - A table indicating the size of the shared memory segment to create.
+<dd>
+    - You can indicated the total size of the segment by adding it as a key to this table with size of the segment as the value.<br>
+</dd>
+    - The key should be the same used in the shared table.<br>
+    - If no entry exists in the shsize table then the default size (2^16 bytes) is used.<br>
 </dd>
 </dl>
 
