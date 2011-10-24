@@ -1,8 +1,8 @@
-== Shared Memory Interface ==
+## Shared Memory Interface
 
 Luar is a multi-process architecture in that there are multiple processes running simultaneously and at different frequencies. Luar is composed of two main processes: a Motion process and a Cognitive process. The Motion process runs at about 100 updates a second (~100Hz) and the Cognitive process runs at about 30 updates a second (~30Hz). 
 
-Of course, there are data that need to be shared between these parallel processes. To accomplish this, Luar uses ''shared memory''.
+Of course, there is data that need to be shared between these parallel processes. To accomplish this, Luar uses ''shared memory''.
 In Luar all shared memory interfaces are handled by special Lua modules called ''Communication Managers''. In general a communication manager will end with *cm.lua (e.g. '''vcm.lua''' is the Vision Communication Manager and handles all of the shared memory vision information). The Communication Manager is designed to standardize and abstract all shared memory interfacing and to make adding additional shared memory variables easily.
 
 Every Communication Manager has the following special variables.
@@ -17,16 +17,19 @@ Every Communication Manager has the following special variables.
 : If no entry exists in the shsize table then the default size (2^16 bytes) is used.
 
 The second half of the communication managers in the creation of the shared memory segments and accessors for the data.
-This is handled by the <nowiki>util.init_shm_segment</nowiki> function. This functions will only create/destroy a segment or variable if it is needed.
+This is handled by the ```util.init_shm_segment``` function. This functions will only create/destroy a segment or variable if it is needed.
 If the segment already exists and is the correct size then the current segment is used. Similarly for variables, new instances are only created if they do not already exist or the existing one is the incorrect size.
 
 The accessors and setter functions are automatically created from the shared table structure. The same basic format is followed for all the segments/variables.
 
 Simply put, the following entry:
-  <nowiki>shared.[segment name].[variable name]</nowiki>
+
+```shared.[segment name].[variable name]```
+
 will result in the following function definitions to access and set the data respectively:
-  <nowiki>get_[segment name]_[variable name]()</nowiki>
-  <nowiki>set_[segment name]_[variable name](val)</nowiki>
+
+```get_[segment name]_[variable name]()```
+```set_[segment name]_[variable name](val)```
 
 
 The following data types are supported:
@@ -52,30 +55,30 @@ The following is how to setup an example Communication Manager we will call Test
 
 tcm.lua:
 
-<pre>
-    module(..., package.seeall);
-    
-    require('util');
-    require('vector');
-    
-    -- shared properties
-    shared = {};
-    shsize = {};
-  
-    shared.segment1 = {};
-    shared.segment1.number_a = vector.zeros(1); -- vector of size 1 indicates a number
-    shared.segment1.vector_b = vector.zeros(3); -- vector of size > 1 indicates an array
-    shared.segment1.string_c = ' '; -- any string indicates a string (the actual value here is ignored when creating the block)
-  
-    shared.segment2 = {};
-    shared.segment2.number_a = vector.zeros(1); -- vector of size 1 indicates a number
-  
-    -- indicate segment size for segment2
-    shsize.segment2 = 2^12; -- bytes
-  
-    -- initialize shared memory segments/variables and create accessors/setters
-    util.init_shm_segment(getfenv(), _NAME, shared, shsize);
-</pre>
+```lua
+module(..., package.seeall);
+
+require('util');
+require('vector');
+
+-- shared properties
+shared = {};
+shsize = {};
+
+shared.segment1 = {};
+shared.segment1.number_a = vector.zeros(1); -- vector of size 1 indicates a number
+shared.segment1.vector_b = vector.zeros(3); -- vector of size > 1 indicates an array
+shared.segment1.string_c = ' '; -- any string indicates a string (the actual value here is ignored when creating the block)
+
+shared.segment2 = {};
+shared.segment2.number_a = vector.zeros(1); -- vector of size 1 indicates a number
+
+-- indicate segment size for segment2
+shsize.segment2 = 2^12; -- bytes
+
+-- initialize shared memory segments/variables and create accessors/setters
+util.init_shm_segment(getfenv(), _NAME, shared, shsize);
+```
 
 This Communication Manager will have two shared memory segments indicated by the 'segment1' and 'segment2' fields in the table shared.
 The actual segment names for these will be 'tcmSegment1' and 'tcmSegment2' respectively and 'tcmSegment2' will have a total size of 2^12 bytes.
