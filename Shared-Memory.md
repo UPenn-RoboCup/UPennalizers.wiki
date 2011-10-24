@@ -49,7 +49,7 @@ set_[segment name]_[variable name](val)
 <dt>number</dt>
 <dd>
     - single numbers are indicated by setting the value to a vector of length 1.<br>
-    - <b>NOTE:</b> the accessor will return the number not a vector of length 1.
+    - <i>NOTE:</i> the accessor will return the number not a vector of length 1.
 </dd>
 <dt>vector/array</dt>
 <dd>
@@ -72,10 +72,7 @@ set_[segment name]_[variable name](val)
 
 __NOTE:__ When using the setters you must give it a variable of the correct size. (unless it is for the string)
 
-
-
 ***
-
 
 ## Example:
 
