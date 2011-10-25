@@ -10,7 +10,7 @@ In Luar all shared memory interfaces are handled by special Lua modules called _
 <td colspan="2" align="center">
 Every Communication Manager has the following special variables
 </td>
-</tr>
+</tr><tr>
 <td><b>shared</b></td>
 <td>
     - A table indicating the shared memory variables to define including the type and size of the variable.<br>
@@ -47,30 +47,49 @@ get_[segment name]_[variable name]()
 set_[segment name]_[variable name](val)
 ```
 
-<dl>
-<lh>The following data types are supported:</lh>
-<dt>number</dt>
-<dd>
+<table>
+<tr>
+<td colspan="2" align="center">
+The following data types are supported
+</td>
+
+</tr><tr>
+
+<td><b>number<b></td>
+<td>
     - single numbers are indicated by setting the value to a vector of length 1.<br>
     - <i>NOTE:</i> the accessor will return the number not a vector of length 1.
-</dd>
-<dt>vector/array</dt>
-<dd>
+</td>
+
+</tr><tr>
+
+<td><b>vector/array</b></td>
+<td>
     - fixed length arrays by setting the value to a vector of length n > 1<br>
     - the length of the array is specified by the size of the vector<br>
     - vector.zeros(4) indicates to the program to create an array of length 4 in the shared memory
-</dd>
-<dt>string</dt>
-<dd>
+</td>
+
+</tr><tr>
+
+<td><b>string</b></td>
+<td>
     - variable length strings indicated by setting the value to any string<br>
     - the actual value set in the shared table is ignored, just the fact that it is a string is noted.
-</dd>
-<dt>c array</dt>
-<dd>
+</td>
+
+</tr><tr>
+
+<td><b>c array</b></td>
+<td>
     - fixed size c arrays indicated by setting the value to a number indicating the size in bytes of the array <br>
     - The accessor/setter for a c array accept and return userdata
-</dd>
-</dl>
+</td>
+
+
+</tr>
+
+</table>
 
 
 __NOTE:__ When using the setters you must give it a variable of the correct size. (unless it is for the string)
