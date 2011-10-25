@@ -22,8 +22,6 @@ cd UPennalizers/Install
 
 The Nao OS is installed on the USB stick in two separate partitions. The _root_ partition that contains the system files and the _user_ partition that contains the home directories for the users. `<path/to/usb/root/partition>` and `<path/to/usb/user/partition>` refer to these partitions respectively.
 
-__IMPORTANT:__ This script will only work if run from the `UPennalizers/Install` directory.
-
 __IMPORTANT:__ Make sure you _Safely Remove_ the drive.
 
 ### The script is performing the following actions:
