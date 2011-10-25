@@ -10,8 +10,6 @@ Then check out the git repository:
 
     git clone https://github.com/UPenn-RoboCup/UPennalizers.git
 
-Compiling the code will depended on which platform you plan to run it on. The following sections have any instructions on how to setup each platform.
-
 
 ### Nao Robot
 
