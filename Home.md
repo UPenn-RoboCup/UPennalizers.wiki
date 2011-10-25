@@ -1,26 +1,41 @@
 ##**Table of Contents:**##
 
-* Setup
-  * [[Development Workstation | Install]]
-  * [[Webots Simulation]]
-  * Robots:
-      * [[DARwIn OP | Darwin OP Setup]]
-      * [[Nao | Nao Setup]]
-  * [[Networking]]
+<ol type="I">
 
-* Approach Overview
-  * [[Walk Engine]]
-  * [[Kick Engine]]
-  * [[Localization]]
+<li> Setup
+<ol type="a">
+<li> [[Development Workstation | Install]]
+<li> [[Webots Simulation]]
+<li> Robots:
+<ol type="1">
+<li> [[DARwIn OP | Darwin OP Setup]]
+<li> [[Nao | Nao Setup]]
+</ol>
+<li> [[Networking]]
+</ol>
 
-* Implementation/Tutorials
-  * [[Shared Memory]]
-  * [[World Model]]
-  * [[Keyframing | Keyframing-Motion]]
-  * [[Debug Printing]]
-  * [Platform Specific Library APIs](http://www.seas.upenn.edu/~robocup/files/docs/index.html)
-* Misc.
-  * [[Useful Links]]
+<li> Approach Overview
+<ol type="a">
+<li> [[Walk Engine]]
+<li> [[Kick Engine]]
+<li> [[Localization]]
+</ol>
+
+<li> Implementation/Tutorials
+<ol type="a">
+<li> [[Shared Memory]]
+<li> [[World Model]]
+<li> [[Keyframing | Keyframing-Motion]]
+<li> [[Debug Printing]]
+<li> [[Platform Specific Library APIs](http://www.seas.upenn.edu/~robocup/files/docs/index.html)
+</ol>
+
+<li> Misc.
+<ol type="a">
+<li> [[Useful Links]]
+</ol>
+
+</ol>
 
 
 ###**Additional resources available at:**###
