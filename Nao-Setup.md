@@ -1,6 +1,14 @@
 In order to run the code on the Nao robot there are a few dependencies that must be installed first. Unfortunately, due to the way the Nao OS is setup, installing external packages can be tedious. We have provided some scripts to help facilitate the process. This page will go over what these scripts are actually doing and how to use them.
 
-### Install Script
+## Flash the USB Stick
+
+1. Download the [Nao OS Robocup Image](http://users.aldebaran-robotics.com/) from Aldebaran. This release has been tested for version 1.10.52 of the Nao OS.
+
+2. Use the `$NaoqiSDK/bin/flash_usbstck` utility provided by Aldebaran to copy the image to the USB stick.
+
+3. Place the USB stick back into the robot and boot the robot. After it has booted completely shut down the robot and remove the USB stick. (This is done to allow the dual partition system that Aldebaran uses to be setup correctly before we install our software.)
+
+## Install Script
 
 In the `UPennalizers/Install` directory there is a script called _install_nao.sh_. This is a shell script that should work for any Unix based OS. To execute it:
 ```shell
