@@ -5,25 +5,28 @@ Luar is a multi-process architecture in that there are multiple processes runnin
 Of course, there is data that need to be shared between these parallel processes. To accomplish this, Luar uses _shared memory_.
 In Luar all shared memory interfaces are handled by special Lua modules called _Communication Managers_. In general a communication manager will end with __*cm.lua__ (e.g. _vcm.lua_ is the Vision Communication Manager and handles all of the shared memory vision information). The Communication Manager is designed to standardize and abstract all shared memory interfacing and to make adding additional shared memory variables easily.
 
-<dl>
-<lh>Every Communication Manager has the following special variables:</lh>
-<dt>shared</dt>
-<dd>
+<table>
+<tr>
+<td colspan="2" align="center">
+Every Communication Manager has the following special variables
+</td>
+</tr>
+<td><b>shared</b></td>
+<td>
     - A table indicating the shared memory variables to define including the type and size of the variable.<br>
     - Each member of the shared table indicates a new shared memory segment.<br>
     - The variables in each segment are indicated by the members of each segment table.<br>
-
-</dd>
-<dt>shsize</dt>
-<dd>
-    - A table indicating the size of the shared memory segment to create.
-<dd>
+</td>
+</tr><tr>
+<td><b>shsize</b></td>
+<td>
+    - A table indicating the size of the shared memory segment to create.<br>
     - You can indicated the total size of the segment by adding it as a key to this table with size of the segment as the value.<br>
-</dd>
     - The key should be the same used in the shared table.<br>
     - If no entry exists in the shsize table then the default size (2^16 bytes) is used.<br>
-</dd>
-</dl>
+</td>
+</tr>
+</table>
 
 The second half of the communication managers in the creation of the shared memory segments and accessors for the data.
 This is handled by the ```util.init_shm_segment``` function. This functions will only create/destroy a segment or variable if it is needed.
