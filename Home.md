@@ -33,6 +33,7 @@
 <li> Debugging
 <ol type="a">
 <li> [[Debug Printing]]
+<li> [[Shared Memory Debugging]]
 </ol>
 
 <li> Misc.
