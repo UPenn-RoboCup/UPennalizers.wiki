@@ -27,8 +27,12 @@
 <li> [[Shared Memory]]
 <li> [[World Model]]
 <li> [[Keyframing | Keyframing-Motion]]
-<li> [[Debug Printing]]
 <li> <a href="http://www.seas.upenn.edu/~robocup/files/docs/index.html">Platform Specific Library APIs</a>
+</ol>
+
+<li> Debugging
+<ol type="a">
+<li> [[Debug Printing]]
 </ol>
 
 <li> Misc.
