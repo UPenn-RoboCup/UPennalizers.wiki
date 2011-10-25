@@ -45,3 +45,30 @@ rsync -avr --exclude=".*" UPennalizers/Player/* robot@192.168.0.101:Player/
 ## NaoQi
 
 If you are using the Nao robot then you will also have to compile our custom NaoQi module.
+
+1. From the `UPennalizers/Lib` directory run: <br>
+```
+make naoqi
+```
+1. Copy the library onto the robot: <br>
+```
+scp NaoQi/build/sdk/lib/naoqi/* nao@192.168.0.101:naoqi/lib/naoqi/
+```
+1. Change the `naoqi/preferences/autoload.ini` file on the Nao to be:<br>
+```
+[core]
+albase
+
+[extra]
+devicecommunicationmanager
+dcmlua
+
+[remote]
+```
+1. Restart NaoQi:<br>
+```
+nao stop
+nao start
+```
+
+You should only need to do this once per robot as we only use NaoQi to provide the access to the actuators and sensors.
