@@ -7,7 +7,7 @@ In Luar all shared memory interfaces are handled by special Lua modules called _
 
 <table>
 <tr>
-<td colspan="2" align="center">
+<td colspan="2">
 Every Communication Manager has the following special variables
 </td>
 </tr><tr>
