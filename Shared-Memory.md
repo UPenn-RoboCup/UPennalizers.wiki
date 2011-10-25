@@ -49,7 +49,7 @@ set_[segment name]_[variable name](val)
 
 <table>
 <tr>
-<td colspan="2" align="center">
+<td colspan="2">
 The following data types are supported
 </td>
 
