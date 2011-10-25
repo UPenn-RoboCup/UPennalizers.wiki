@@ -18,7 +18,7 @@
   * [[World Model]]
   * [[Keyframing | Keyframing-Motion]]
   * [[Debug Printing]]
-  * [Platform Specific APIs](http://www.seas.upenn.edu/~robocup/files/docs/index.html)
+  * [Platform Specific Library APIs](http://www.seas.upenn.edu/~robocup/files/docs/index.html)
 * Misc.
   * [[Useful Links]]
 
