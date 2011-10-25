@@ -5,7 +5,7 @@
   * Robots:
       * [[DARwIn OP | Darwin OP Setup]]
       * [[Nao | Nao Setup]]
-      * [[Networking]]
+  * [[Networking]]
 * Approach Overview
   * [[Walk Engine]]
   * [[Kick Engine]]
