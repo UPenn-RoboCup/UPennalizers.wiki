@@ -56,6 +56,11 @@ The following pictures were taken while all joints were zeroed:
 <img width="405px" width="228px" src="http://www.seas.upenn.edu/~robocup/files/taped_wrists_top.jpg"/>
 
 
+## Networking
+
+You may also need to setup the network configuration for your Nao. We recommend following the instructions [[here | Networking]] for configuring the network interfaces.
+
+
 
 <!--
 ## Under Construction ##
