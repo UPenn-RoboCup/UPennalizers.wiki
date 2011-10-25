@@ -10,8 +10,9 @@
 <ol type="1">
 <li> [[DARwIn OP | Darwin OP Setup]]
 <li> [[Nao | Nao Setup]]
-</ol>
 <li> [[Networking]]
+</ol>
+<li> [[Compiling and Updating the Code | Compiling and Updating Code]]
 </ol>
 
 <li> Approach Overview
