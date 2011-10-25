@@ -33,3 +33,15 @@ make setup_webots
 The _Makefile_ will compile all the necessary code for your platform and copy the resulting libraries into the `UPennalizers/Player/Lib` directory so that they will be available to the main Lua program.
 
 
+## Updating Robot Code
+
+When developing for the actual robots you will need to copy any changes you make onto the robot. This is simply done by replacing the `~/Player` directory on the robot with your `UPennalizers/Player` folder.
+
+We recommend setting up a script using _rsync_ to make pushing changes to your robot easier. This is the command we use:
+```
+rsync -avr --exclude=".*" UPennalizers/Player/* robot@192.168.0.101:Player/
+```
+
+## NaoQi
+
+If you are using the Nao robot then you will also have to compile our custom NaoQi module.
