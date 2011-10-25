@@ -25,5 +25,6 @@
 
 ###**Additional resources available at:**###
 
-* http://myro.roboteducation.org/mailman/listinfo/luar-users - mailing list for discussing this code
-* http://wiki.roboteducation.org/Luar - wiki for documentation for this code
+* [Mailing List](http://myro.roboteducation.org/mailman/listinfo/luar-users) for discussing this code
+* [IPRE Wiki](http://wiki.roboteducation.org/Luar) - additional documentation for this code
+* [UPennalizers Team Report](http://www.seas.upenn.edu/~robocup/files/upenn_team_desc_spl_2011.pdf)
