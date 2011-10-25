@@ -37,7 +37,7 @@ The _Makefile_ will compile all the necessary code for your platform and copy th
 
 When developing for the actual robots you will need to copy any changes you make onto the robot. This is simply done by replacing the `~/Player` directory on the robot with your `UPennalizers/Player` folder.
 
-We recommend setting up a script using _rsync_ to make pushing changes to your robot easier. This is the command we use:
+We recommend setting up a script using _rsync_ to make pushing changes to your robot easier. Something similar to this:
 ```
 rsync -avr --exclude=".*" UPennalizers/Player/* robot@192.168.0.101:Player/
 ```
