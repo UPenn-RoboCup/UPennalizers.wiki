@@ -1,4 +1,6 @@
-In order to run the code on the Nao robot there are a few dependencies that must be installed first. Unfortunately, due to the way the Nao OS is setup, installing external packages can be tedious. We have provided some scripts to help facilitate the process. This page will go over what these scripts are actually doing and how to use them.
+In order to run the code on the Nao robot there are a few dependencies that must be installed first. 
+
+Unfortunately, due to the way the Nao OS is setup, installing external packages can be tedious. We have provided some scripts to help facilitate the process. This page will go over what these scripts are actually doing and how to use them.
 
 ## Flash the USB Stick
 
