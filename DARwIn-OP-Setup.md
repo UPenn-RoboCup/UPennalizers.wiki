@@ -271,28 +271,3 @@ _While the following steps can be done on the robot directly, it may be easier t
 
 4. Turn off the power.  
   
-
-**Running the Open Source with Webots**  
-
-1. Change disc to the Lib directory of the open source and run the following commands.  
-        `cd …./upenn_humanoid_*.*/Lib`  
-        `make clean`  
-        `make setup_webots_op`, or `make MODE=64 setup_webots_op` if running OSX or 64bit Linux   
-		
-2. Download the upenn_humanoid_*.* webots world code from https://fling.seas.upenn.edu/~robocup/wiki/.  
-
-3. Change disc to the directory in which you stored the tarball and run the following:  
-        `tar -xvf upenn_humanoid_*.*.tar.gz`  
-		
-4. Move the open source directory to the webots project directory.  
-        `mv upenn_humanoid_*.*/WebotsProject /usr/local/webots/projects`  
-		
-5. Change to the controllers directory of the open source release and execute the following:  
-        `cd /usr/local/webots/projects/WebotsProject/controllers`  
-        `ln -s …./upenn_humanoid_*.*/WebotsController dop_lua`  
-		
-6. Open webots.  
-
-7. Open the op1.wbt file in the /usr/local/webots/projects/WebotsProject/worlds directory.  
-
-8. Press play.  
