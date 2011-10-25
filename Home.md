@@ -2,6 +2,7 @@
 
 * Setup
   * [[Development Workstation | Install]]
+  * [[Webots Simulation]]
   * Robots:
       * [[DARwIn OP | Darwin OP Setup]]
       * [[Nao | Nao Setup]]
