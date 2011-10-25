@@ -1,10 +1,10 @@
 ##**Table of Contents:**##
 
 * Setup
-  * [[Setup Development Workstation | Install]]
+  * [[Development Workstation | Install]]
   * Robots:
-      * [[Setup DARwIn OP | Darwin OP Setup]]
-      * [[Setup Nao | Nao Setup]]
+      * [[DARwIn OP | Darwin OP Setup]]
+      * [[Nao | Nao Setup]]
       * [[Networking]]
 * Approach Overview
   * [[Walk Engine]]
