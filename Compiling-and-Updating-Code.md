@@ -11,8 +11,6 @@ make <platform>
 
 where `<platform>` is the platform from the list below that you are using.
 
-Available platforms:
-
 <table border="1" align="center">
 <tr>
 <th>platform</th><th>description</th>
