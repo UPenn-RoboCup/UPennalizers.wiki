@@ -35,7 +35,11 @@ __IMPORTANT:__ This script will only work if run from the `UPennalizers/Install`
 
 ## Nao Wrists
 
-The Nao get-up routines will only work if the wrists are taped in the correct way. Tape the wrists so that the seams on the forearm and hand match up, with the palms facing inwards. The following pictures were taken while all joints were zeroed: 
+The Nao get-up routines will only work if the wrists are taped in the correct way.
+
+Tape the wrists so that the seams on the forearm and hand match up, with the palms facing inwards. 
+
+The following pictures were taken while all joints were zeroed: 
 
 <img width="405px" width="228px" src="http://www.seas.upenn.edu/~robocup/files/taped_wrists_side.jpg"/>
 <img width="405px" width="228px" src="http://www.seas.upenn.edu/~robocup/files/taped_wrists_top.jpg"/>
