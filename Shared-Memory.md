@@ -110,9 +110,9 @@ shared.robot.pose = vector.zeros(3);
 ```
 will create the shared memory segment: `wcmRobot12nao`
 
-1 - team number
-2 - player id
-nao - user
+1 - team number<br>
+2 - player id<br>
+nao - user<br>
 
 The user is determined by the environment variable `$USER`.
  
