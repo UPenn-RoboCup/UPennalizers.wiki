@@ -1,0 +1,29 @@
+As mentioned [[here | Shared Memory]], is the main source of inter-process communication that the system uses. One benefit that comes naturally from the shared memory interface is the ability to monitor the program state from outside the program itself.
+
+All of the important information in our applications is stored into a shared memory segment. At anytime during the program execution you can connect to the shared memory segments and view the current values.
+
+### Lua Shared Memory Interface
+
+The Lua shared memory interface can be used outside the main program the same way it is used internally. Therefore any functions/data available in main Lua program are accessible in a Lua debugging module you 
+write.
+
+## Alternative Languages
+
+Another benefit is the ability to access the shared memory segments from any language that supports C++ interoperability. We provide a shared memory interface for MATLAB and Python.
+
+Due to the way the shared memory segments are created in Lua there is some information not available outside of Lua. In order to connect to the segments from outside Lua you need to know the segment name
+
+
+
+### MATLAB Shared Memory Interface
+
+Most of the debugging tools we provide are written using MATLAB. MATLAB is a very good tool for data analysis and visualization making it ideal for debugging. We provide a mex interface to the shared memory segments called ```mexshm```.
+
+
+
+
+
+### Python Shared Memory Interface
+
+
+
