@@ -37,14 +37,14 @@ The accessors and setter functions are automatically created from the shared tab
 Simply put, the following entry:
 
 ```lua
-shared.[segment name].[variable name]
+shared.[base segment name].[variable name]
 ```
 
 will result in the following function definitions to access and set the data respectively:
 
 ```lua
-get_[segment name]_[variable name]()
-set_[segment name]_[variable name](val)
+get_[base segment name]_[variable name]()
+set_[base segment name]_[variable name](val)
 ```
 
 <table>
@@ -102,7 +102,7 @@ The shared memory segment names are generated based off a few different sources:
 * the robots player ID
 * the user account that the code is being run under
 
-The segment name is: `[*cm][segment name (with the first letter capitalized)][team number][player id][user]`
+The segment name is: `[*cm][base segment name (with the first letter capitalized)][team number][player id][user]`
 
 For example, the following entry in `wcm.lua`:
 ```lua
