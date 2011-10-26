@@ -35,11 +35,16 @@ pose =
    -0.9898    0.3431   -3.0588
 ```
 
-
-
-
-
 ### Python Shared Memory Interface
 
+We also provide a shared memory wrapper for python in the `UPennalizers/Lib/Util/Python` directory. This provides the same basic interface as the MATLAB interface. You provide the segment name and it will automatically generate setters and accessors from the available variables.
 
+```python
+>>> import shm
+>>> wcmRobot = shm.ShmWrapper('wcmRobot12brindza')
+>>> wcmRobot.get_pose()
+    array([-0.98981771,  0.34309482, -3.05884778])
+```
+
+[[Numpy arrays | http://numpy.scipy.org/]] are the default type used by the wrapper.
 
