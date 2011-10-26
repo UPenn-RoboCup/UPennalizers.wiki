@@ -94,6 +94,29 @@ The following data types are supported
 
 __NOTE:__ When using the setters you must give it a variable of the correct size. (unless it is for the string)
 
+### Segment Names
+
+The shared memory segment names are generated based off a few different sources:
+* the communication manager creating the segment
+* the robots team number
+* the robots player ID
+* the user account that the code is being run under
+
+The segment name is: `[*cm][segment name (with the first letter capitalized)][team number][player id][user]`
+
+For example, the following entry in `wcm.lua`:
+```lua
+shared.robot.pose = vector.zeros(3);
+```
+will create the shared memory segment: `wcmRobot12nao`
+
+1 - team number
+2 - player id
+nao - user
+
+The user is determined by the environment variable `$USER`.
+ 
+
 ***
 
 ## Example:
