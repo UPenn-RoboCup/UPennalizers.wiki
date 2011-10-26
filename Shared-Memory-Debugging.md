@@ -19,7 +19,20 @@ Most of the debugging tools we provide are written using MATLAB. MATLAB is a ver
 
 Example usage (from the UPennalizers/Lib/Util/Matlab directory):
 ```matlab
->> disp(3)
+>> wcmRobot = shm('wcmRobot12nao')
+
+wcmRobot = 
+
+     shmHandle: 36
+      get_pose: @()mexshm('get',h.shmHandle,k)
+      set_pose: @(val)mexshm('set',h.shmHandle,k,double(val))
+    get_uTorso: @()mexshm('get',h.shmHandle,k)
+    set_uTorso: @(val)mexshm('set',h.shmHandle,k,double(val))
+>> pose = wcmRobot.get_pose()
+
+pose =
+
+   -0.9898    0.3431   -3.0588
 ```
 
 
