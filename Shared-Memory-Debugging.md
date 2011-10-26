@@ -41,7 +41,7 @@ We also provide a shared memory wrapper for python in the `UPennalizers/Lib/Util
 
 ```python
 >>> import shm
->>> wcmRobot = shm.ShmWrapper('wcmRobot12brindza')
+>>> wcmRobot = shm.ShmWrapper('wcmRobot12nao')
 >>> wcmRobot.get_pose()
     array([-0.98981771,  0.34309482, -3.05884778])
 ```
