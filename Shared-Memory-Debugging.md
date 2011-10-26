@@ -11,13 +11,16 @@ write.
 
 Another benefit is the ability to access the shared memory segments from any language that supports C++ interoperability. We provide a shared memory interface for MATLAB and Python.
 
-Due to the way the shared memory segments are created in Lua there is some information not available outside of Lua. In order to connect to the segments from outside Lua you need to know the segment name
-
-
+Due to the way the shared memory segments are created in Lua there is some information not available outside of Lua. In order to connect to the segments from outside Lua you need to know the segment name. The [[shared memory| Shared Memory]] explains how these segment names are determined.
 
 ### MATLAB Shared Memory Interface
 
-Most of the debugging tools we provide are written using MATLAB. MATLAB is a very good tool for data analysis and visualization making it ideal for debugging. We provide a mex interface to the shared memory segments called ```mexshm```.
+Most of the debugging tools we provide are written using MATLAB. MATLAB is a very good tool for data analysis and visualization making it ideal for debugging. We provide a mex interface to the shared memory segments called `mexshm` and a wrapper for that `shm.m` that generates accessors and setters for the available variables.
+
+Example usage (from the UPennalizers/Lib/Util/Matlab directory):
+```matlab
+>> disp(3)
+```
 
 
 
