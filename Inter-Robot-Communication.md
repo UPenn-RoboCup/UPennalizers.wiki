@@ -68,7 +68,7 @@ We use the name field of the array to distinguish between different arrays and a
 '[array name].[array id (count)].[part number].[total number of parts]'
 ```
 
-We provide a function, _serialization.serialize_array_, that converts a given userdata array into the table format for serialization.
+We provide a function, _serialization.serialize_array_, that converts a given userdata array into the table format for serialization. The following example shows how to use it to serialize a userdata array:
 
 ```lua
 > require('serialization');
@@ -107,4 +107,4 @@ width	160
 
 ## UDP Communication
 
-After the data is serialized it needs to actually be sent over the network to the other robots. t
+After the data is serialized it needs to actually be sent over the network to the other robots.
