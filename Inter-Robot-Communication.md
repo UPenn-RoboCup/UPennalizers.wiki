@@ -7,3 +7,14 @@ Communication between the robots is done through a wireless network. Periodicall
 * Time sent
 * Time received
 
+## Lua Serialization
+
+We use serialized Lua data structures as the payload of the UDP packets. The _serialization.lua_ module provides the necessary functions for serializing and de-serializing the Lua data structures.
+
+
+
+
+### Large Arrays
+
+## UDP Communication
+
