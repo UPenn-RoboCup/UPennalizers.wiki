@@ -21,6 +21,7 @@
 <li> [[Kick Engine]]
 <li> [[Vision]]
 <li> [[Localization]]
+<li> [[Team Coordination]]
 </ol>
 
 <li> Implementation/Tutorials
