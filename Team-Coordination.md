@@ -43,7 +43,7 @@ R(x<sub>i</sub> , y<sub>i</sub> ) = (&Delta;x, &Delta;y)
 
 The most important thing in RoboCup is to know the location of the ball. For this reason we define the orientation of each robot, independent of the role, to always have the body facing the ball.
 
-The attacker has the most important job which is to get to and control the ball. Therefore the potential field for the attacker is based on solely on the ball position, directing the robot to the ball as depicted in Figure~\ref{fig:attacker}. Let _(x<sub>b</sub> , y<sub>b</sub> )_ denote the position of the ball.
+The attacker has the most important job which is to get to and control the ball. Therefore the potential field for the attacker is based on solely on the ball position, directing the robot to the ball as depicted below. Let _(x<sub>b</sub> , y<sub>b</sub> )_ denote the position of the ball.
 
 <p align="center"><i>
 Attacker = A(x<sub>b</sub> , y<sub>b</sub> )
