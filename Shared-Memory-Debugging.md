@@ -1,4 +1,4 @@
-As mentioned [[here | Shared Memory]], is the main source of inter-process communication that the system uses. One benefit that comes naturally from the shared memory interface is the ability to monitor the program state from outside the program itself.
+As mentioned previously, [[shared memory | Shared Memory]] is the main source of inter-process communication that the system uses. One benefit that comes naturally from the shared memory interface is the ability to monitor the program state from outside the program itself.
 
 All of the important information in our applications is stored into a shared memory segment. At anytime during the program execution you can connect to the shared memory segments and view the current values.
 
