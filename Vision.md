@@ -20,7 +20,7 @@ Field line recognition decreases the need for robots to actively search for land
 chase the ball more effectively. The first step in line identification is to find white pixels that neighbor pixels of field green color. Once these pixels are located, a Hough transform is used
 to search for relevant line directions.
 
-In the Hough transform, each possible line pixel __(x,y)__ in the image is transformed into a discrete set of points __(&theta;<sub>i</sub>, r<sub>i</sub>)__ which satisfy: __x * cos(&theta;<sub>i</sub>) + y * sin(&theta;<sub>i</sub>) = r<sub>i</sub>__
+In the Hough transform, each possible line pixel __(x,y)__ in the image is transformed into a discrete set of points __(&theta;<sub>i</sub>, r<sub>i</sub>)__ which satisfy:<br>__x * cos(&theta;<sub>i</sub>) + y * sin(&theta;<sub>i</sub>) = r<sub>i</sub>__
 
 <p align="center"><img src="https://fling.seas.upenn.edu/~robocup/files/figures/hough.png" /><br>Hough transformation for field line detection in images.</p>
 
