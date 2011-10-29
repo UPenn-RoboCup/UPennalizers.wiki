@@ -11,7 +11,7 @@ Once pixels in the image are classified according to their colors, they are segm
 objects by comparing various image statistics of the regions. These statistics include the bounding box of the region, the centroid location, and the chord lengths in the region. In this manner, the
 location of the ball and goal posts are detected.
 
-<p align="center"><img src="https://fling.seas.upenn.edu/~robocup/files/figures/vision_visualization.png" alt="Vision Visualizer" width="50%"/><br>Object Detection Visualizer</p>
+<p align="center"><img src="https://fling.seas.upenn.edu/~robocup/files/figures/vision_visualization.png" alt="Vision Visualizer" width=320/><br>Object Detection Visualizer</p>
 
 
 ### Field Lines
