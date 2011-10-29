@@ -50,11 +50,13 @@ The Nao get-up routines will only work if the wrists are taped in the correct wa
 
 Tape the wrists so that the seams on the forearm and hand match up, with the palms facing inwards. 
 
-The following pictures were taken while all joints were zeroed: 
+ 
 
+<p align="center">
 <img width="405px" width="228px" src="http://www.seas.upenn.edu/~robocup/files/taped_wrists_side.jpg"/>
 <img width="405px" width="228px" src="http://www.seas.upenn.edu/~robocup/files/taped_wrists_top.jpg"/>
-
+<br>When taped, the Nao wrists should look like this (the pictures were taken while all joints were zeroed).
+</p>
 
 ## Networking
 
