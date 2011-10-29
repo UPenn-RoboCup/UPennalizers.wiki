@@ -20,9 +20,9 @@ Field line recognition decreases the need for robots to actively search for land
 chase the ball more effectively. The first step in line identification is to find white pixels that neighbor pixels of field green color. Once these pixels are located, a Hough transform is used
 to search for relevant line directions.
 
-In the Hough transform, each possible line pixel __(x,y)__ in the image is transformed into a discrete set of points __(&theta;<sub>i</sub>, r<sub>i</sub>)__ which satisfy:<br>__x * cos(&theta;<sub>i</sub>) + y * sin(&theta;<sub>i</sub>) = r<sub>i</sub>__
+In the Hough transform, each possible line pixel _(x, y)_ in the image is transformed into a discrete set of points _(&theta;<sub>i</sub> , r<sub>i</sub> )_ which satisfy:<br>_x * cos(&theta;<sub>i</sub> ) + y * sin(&theta;<sub>i</sub> ) = r<sub>i</sub>_
 
 <p align="center"><img src="https://fling.seas.upenn.edu/~robocup/files/figures/hough.png" /><br>Hough transformation for field line detection in images.</p>
 
 
-The pairs __(&theta;<sub>i</sub>, r<sub>i</sub>)__ are accumulated in a matrix structure where lines appear as large values as shown. To speed the search for relevant lines, our implementation only considers possible line directions that are either parallel or perpendicular to the maximal value of the accumulator array. Once these lines are located, they are identified as either interior or exterior field lines based upon their position, then used to aid in localization.
+The pairs _(&theta;<sub>i</sub> , r<sub>i</sub>)_ are accumulated in a matrix structure where lines appear as large values as shown. To speed the search for relevant lines, our implementation only considers possible line directions that are either parallel or perpendicular to the maximal value of the accumulator array. Once these lines are located, they are identified as either interior or exterior field lines based upon their position, then used to aid in localization.
