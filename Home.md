@@ -19,6 +19,7 @@
 <ol type="a">
 <li> [[Walk Engine]]
 <li> [[Kick Engine]]
+<li> [[Vision]]
 <li> [[Localization]]
 </ol>
 
