@@ -11,7 +11,8 @@ Once pixels in the image are classified according to their colors, they are segm
 objects by comparing various image statistics of the regions. These statistics include the bounding box of the region, the centroid location, and the chord lengths in the region. In this manner, the
 location of the ball and goal posts are detected.
 
-<img align="middle" src="https://fling.seas.upenn.edu/~robocup/files/figures/vision_visualization.png" alt="Vision Visualizer" /> 
+<p align="center"><img src="https://fling.seas.upenn.edu/~robocup/files/figures/vision_visualization.png" alt="Vision Visualizer" width="50%"/><br>Object Detection Visualizer</p>
+
 
 ### Field Lines
 
@@ -21,7 +22,7 @@ to search for relevant line directions.
 
 In the Hough transform, each possible line pixel `(x,y)` in the image is transformed into a discrete set of points `(theta_i, r_i)` which satisfy: `x * cos(theta_i) + y * sin(theta) = r_i`
 
-<img align="center" src="https://fling.seas.upenn.edu/~robocup/files/figures/hough.png" alt="Hough transformation for field line detection in images." /> 
+<p align="center"><img src="https://fling.seas.upenn.edu/~robocup/files/figures/hough.png" /><br>Hough transformation for field line detection in images.</p>
 
 
 The pairs `(theta_i, r_i)` are accumulated in a matrix structure where lines appear as large values as shown. To speed the search for relevant lines, our implementation only considers possible line directions that are either parallel or perpendicular to the maximal value of the accumulator array. Once these lines are located, they are identified as either interior or exterior field lines based upon their position, then
