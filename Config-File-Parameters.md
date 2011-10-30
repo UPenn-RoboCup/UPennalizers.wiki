@@ -31,46 +31,46 @@ This is also beneficial for sharing sets of parameters between two different con
 <table border="0">
 
 <tr><td colspan="2">High level overiew of the necessary configuration tables:</td></tr>
-<tr><td><b>platform</b></td><td>
+<tr><td>platform</td><td>
 Name of the current running robot platform.
 </td></tr>
-<tr><td><b>dev</b></td><td>
+<tr><td>dev</td><td>
 Names of the platform dependent device interfaces.
 </td></tr>
-<tr><td><b>game</b></td><td>
+<tr><td>game</td><td>
 Parameters relevant to the game including player id and team number.
 </td></tr>
-<tr><td><b>fsm</b></td><td>
+<tr><td>fsm</td><td>
 Names of the finite state machines to use.
 </td></tr>
-<tr><td><b>camera</b></td><td>
+<tr><td>camera</td><td>
 Physical camera parameters including focal length, image size and camera settings.
 </td></tr>
-<tr><td><b>vision</b></td><td>
+<tr><td>vision</td><td>
 Parameters relevant to the Vision system.
 </td></tr>
-<tr><td><b>world</b></td><td>
+<tr><td>world</td><td>
 Localization parameters and landmark positions.
 </td></tr>
-<tr><td><b>team</b></td><td>
+<tr><td>team</td><td>
 Team coordination parameters.
 </td></tr>
-<tr><td><b>head</b></td><td>
+<tr><td>head</td><td>
 Head parameters including camera positions and neck limits.
 </td></tr>
-<tr><td><b>km</b></td><td>
+<tr><td>km</td><td>
 Names of keyframe files.
 </td></tr>
-<tr><td><b>sit</b></td><td>
+<tr><td>sit</td><td>
 Parameters relevant to the sit module.
 </td></tr>
-<tr><td><b>stance</b></td><td>
+<tr><td>stance</td><td>
 Parameters relevant to the stance module.
 </td></tr>
-<tr><td><b>kick</b></td><td>
+<tr><td>kick</td><td>
 Parameters relevant to the IK kick engine module.
 </td></tr>
-<tr><td><b>walk</b></td><td>
+<tr><td>walk</td><td>
 Parameters relevant to the ZMP walk engine module.
 </td></tr>
 
@@ -86,37 +86,37 @@ The following sections provide a detailed description of the parameters in each 
 
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 
-<tr><td><b>ncamera</b></td><td>int</td><td>
+<tr><td>ncamera</td><td>int</td><td>
 Number of cameras on the robot.
 </td></tr>
-<tr><td><b>switchFreq</b></td><td>int</td><td>
+<tr><td>switchFreq</td><td>int</td><td>
 Frequency to switch between the cameras in auto switch mode. Will switch every _switchFreq_ images.
 </td></tr>
-<tr><td><b>width</b></td><td>int</td><td>
+<tr><td>width</td><td>int</td><td>
 Width of the raw YUYV image in pixels.
 </td></tr>
-<tr><td><b>height</b></td><td>int</td><td>
+<tr><td>height</td><td>int</td><td>
 Height of the raw YUYV image in pixels.
 </td></tr>
-<tr><td><b>x_center</b></td><td>int</td><td>
+<tr><td>x_center</td><td>int</td><td>
 Horizontal center of the raw YUYV image in pixels.
 </td></tr>
-<tr><td><b>y_center</b></td><td>int</td><td>
+<tr><td>y_center</td><td>int</td><td>
 Vertical center of the raw YUYV image in pixels.
 </td></tr>
-<tr><td><b>focal_length</b></td><td>int</td><td>
+<tr><td>focal_length</td><td>int</td><td>
 Focal length of the camera in pixels.
 </td></tr>
-<tr><td><b>focal_base</b></td><td>int</td><td>
+<tr><td>focal_base</td><td>int</td><td>
 Focal length of the camera in pixels.
 </td></tr>
-<tr><td><b>auto_param</b></td><td>array</td><td>
+<tr><td>auto_param</td><td>array</td><td>
 Array of camera parameter tables. These should be the parameters for any _auto_ settings for the camera (auto exposure, auto gain, etc.). These parameters are set before those in the _param_ array.
 </td></tr>
-<tr><td><b>param</b></td><td>array</td><td>
+<tr><td>param</td><td>array</td><td>
 Array of camera parameter tables. The array should contain all other available parameters not specified in the _auto_param_ array.These parameters are set after those in the _auto_param_ array.
 </td></tr>
-<tr><td><b>lut_file</b></td><td>string</td><td>
+<tr><td>lut_file</td><td>string</td><td>
 Name of the look up table to use for color classification.
 </td></tr>
 
