@@ -1,3 +1,30 @@
+We use a configuration file to make changing between robots and location specific parameters easy. The configuration file loaded by the code is whatever file is named _Player/Config/Config.lua_. Normally we use a soft link to set the configuration file to one of the configurations we have.
+
+For example, to set the config file to the Nao Webots one:
+```
+ln -s Config_Webots.lua Config.lua
+```
+
+The parameters are just table values contained in the Lua module.
+
+### Split Config Files
+
+As the project has grown in size so has the number of configuration parameters. Keeping all the parameters in one file can become unwieldy. We provide a method for splitting up the complete configuration between multiple files.
+
+The loadconfig function will load the parameters from another config file into the current one:
+```lua
+function loadconfig(configName)
+  local localConfig=require(configName);
+  for k,v in pairs(localConfig) do
+    Config[k]=localConfig[k];
+  end 
+end
+
+loadconfig('Config_Nao_World')
+```
+
+This is also beneficial for sharing sets of parameters between two different configurations without having to keep two copies. (_e.g._ the _Config_Nao_World.lua_ configuration is used by both the Webots Nao code and the actual Nao robot code)
+
 ## Under Construction ##
 The config file parameters are explained below. They are similar for OP.   
 
