@@ -147,6 +147,32 @@ Name of the look up table to use for color classification.
 
 </table>
 
+### world
+
+<table>
+
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+
+<tr><td>n</td><td>int</td><td>Number of particles to use in the particle filter.</td></tr>
+<tr><td>xLineBoundary</td><td>float</td><td>Distance to the x-axis boundary from the center.</td></tr>
+<tr><td>yLineBoundary</td><td>float</td><td>Distance to the y-axis boundary from the center.</td></tr>
+<tr><td>xMax</td><td>float</td><td>Maximum valid distance the robot can be along the x-axis, from the center.</td></tr>
+<tr><td>yMax</td><td>float</td><td>Maximum valid distance the robot can be along the y-axis, from the center.</td></tr>
+<tr><td>goalWidth</td><td>float</td><td>Width of the goal (post center to center).</td></tr>
+<tr><td>postYellow</td><td>array</td><td>TODO</td></tr>
+<tr><td>postCyan</td><td>array</td><td>TODO</td></tr>
+<tr><td>spot</td><td>array</td><td>TODO</td></tr>
+<tr><td>landmarkCyan</td><td>array</td><td>Position of the cyan landmark in the world.</td></tr>
+<tr><td>landmarkYellow</td><td>array</td><td>Position of the yellow landmark in the world.</td></tr>
+<tr><td>cResample</td><td>int</td><td>Interval to resample the particle filter.</td></tr>
+<tr><td>odomScale</td><td>array</td><td>Scaling factor of the odometry estimates. `{x, y, a}`</td></tr>
+<tr><td>rGoalFilter</td><td>float</td><td>Radius weight to use for goal detections in the particle filter.</td></tr>
+<tr><td>aGoalFilter</td><td>float</td><td>Angle weight to use for goal detections in the particle filter.</td></tr>
+<tr><td>rPostFilter</td><td>float</td><td>Radius weight to use for post detections in the particle filter.</td></tr>
+<tr><td>aPostFilter</td><td>float</td><td>Angle weight to use for post detections in the particle filter.</td></tr>
+
+</table>
+
 
 
 ## Locomotion ##
@@ -208,38 +234,3 @@ Name of the look up table to use for color classification.
    
     walk.jointFeedbackOn = false;   
 --Turn joint encoder-based feedback on    
-
-## Localization
-### Config_Nao_World.lua
-#### TODO
---Localization parameters 
-
-    world={};  
-    world.n = 100;  
-    world.xLineBoundary = 3.0;  
-    world.yLineBoundary = 2.0;  
-    world.xMax = 3.2;  
-    world.yMax = 2.2;  
-    world.goalWidth = 1.40;  
-    world.ballYellow= {{3.0,0.0}};  
-    world.ballCyan= {{-3.0,0.0}};  
-    world.postYellow = {};  
-    world.postYellow[1] = {3.0, 0.70};  
-    world.postYellow[2] = {3.0, -0.70};  
-    world.postCyan = {};  
-    world.postCyan[1] = {-3.0, -0.70};  
-    world.postCyan[2] = {-3.0, 0.70};  
-    world.spot = {};  
-    world.spot[1] = {-1.20, 0};  
-    world.spot[2] = {1.20, 0};  
-    world.landmarkCyan = {0.0, -2.4};  
-    world.landmarkYellow = {0.0, 2.4};  
-    world.cResample = 10; --Resampling interval  
-    world.odomScale = {1.06, 1.06, 0.97};  
-
--- filter weights  
-
-    world.rGoalFilter = 0.02;  
-    world.aGoalFilter = 0.05;  
-    world.rPostFilter = 0.02;  
-    world.aPostFilter = 0.20;  
