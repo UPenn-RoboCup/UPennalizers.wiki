@@ -25,6 +25,63 @@ loadconfig('Config_Nao_World')
 
 This is also beneficial for sharing sets of parameters between two different configurations without having to keep two copies. (_e.g._ the _Config_Nao_World.lua_ configuration is used by both the Webots Nao code and the actual Nao robot code)
 
+
+# Parameters
+
+<table border="0">
+
+<tr><td colspan="2">High level overiew of the necessary configuration tables:</td></tr>
+<tr><td><b>platform</b></td><td>
+Name of the current running robot platform.
+</td></tr>
+<tr><td><b>dev</b></td><td>
+Names of the platform dependent device interfaces.
+</td></tr>
+<tr><td><b>game</b></td><td>
+Parameters relevant to the game including player id and team number.
+</td></tr>
+<tr><td><b>fsm</b></td><td>
+Names of the finite state machines to use.
+</td></tr>
+<tr><td><b>camera</b></td><td>
+Physical camera parameters including focal length, image size and camera settings.
+</td></tr>
+<tr><td><b>vision</b></td><td>
+Parameters relevant to the Vision system.
+</td></tr>
+<tr><td><b>world</b></td><td>
+Localization parameters and landmark positions.
+</td></tr>
+<tr><td><b>team</b></td><td>
+Team coordination parameters.
+</td></tr>
+<tr><td><b>head</b></td><td>
+Head parameters including camera positions and neck limits.
+</td></tr>
+<tr><td><b>km</b></td><td>
+Names of keyframe files.
+</td></tr>
+<tr><td><b>sit</b></td><td>
+Parameters relevant to the sit module.
+</td></tr>
+<tr><td><b>stance</b></td><td>
+Parameters relevant to the stance module.
+</td></tr>
+<tr><td><b>kick</b></td><td>
+Parameters relevant to the IK kick engine module.
+</td></tr>
+<tr><td><b>walk</b></td><td>
+Parameters relevant to the ZMP walk engine module.
+</td></tr>
+
+</table>
+
+
+The following sections provide a detailed description of the parameters in each table.
+
+
+
+
 ## Under Construction ##
 The config file parameters are explained below. They are similar for OP.   
 
