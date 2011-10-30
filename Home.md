@@ -33,7 +33,7 @@
 <li> <a href="http://www.seas.upenn.edu/~robocup/files/docs/index.html">Platform Specific Library APIs</a>
 </ol>
 
-<li> Debugging
+<li> Debugging Tools
 <ol type="a">
 <li> [[Debug Printing]]
 <li> [[Shared Memory Debugging]]
