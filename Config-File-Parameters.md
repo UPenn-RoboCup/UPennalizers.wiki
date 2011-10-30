@@ -142,7 +142,7 @@ Name of the look up table to use for color classification.
 <tr><td>store_goal_detections</td><td>int</td><td>Flag to indicate that images where a goal was detected should be copied to shared memory.</td></tr>
 <tr><td>store_ball_detections</td><td>int</td><td>Flag to indicate that images where a ball was detected should be copied to shared memory.</td></tr>
 <tr><td>ballColor</td><td>int</td><td>The label color of the ball.</td></tr>
-<tr><td>goal1Color</td><td>int</td><td>The label color of the first goal. (Should be consistent with the goal order in the _world_ configuration)</td></tr>
+<tr><td>goal1Color</td><td>int</td><td>The label color of the first goal. (Should be consistent with the goal order in the <i>world</i> configuration)</td></tr>
 <tr><td>goal2Color</td><td>int</td><td>The label color of the second goal. (Should be consistent with the goal order in the _world_ configuration)</td></tr>
 
 </table>
