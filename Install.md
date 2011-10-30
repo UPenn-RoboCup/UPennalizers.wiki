@@ -29,3 +29,6 @@ make macosx
 sudo make install
 ```
 
+### Nao Robot
+
+If you plan on using the Nao robot we recommend setting up a virtual machine using the Ubuntu instructions in order get the cross compilation to work correctly. We do not have a way to compile the code natively on a Mac at this time.
