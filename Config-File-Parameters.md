@@ -80,7 +80,7 @@ Parameters relevant to the ZMP walk engine module.
 The following sections provide a detailed description of the parameters in each table.
 
 
-### Camera
+### camera
 
 <table>
 
@@ -122,70 +122,32 @@ Name of the look up table to use for color classification.
 
 </table>
 
+### vision
+
+<table>
+
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+
+<tr><td>maxFPS</td><td>int</td><td>Maximum frame rate to allow the Vision algorithms to run at. Allows the user to throttle the vision process if it is taking up too much CPU.</td></tr>
+<tr><td>scaleB</td><td>int</td><td>Size, in pixels, to scale the labeled image in the bit-or process.</td></tr>
+<tr><td>ball_diameter</td><td>float</td><td>Diameter of the ball in meters.</td></tr>
+<tr><td>ball_height_max</td><td>float</td><td>Maximum height we expect to detect the ball, in the robots Head frame.</td></tr>
+<tr><td>check_for_ground</td><td>int</td><td>Flag to indicate that the ball detector should use the ground check.</td></tr>
+<tr><td>yellow_goal_count_thres</td><td>int</td><td>Yellow pixel threshold to run the yellow goal detection. If there are less than this number of yellow pixels in the image the yellow goal detection is skipped.</td></tr>
+<tr><td>enable_line_detection</td><td>int</td><td>Flag to indicate if the line detection should be run.</td></tr>
+<tr><td>enable_spot_detection</td><td>int</td><td>Flag to indicate if the spot detection should be run.</td></tr>
+<tr><td>enable_midfield_landmark_detection</td><td>int</td><td>Flag to indicate if the midfield landmark detection should be run. (used in the NSL)</td></tr>
+<tr><td>copy_image_to_shm</td><td>int</td><td>Flag to enable copying the images to shared memory for debuggging.</td></tr>
+<tr><td>store_all_images</td><td>int</td><td>Flag to indicate that all images should be copied to shared memory.</td></tr>
+<tr><td>store_goal_detections</td><td>int</td><td>Flag to indicate that images where a goal was detected should be copied to shared memory.</td></tr>
+<tr><td>store_ball_detections</td><td>int</td><td>Flag to indicate that images where a ball was detected should be copied to shared memory.</td></tr>
+<tr><td>ballColor</td><td>int</td><td>The label color of the ball.</td></tr>
+<tr><td>goal1Color</td><td>int</td><td>The label color of the first goal. (Should be consistent with the goal order in the _world_ configuration)</td></tr>
+<tr><td>goal2Color</td><td>int</td><td>The label color of the second goal. (Should be consistent with the goal order in the _world_ configuration)</td></tr>
+
+</table>
 
 
-
-
-
-### Config_Nao_Vision.lua ###
-
-    color = {};  
--- determines which binary digit signifies each of the colors used
-
-    vision.maxFPS = 30;  
--- Max number of frames that will be processed in a second.  
-
-    vision.scaleB = 4;  
--- scale factor for shrinking label A into label B
-
-    vision.ball_diameter = 0.065;  
--- diameter of ball
-
-    vision.ball_height_max = -0.20;  
--- maximum height in world coordinates (in z direction) that we assume a ball will go - no robots kick the ball in the air, so this is low
-
-    vision.yellow_goal_count_thres = 150;  
--- check for a yellow goal if there is at least this many yellow pixels? *Check this*
-
-
-    vision.enable 
-turns on and off many of the detection algorithms, so certain expensive processes can be turned off
-
-    vision.enable_line_detection  
--- binary: enables line detection
-
-    vision.enable_spot_detection  
--- binary: enables spot detection
-
-    vision.enable_midfield_landmark_detection  
--- binary: enables landmark detection (this is always 0 for SPL)
-
-    vision.enable_velocity_detection  
--- binary: enables velocity filter (always 0: Velocity is not implemented in this version of the code)
-
-
-    vision.copy_image_to_shm = 1;  
--- use this to enable copying images to shm (for colortables, testing)
-
-    vision.store_all_images = 1;  
--- use this to enable storing all images
-
-    vision.store_goal_detections = 0;  
--- use this to enable storing images where the goal was detected
-
-    vision.store_ball_detections = 0;  
--- use this to enable storing images where the ball was detected
- 
-    vision.check_for_ground = 1;  
--- use this to enable ground check
-
-
-    vision.use_point_goal = 0;  
--- use this to substitute goal check with blue/yellow ball check
-
-    vision.ballColor = color.orange;
-    vision.goal1Color = color.yellow;
-    vision.goal2Color = color.cyan;
 
 ## Locomotion ##
 #### TODO: Config_Nao_Kick.lua
