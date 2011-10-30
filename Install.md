@@ -19,6 +19,14 @@ In order to compile the our NaoQi module you need to set the environment variabl
 
 ## Mac OSX
 
+Install MacPorts. Follow the instructions [here](http://www.macports.org/install.php).
+
+Install boost:
+
+```shell
+sudo port install boost
+```
+
 Install Lua:
 
 ```shell
