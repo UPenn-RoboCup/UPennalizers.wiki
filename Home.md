@@ -29,6 +29,7 @@
 <li> [[Shared Memory]]
 <li> [[World Model]]
 <li> [[Keyframing | Keyframing-Motion]]
+<li> [[Inter-Robot Communication | Inter Robot Communication]]
 <li> <a href="http://www.seas.upenn.edu/~robocup/files/docs/index.html">Platform Specific Library APIs</a>
 </ol>
 
