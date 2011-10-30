@@ -27,7 +27,6 @@ This is also beneficial for sharing sets of parameters between two different con
 
 
 # Parameters
-
 <table border="1">
 
 <tr><th rowspan="2">Table</th><th colspan="3">Table Overview</th>
@@ -66,9 +65,9 @@ This is also beneficial for sharing sets of parameters between two different con
   <tr><td>x_center</td><td>int</td><td>Horizontal center of the raw YUYV image in pixels.</td></tr>
   <tr><td>y_center</td><td>int</td><td>Vertical center of the raw YUYV image in pixels.</td></tr>
   <tr><td>focal_length</td><td>int</td><td>Focal length of the camera in pixels.</td></tr>
-  <tr><td>focal_base</td><td>int</td><td>Focal length of the camera in pixels.</td></tr>
-  <tr><td>auto_param</td><td>array</td><td>Array of camera parameter tables. These should be the parameters for any <i>auto</i> settings for the camera (auto exposure, auto gain, etc.). These parameters are set before those in the <i>param</i> array.</td></tr>
-  <tr><td>param</td><td>array</td><td>Array of camera parameter tables. The array should contain all other available parameters not specified in the <i>auto_param</i> array.These parameters are set after those in the <i>auto_param</i> array.</td></tr>
+  <tr><td>focal_base</td><td>int</td><td>Width, in pixels, of the image size used in the focal length calculation..</td></tr>
+  <tr><td>auto_param</td><td>array<sup>cam_param</sup></td><td>Array of camera parameter tables. These should be the parameters for any <i>auto</i> settings for the camera (auto exposure, auto gain, etc.). These parameters are set before those in the <i>param</i> array.</td></tr>
+  <tr><td>param</td><td>array<sup>cam_param</sup></td><td>Array of camera parameter tables. The array should contain all other available parameters not specified in the <i>auto_param</i> array.These parameters are set after those in the <i>auto_param</i> array.</td></tr>
   <tr><td>lut_file</td><td>string</td><td>Name of the look up table to use for color classification.</td></tr>
 
 <tr><td rowspan="17" valign="top">vision</td><td colspan="3"><i>Parameters relevant to the Vision system.</i></td></tr>
@@ -173,7 +172,6 @@ This is also beneficial for sharing sets of parameters between two different con
 --xxx  
 --Deadband defines the range of values that will not be considered as perturbation  
 -->
-
 
 ## Example
 
