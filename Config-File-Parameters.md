@@ -173,3 +173,264 @@ This is also beneficial for sharing sets of parameters between two different con
 --xxx  
 --Deadband defines the range of values that will not be considered as perturbation  
 -->
+
+
+## Example
+
+The following is an example of a complete Config file:
+
+```lua
+module(..., package.seeall);
+
+require('vector')
+require('parse_hostname')
+
+
+-- Color Label Indexes
+color = {};
+color.orange = 1;
+color.yellow = 2;
+color.cyan = 4;
+color.field = 8;
+color.white = 16;
+
+
+-- Platform Parameters
+platform = {};
+platform.name = 'nao'
+
+
+-- Devive Interface Libraries
+dev = {};
+dev.body = 'NaoBody'; 
+dev.camera = 'NaoCam';
+dev.kinematics = 'NaoKinematics';
+dev.comm = 'NaoComm';
+dev.monitor_comm = 'NaoMonitorComm';
+dev.game_control = 'NaoGameControl';
+dev.walk = 'NaoWalk';
+dev.kick = 'NaoKick';
+
+
+-- Game Parameters
+game = {};
+game.teamNumber = 26;
+game.playerID = parse_hostname.get_player_id();
+game.robotID = game.playerID;
+game.teamColor = parse_hostname.get_team_color();
+game.nPlayers = 4;
+
+
+-- FSM Parameters
+fsm = {};
+fsm.game = 'RoboCup';
+if (game.playerID == 1) then
+  fsm.body = {'NaoGoalie'};
+  fsm.head = {'NaoGoalie'};
+else
+  fsm.body = {'NaoDribble'};
+  fsm.head = {'NaoPlayer'};
+end
+
+
+-- Team Parameters
+team = {};
+team.msgTimeout = 5.0;
+team.nonAttackerPenalty = 6.0;
+team.nonDefenderPenalty = 0.5;
+
+
+--Head Parameters
+head = {};
+head.camOffsetZ = 0.41;
+head.pitchMin = -35*math.pi/180;
+head.pitchMax = 30*math.pi/180;
+head.yawMin = -120*math.pi/180;
+head.yawMax = 120*math.pi/180;
+head.cameraPos = {{0.05390, 0.0, 0.06790},
+                  {0.04880, 0.0, 0.02381}}; 
+head.cameraAngle = {{0.0, 0.0, 0.0},
+                    {0.0, 40*math.pi/180, 0.0}};
+head.neckZ = 0.14;
+head.neckX = 0;  
+head.bodyTilt = 0;
+
+
+-- Keyframe Files
+km = {};
+km.kick_right = 'km_Nao_KickForwardRight.lua';
+km.kick_left = 'km_Nao_KickForwardLeft.lua';
+km.standup_front = 'km_Nao_StandupFromFrontFaster.lua';
+km.standup_back = 'km_Nao_StandupFromBackFasterNew.lua';
+
+
+-- Sitting Parameters
+sit = {};
+sit.bodyHeight = 0.22;
+sit.supportX = 0;
+sit.dpLimit = vector.new({.1,.01,.03,.1,.3,.1});
+
+
+-- Standing Parameters
+stance = {};
+stance.dpLimit = vector.new({.04, .03, .04, .05, .4, .1});
+stance.delay = 80;
+
+
+-- Camera Parameters
+camera = {};
+camera.ncamera = 2;
+camera.switchFreq = 5;
+camera.width = 320;
+camera.height = 240;
+camera.x_center = 160;
+camera.y_center = 120;
+camera.focal_length = 383;
+camera.focal_base = 320;
+camera.auto_param = {};
+camera.auto_param[1] = {key='auto_exposure',      val={0, 0}};
+camera.auto_param[2] = {key='auto_white_balance', val={0, 0}};
+camera.auto_param[3] = {key='autogain',           val={0, 0}};
+camera.param = {};
+camera.param[1] = {key='exposure',      val={150, 150}};
+camera.param[2] = {key='gain',          val={113, 113}};
+camera.param[3] = {key='brightness',    val={89, 89}};
+camera.param[4] = {key='contrast',      val={64, 64}};
+camera.param[5] = {key='saturation',    val={215, 215}};
+camera.param[6] = {key='red_balance',   val={67, 67}};
+camera.param[7] = {key='blue_balance',  val={160, 160}};
+camera.param[8] = {key='hue',           val={0, 0}};
+camera.lut_file = 'lut_grasp_green_lines.raw';
+
+
+-- Vision Parameters
+vision = {};
+vision.maxFPS = 30;
+vision.scaleB = 4;
+vision.ball_diameter = 0.065;
+vision.ball_height_max = -0.20;
+vision.yellow_goal_count_thres = 150;
+vision.enable_line_detection = 1;
+vision.enable_spot_detection = 0;
+vision.enable_midfield_landmark_detection = 0;
+vision.enable_velocity_detection = 0;
+vision.copy_image_to_shm = 1;
+vision.store_all_images = 1;
+vision.store_goal_detections = 0;
+vision.store_ball_detections = 0;
+vision.check_for_ground = 1;
+vision.use_point_goal = 0;
+vision.ballColor = color.orange;
+vision.goal1Color = color.yellow;
+vision.goal2Color = color.cyan;
+
+
+-- World Parameters 
+world = {};
+world.n = 100;
+world.xLineBoundary = 3.0;
+world.yLineBoundary = 2.0;
+world.xMax = 3.2;
+world.yMax = 2.2;
+world.goalWidth = 1.40;
+world.ballYellow= {{3.0,0.0}};
+world.ballCyan= {{-3.0,0.0}};
+world.postYellow = {};
+world.postYellow[1] = {3.0, 0.70};
+world.postYellow[2] = {3.0, -0.70};
+world.postCyan = {};
+world.postCyan[1] = {-3.0, -0.70};
+world.postCyan[2] = {-3.0, 0.70};
+world.spot = {};
+world.spot[1] = {-1.20, 0};
+world.spot[2] = {1.20, 0};
+world.landmarkCyan = {0.0, -2.4};
+world.landmarkYellow = {0.0, 2.4};
+world.cResample = 10;
+world.odomScale = {1.06, 1.0, 0.97};
+world.rGoalFilter = 0.02;
+world.aGoalFilter = 0.05;
+world.rPostFilter = 0.02;
+world.aPostFilter = 0.20;
+
+
+-- Walk Parameters
+walk = {};
+walk.tStep = 0.45;
+walk.tZmp = 0.17;
+walk.bodyHeight = 0.31;
+walk.stepHeight = 0.018;
+walk.footY = 0.0475;
+walk.supportX = 0.020;
+walk.supportY = 0.003;
+walk.hipPitchCompensation = 0;
+walk.anklePitchCompensation = -3*math.pi/180;
+walk.anklePitchComp = {0, 0};
+walk.tSensorDelay = 0.035;
+walk.torsoSensorGainX = 0.0;
+walk.torsoSensorGainY = 0.01;
+walk.phSingle = {0.16, 0.84};
+walk.maxX = {-.06, .06};
+walk.maxY = {-.045, .045};
+walk.maxZ = {-.3, .3};
+walk.fsr_threshold = 0.3;
+walk.tDelayBalance = .6;
+walk.gyroFactor = 0.001;
+walk.ankleImuParamX = {0.15, -0.40*walk.gyroFactor, 1*math.pi/180, 5*math.pi/180};
+walk.kneeImuParamX = {0.1, -0.3*walk.gyroFactor, .5*math.pi/180, 5*math.pi/180};
+walk.ankleImuParamY = {0.10, -2.5*walk.gyroFactor, .5*math.pi/180, 5*math.pi/180};
+walk.hipImuParamY = {0.1, -0.3*walk.gyroFactor, .5*math.pi/180, 5*math.pi/180};
+walk.delay = 2;
+walk.imuOn = true;
+walk.fsrOn = true;
+walk.jointFeedbackOn = false;
+walk.qLArm = math.pi/180*vector.new({105, 12, -85, -30});
+walk.qRArm = math.pi/180*vector.new({105, -12, 85, 30});
+
+
+-- Kick Parameters
+kick={}
+kick.tSensorDelay = 0.10;
+kick.torsoSensorParamX = {1-math.exp(-.010/0.2), 0} 
+kick.torsoSensorParamY = {1-math.exp(-.010/0.2), 0}
+gyroFactor = 0.001;
+kick.ankleImuParamX = {0.1, -0.3*gyroFactor, 1*math.pi/180, 5*math.pi/180};
+kick.kneeImuParamX  = {0.1, -0.4*gyroFactor, .5*math.pi/180, 5*math.pi/180};
+kick.ankleImuParamY = {0.1, -0.7*gyroFactor, .5*math.pi/180, 5*math.pi/180};
+kick.hipImuParamY   = {0.1, -0.3*gyroFactor, .5*math.pi/180, 5*math.pi/180};
+kick.armImuParamX   = {0.0, -10*gyroFactor, 20*math.pi/180, 45*math.pi/180};
+kick.armImuParamY   = {0.0, -10*gyroFactor, 20*math.pi/180, 45*math.pi/180};
+kick.qLArm = math.pi/180*vector.new({105, 20, -85, -30});
+kick.qRArm = math.pi/180*vector.new({105, -20, 85, 30});
+kick.armGain = 0.20;
+kick.supportCompL = vector.new({0, 0, 0}); 
+kick.supportCompR = vector.new({0, 0, 0} ); 
+kick.kickLeft = { {1, 0.6, {0,0,0}}, --Stabilize
+                  {1, 0.6, {0,-0.06,0}}, --COM slide
+                  {2, 0.3, {0,-0.06,0}, {-0.07,-0.03,0}, 0.07, 20*math.pi/180}, --Lifting
+                  {4, 0.3, {0,-0.06,0}, {0.20,0,0}, 0.04, -10*math.pi/180}, --Kicking
+                  {2, 0.6, {0,-0.06,0}, {-0.13,0.03,0}, 0, 0}, --Landing
+                  {1, 0.6, {0.00,-0.0, 0}}, --COM slide
+                  {1, 0.6, {0.00,-0.0, 0}}} --Stabilize
+kick.kickRight = {{1, 0.6, {0,0,0}}, --Stabilize
+                  {1, 0.6, {0,0.060,0}}, --COM slide
+                  {3, 0.3, {0,0.060,0}, {-0.07,0.03,0}, 0.07, 20*math.pi/180}, --Lifting
+                  {5, 0.3, {0,0.060,0}, {0.20,0,0},  0.04, -10*math.pi/180}, --Kicking
+                  {3, 0.6, {0,0.060,0}, {-0.13,-0.03,0}, 0, 0}, --Landing
+                  {1, 0.6, {0.00, 0.0, 0}}, --COM slide
+                  {1, 0.6, {0.00, 0.0, 0}}} --Stabilize
+kick.kickSideLeft = { {1, 1, {0,0,0}}, --Stabilize
+                      {1, 0.6, {0,-0.06,0}}, --COM slide
+                      {2, 0.6, {0,-0.06,0}, {-0.07,-0.03,0}, 0.07, 20*math.pi/180}, --Lifting
+                      {4, 0.3, {0,-0.06,0}, {0.20,0,0},  0.04, -10*math.pi/180}, --Kicking
+                      {2, 0.6, {0,-0.06,0}, {-0.07,0.030,0}, 0, 0}, --Landing
+                      {1, 0.6, {0.03,0, 0}}, --COM slide
+                      {1, 0.6, {0.03,0, 0}}} --Stabilize
+kick.kickSideRight = {{1, 1, {0,0,0}}, --Stabilize
+                      {1, 0.6, {0,0.060,0}}, --COM slide
+                      {3, 0.6, {0,0.060,0}, {-0.07,0.03,0}, 0.07, 20*math.pi/180}, --Lifting
+                      {5, 0.3, {0,0.060,0}, {0.20,0,0},  0.04, -10*math.pi/180}, --Kicking
+                      {3, 0.6, {0,0.060,0}, {-0.07,-0.030,0}, 0, 0}, --Landing
+                      {1, 0.6, {0.03, 0, 0}}, --COM slide
+                      {1, 0.6, {0.03, 0, 0}}} --Stabilize
+```
