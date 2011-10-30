@@ -36,14 +36,14 @@ This is also beneficial for sharing sets of parameters between two different con
   <tr><td>name</td><td>string</td><td>Name of the robot platform. (e.g. 'nao', 'op', 'webots')</td></tr>
 
 <tr><td rowspan="9" valign="top">dev</td><td colspan="3"><i>Names of the platform dependent device interfaces.</i></td></tr>
-  <tr><td>body</td><td>string</td><td>Name of the platform dependent Body module.</td></tr>
-  <tr><td>camera</td><td>string</td><td>Name of the platform dependent Camera module.</td></tr>
+  <tr><td>body</td><td>string</td><td>Name of the platform dependent <a href="http://www.seas.upenn.edu/~robocup/files/docs/modules/Body.html">Body</a> module.</td></tr>
+  <tr><td>camera</td><td>string</td><td>Name of the platform dependent <a href="http://www.seas.upenn.edu/~robocup/files/docs/modules/Camera.html">Camera</a> module.</td></tr>
   <tr><td>kinematics</td><td>string</td><td>Name of the platform dependent Kinematics module.</td></tr>
-  <tr><td>comm</td><td>string</td><td>Name of the platform dependent Comm module.</td></tr>
-  <tr><td>monitor_comm</td><td>string</td><td>Name of the platform dependent MonitorComm module.</td></tr>
-  <tr><td>game_control</td><td>string</td><td>Name of the platform dependent GameControl module.</td></tr>
-  <tr><td>walk</td><td>string</td><td>Name of the platform dependent Walk module.</td></tr>
-  <tr><td>kick</td><td>string</td><td>Name of the platform dependent Kick module.</td></tr>
+  <tr><td>comm</td><td>string</td><td>Name of the platform dependent <a href="http://www.seas.upenn.edu/~robocup/files/docs/modules/Comm.html">Comm</a> module.</td></tr>
+  <tr><td>monitor_comm</td><td>string</td><td>Name of the platform dependent <a href="http://www.seas.upenn.edu/~robocup/files/docs/modules/Comm.html">MonitorComm</a> module.</td></tr>
+  <tr><td>game_control</td><td>string</td><td>Name of the platform dependent <a href="http://www.seas.upenn.edu/~robocup/files/docs/modules/GameControl.html">GameControl</a> module.</td></tr>
+  <tr><td>walk</td><td>string</td><td>Name of the platform dependent <a href="http://www.seas.upenn.edu/~robocup/files/docs/modules/walk.html">walk</a> module.</td></tr>
+  <tr><td>kick</td><td>string</td><td>Name of the platform dependent <a href="http://www.seas.upenn.edu/~robocup/files/docs/modules/kick.html">kick</a> module.</td></tr>
 
 <tr><td rowspan="6" valign="top">game</td><td colspan="3"><i>Parameters relevant to the game including player id and team number.</i></td></tr>
   <tr><td>teamNumber</td><td>int</td><td>Robot's team number.</td></tr>
