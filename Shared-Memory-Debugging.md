@@ -9,7 +9,7 @@ write.
 
 ## Alternative Languages
 
-Another benefit is the ability to access the shared memory segments from any language that supports C++ interoperability. We provide a shared memory interface for MATLAB and Python.
+Another benefit is the ability to access the shared memory segments from any language that supports C++ interoperability. We provide a shared memory interface for MATLAB and Python, but making a new one for your language of choice is easy.
 
 Due to the way the shared memory segments are created in Lua there is some information not available outside of Lua. In order to connect to the segments from outside Lua you need to know the segment name. The [[shared memory| Shared Memory]] explains how these segment names are determined.
 
