@@ -1,6 +1,6 @@
 This page contains instructions on how to install the program. These instructions will go over how to setup a personal computer for development or simulation.
 
-### Ubuntu/Debian
+## Ubuntu/Debian
 
 First install the third party packages:
 
