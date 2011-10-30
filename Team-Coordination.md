@@ -54,7 +54,7 @@ Attacker = A(x<sub>b</sub> , y<sub>b</sub> )
 The defender attempts to stay between the ball and the defending goal in order to be in position to attack the ball should the current attacker lose it to the opposing team. The goal position is a function of the current ball location and defending goal location. It is also important that the defender does not interfere with the attacker while moving into position. This is captured in the potential field by applying a repulsive field around the ball. Let _(x<sub>dg</sub> , y<sub>dg</sub> )_ denote the position of the defending goal.
 
 <p align="center"><i>
-Defender = R(x<sub>b</sub> , y<sub>b</sub> ) + A((x + x<sub>dg</sub> )/2, (y + y<sub>dg</sub> )/(2))
+Defender = R(x<sub>b</sub> , y<sub>b</sub> ) + A((x + x<sub>dg</sub> )/2, (y + y<sub>dg</sub> )/2)
 </i></p>
 
 <p align="center"><img src="https://fling.seas.upenn.edu/~robocup/files/figures/team_defender.png" alt="Vision Visualizer" width=320/><br>Example potential field used by the defender. The ball position is shown as the red circle.</p>
