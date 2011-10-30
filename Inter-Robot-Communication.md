@@ -107,4 +107,45 @@ width	160
 
 ## UDP Communication
 
-After the data is serialized it needs to actually be sent over the network to the other robots. This is handled by the <i>[[Comm | http://www.seas.upenn.edu/~robocup/files/docs/modules/Comm.html]]</i> module. This module is one of the platform dependent modules but we provide implementations for the Nao, DARwIn OP and Webots. 
+After the data is serialized it needs to actually be sent over the network to the other robots. This is handled by the <i>[[Comm | http://www.seas.upenn.edu/~robocup/files/docs/modules/Comm.html]]</i> module. This module is one of the platform dependent modules but we provide implementations for the Nao, DARwIn OP and Webots. After serializing the data you want to transmit it is just a simple call to _Comm_ to send the serialized data.
+
+```lua
+> require('serialization')
+> require('Comm')
+>
+> -- create a table to test with
+> testTable = {pose={x=2, y=4, a=math.pi}, s='this is a string', v={0,1,2,3}};
+>
+> -- serialize the table
+> s = serialization.serialize(testTable);
+> 
+> -- send the data
+> Comm.send(s);
+>
+```
+
+Then any other robot on the network can receive the data and de-serialize it:
+
+```lua
+> require('serialization')
+> require('Comm')
+>
+> -- receive the packet
+> s = Comm.receive();
+>
+> -- de-serialize the table
+> deserializedTable = serialization.deserialize(s);
+> for k,v in pairs(deserializedTable) do print(k,v) end
+pose	table: 0x96a4568
+s	this is a string
+v	table: 0x969f430
+> for k,v in pairs(deserializedTable.pose) do print(k,v) end
+y	4
+x	2
+a	3.1415926535898
+> for k,v in pairs(deserializedTable.v) do print(k,v) end
+1	0
+2	1
+4	3
+3	2
+```
