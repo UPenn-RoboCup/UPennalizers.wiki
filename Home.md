@@ -31,6 +31,7 @@
 <li> [[Keyframing | Keyframing-Motion]]
 <li> [[Inter-Robot Communication | Inter Robot Communication]]
 <li> <a href="http://www.seas.upenn.edu/~robocup/files/docs/index.html">Platform Specific Library APIs</a>
+<li> [[Config File | Config File Parameters]]
 </ol>
 
 <li> Debugging Tools
