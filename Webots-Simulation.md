@@ -17,6 +17,8 @@ You will see two error dialogs from Webots saying that it can not find _nao_team
 
 __NOTE:__ If you choose to install Webots from the tar ball then you should install the Webots directory to `/usr/local/`. If you are using a Mac it is fine to leave it in `/Applications/Webots`.
 
+
+<!--
 ### Setting up Webots
 
 Once everything else has been set up, you're finally ready to set up Webots to run the code base! First, navigate into your svn directory, and then into the WebotsController directory. Inside this directory, run the following:
@@ -47,3 +49,4 @@ Now, open webots and do the following.
   8)Select OK
 
   9)Press play
+-->
