@@ -21,10 +21,11 @@ In order to compile the our NaoQi module you need to set the environment variabl
 
 First you will need to install MacPorts. Follow the instructions [here](http://www.macports.org/install.php).
 
-Install Boost:
+Install Boost and swig:
 
 ```shell
 sudo port install boost
+sudo port install swig
 ```
 
 Install Lua:
