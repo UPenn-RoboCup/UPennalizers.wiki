@@ -107,4 +107,4 @@ width	160
 
 ## UDP Communication
 
-After the data is serialized it needs to actually be sent over the network to the other robots.
+After the data is serialized it needs to actually be sent over the network to the other robots. This is handled by the <i>[[Comm | http://www.seas.upenn.edu/~robocup/files/docs/modules/Comm.html]]</i> module. This module is one of the platform dependent modules but we provide implementations for the Nao, DARwIn OP and Webots. 
