@@ -80,47 +80,52 @@ Parameters relevant to the ZMP walk engine module.
 The following sections provide a detailed description of the parameters in each table.
 
 
+### Camera
+
+<table>
+
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+
+<tr><td><b>ncamera</b></td><td>int</td><td>
+Number of cameras on the robot.
+</td></tr>
+<tr><td><b>switchFreq</b></td><td>int</td><td>
+Frequency to switch between the cameras in auto switch mode. Will switch every _switchFreq_ images.
+</td></tr>
+<tr><td><b>width</b></td><td>int</td><td>
+Width of the raw YUYV image in pixels.
+</td></tr>
+<tr><td><b>height</b></td><td>int</td><td>
+Height of the raw YUYV image in pixels.
+</td></tr>
+<tr><td><b>x_center</b></td><td>int</td><td>
+Horizontal center of the raw YUYV image in pixels.
+</td></tr>
+<tr><td><b>y_center</b></td><td>int</td><td>
+Vertical center of the raw YUYV image in pixels.
+</td></tr>
+<tr><td><b>focal_length</b></td><td>int</td><td>
+Focal length of the camera in pixels.
+</td></tr>
+<tr><td><b>focal_base</b></td><td>int</td><td>
+Focal length of the camera in pixels.
+</td></tr>
+<tr><td><b>auto_param</b></td><td>array</td><td>
+Array of camera parameter tables. These should be the parameters for any _auto_ settings for the camera (auto exposure, auto gain, etc.). These parameters are set before those in the _param_ array.
+</td></tr>
+<tr><td><b>param</b></td><td>array</td><td>
+Array of camera parameter tables. The array should contain all other available parameters not specified in the _auto_param_ array.These parameters are set after those in the _auto_param_ array.
+</td></tr>
+<tr><td><b>lut_file</b></td><td>string</td><td>
+Name of the look up table to use for color classification.
+</td></tr>
+
+</table>
 
 
-## Under Construction ##
-The config file parameters are explained below. They are similar for OP.   
 
-### Config_Nao.lua
-TODO
 
-## Vision ##
-### Config_Nao_Camera.lua
-    camera = {};
-    camera.ncamera = 2;
-    camera.switchFreq = 5;
-    camera.width = 320;
-    camera.height = 240;
-    camera.x_center = 160;
-    camera.y_center = 120;
 
-    camera.focal_length = 383; -- in pixels
-    camera.focal_base = 320; -- image width used in focal length calculation
-
-    camera.auto_param = {};
-    camera.auto_param[1] = {key='auto_exposure',      val={0, 0}};
-    camera.auto_param[2] = {key='auto_white_balance', val={0, 0}};
-    camera.auto_param[3] = {key='autogain',           val={0, 0}};
-
-The camera parameters (each a values from 0-255) for each camera.  
-
-    camera.param = {};
-    camera.param[1] = {key='exposure',      val={150, 150}};
-    camera.param[2] = {key='gain',          val={113, 113}};
-    camera.param[3] = {key='brightness',    val={89, 89}};
-    camera.param[4] = {key='contrast',      val={64, 64}};
-    camera.param[5] = {key='saturation',    val={215, 215}};
-    camera.param[6] = {key='red_balance',   val={67, 67}};
-    camera.param[7] = {key='blue_balance',  val={160, 160}};
-    camera.param[8] = {key='hue',           val={0, 0}};
-
-The name of the look-up-table is passed here. The lut must be in */Player/Data/* 
- 
-    camera.lut_file = 'lut_grasp_green_lines.raw';
 
 ### Config_Nao_Vision.lua ###
 
