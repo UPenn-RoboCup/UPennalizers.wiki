@@ -62,7 +62,7 @@ Defender = R(x<sub>b</sub> , y<sub>b</sub> ) + A((x + x<sub>dg</sub> )/2, (y + y
 The supporter is set to position himself near the attacking goal's far post (opposite the ball location. Similar to the defender a repulsive field around the ball is used so the robot does not interfere with the attacker. Let _(x<sub>ag</sub> , y<sub>ag</sub> )_ denote the position of the attacking goal.
 
 <p align="center"><i>
-Supporter = R(x<sub>b</sub> , y<sub>b</sub> ) + A(x<sub>ag</sub> - sign(x<sub>ag</sub> )*1, -sign(y<sub>b</sub> )*1.5)
+Supporter = R(x<sub>b</sub> , y<sub>b</sub> ) + A(x<sub>ag</sub> - sign(x<sub>ag</sub> )*1, - sign(y<sub>b</sub> )*1.5)
 </i></p>
 
 <p align="center"><img src="https://fling.seas.upenn.edu/~robocup/files/figures/team_supporter.png" alt="Vision Visualizer" width=320/><br>Example potential field used by the supporter. The ball position is shown as the red circle.</p>
