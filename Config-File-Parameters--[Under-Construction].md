@@ -11,7 +11,7 @@ The parameters are just table values contained in the Lua module.
 
 As the project has grown in size so has the number of configuration parameters. Keeping all the parameters in one file can become unwieldy. We provide a method for splitting up the complete configuration between multiple files.
 
-The loadconfig function will load the parameters from another config file into the current one:
+The _loadconfig_ function will load the parameters from another config file into the current one:
 ```lua
 function loadconfig(configName)
   local localConfig=require(configName);
