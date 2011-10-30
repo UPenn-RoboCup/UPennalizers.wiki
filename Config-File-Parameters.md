@@ -90,7 +90,7 @@ The following sections provide a detailed description of the parameters in each 
 Number of cameras on the robot.
 </td></tr>
 <tr><td>switchFreq</td><td>int</td><td>
-Frequency to switch between the cameras in auto switch mode. Will switch every _switchFreq_ images.
+Frequency to switch between the cameras in auto switch mode. Will switch every <i>switchFreq</i> images.
 </td></tr>
 <tr><td>width</td><td>int</td><td>
 Width of the raw YUYV image in pixels.
@@ -111,10 +111,10 @@ Focal length of the camera in pixels.
 Focal length of the camera in pixels.
 </td></tr>
 <tr><td>auto_param</td><td>array</td><td>
-Array of camera parameter tables. These should be the parameters for any _auto_ settings for the camera (auto exposure, auto gain, etc.). These parameters are set before those in the _param_ array.
+Array of camera parameter tables. These should be the parameters for any <i>auto</i> settings for the camera (auto exposure, auto gain, etc.). These parameters are set before those in the <i>param</i> array.
 </td></tr>
 <tr><td>param</td><td>array</td><td>
-Array of camera parameter tables. The array should contain all other available parameters not specified in the _auto_param_ array.These parameters are set after those in the _auto_param_ array.
+Array of camera parameter tables. The array should contain all other available parameters not specified in the <i>auto_param</i> array.These parameters are set after those in the <i>auto_param</i> array.
 </td></tr>
 <tr><td>lut_file</td><td>string</td><td>
 Name of the look up table to use for color classification.
