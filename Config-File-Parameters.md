@@ -140,7 +140,7 @@ This is also beneficial for sharing sets of parameters between two different con
   <tr><td>dpLimit</td><td>array</td><td><b>TODO</b></td></tr>
   <tr><td>delay</td><td>float</td><td>Amount of time, in seconds, to stand still after standing to regain balance.</td></tr>
 
-<tr><td rowspan="1" valign="top">kick</td><td colspan="3"><i>Parameters relevant to the IK kick engine module.</i></td></tr>
+<tr><td rowspan="20" valign="top">kick</td><td colspan="3"><i>Parameters relevant to the IK kick engine module.</i></td></tr>
   <tr><td>tSensorDelay</td><td>float</td><td><b>TODO</b></td></tr>
   <tr><td>torsoSensorParamX</td><td>array</td><td><b>TODO</b></td></tr>
   <tr><td>torsoSensorParamY</td><td>array</td><td><b>TODO</b></td></tr>
