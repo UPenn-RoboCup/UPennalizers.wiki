@@ -98,9 +98,9 @@ _NOTE:_ any parameter types that have a superscript (e.g. array<sup>special</sup
   <tr><td>xMax</td><td>float</td><td>Maximum valid distance the robot can be along the x-axis, from the center.</td></tr>
   <tr><td>yMax</td><td>float</td><td>Maximum valid distance the robot can be along the y-axis, from the center.</td></tr>
   <tr><td>goalWidth</td><td>float</td><td>Width of the goal (post center to center).</td></tr>
-  <tr><td>postYellow</td><td>array</td><td><b>Position of each yellow post in the world</b></td></tr>
-  <tr><td>postCyan</td><td>array</td><td><b>Position of each cyan post in the world</b></td></tr>
-  <tr><td>spot</td><td>array</td><td><b>Position of each spot in the world</b></td></tr>
+  <tr><td>postYellow</td><td>array</td><td>Position of each yellow post in the world</td></tr>
+  <tr><td>postCyan</td><td>array</td><td>Position of each cyan post in the world</td></tr>
+  <tr><td>spot</td><td>array</td><td>Position of each spot in the world</td></tr>
   <tr><td>landmarkCyan</td><td>array</td><td>Position of the cyan landmark in the world.</td></tr>
   <tr><td>landmarkYellow</td><td>array</td><td>Position of the yellow landmark in the world.</td></tr>
   <tr><td>cResample</td><td>int</td><td>Interval to resample the particle filter.</td></tr>
