@@ -153,9 +153,9 @@ _NOTE:_ any parameter types that have a superscript (e.g. array<sup>special</sup
   <tr><td>hipImuParamY</td><td>array</td><td>This is used to apply torque in the y-direction on the hip.</td></tr>
   <tr><td>armImuParamX</td><td>array</td><td><b>TODO</b></td></tr>
   <tr><td>armImuParamY</td><td>array</td><td><b>TODO</b></td></tr>
-  <tr><td>qLArm</td><td>array</td><td><b>TODO</b></td></tr>
-  <tr><td>qRArm</td><td>array</td><td><b>TODO</b></td></tr>
-  <tr><td>armGain</td><td>float</td><td><b>TODO</b></td></tr>
+  <tr><td>qLArm</td><td>array</td><td>Kick arm pose for left arm</td></tr>
+  <tr><td>qRArm</td><td>array</td><td>Kick arm pose for right arm</td></tr>
+  <tr><td>armGain</td><td>float</td><td>Controls amount of arm swinging during kick.  Smaller value = larger swing.</td></tr>
   <tr><td>supportCompL</td><td>array</td><td><b>TODO</b></td></tr>
   <tr><td>supportCompR</td><td>array</td><td><b>TODO</b></td></tr>
   <tr><td>kickLeft</td><td>array</td><td>Kick states for left-forward kick.</td></tr>
