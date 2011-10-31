@@ -135,12 +135,12 @@ _NOTE:_ any parameter types that have a superscript (e.g. array<sup>special</sup
 
 <tr><td rowspan="4" valign="top">sit</td><td colspan="3"><i>Parameters relevant to the sit module.</i></td></tr>
   <tr><td>bodyHeight</td><td>float</td><td>Target body height for the robot to sit to, in meters.</td></tr>
-  <tr><td>supportX</td><td>float</td><td><b>TODO</b></td></tr>
-  <tr><td>dpLimit</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>supportX</td><td>float</td><td>The distance the ankles rest behind the torso, in meters.</td></tr>
+  <tr><td>dpLimit</td><td>array</td><td><b>TODO</b>></td></tr>
 
 <tr><td rowspan="3" valign="top">stance</td><td colspan="3"><i>Parameters relevant to the stance module.</i></td></tr>
   <tr><td>dpLimit</td><td>array</td><td><b>TODO</b></td></tr>
-  <tr><td>delay</td><td>float</td><td>Amount of time, in seconds, to stand still after standing to regain balance.</td></tr>
+  <tr><td>delay</td><td>float</td><td>Amount of time, in milliseconds, to stand still after standing to regain balance.</td></tr>
 
 <tr><td rowspan="20" valign="top">kick</td><td colspan="3"><i>Parameters relevant to the IK kick engine module.</i></td></tr>
   <tr><td>tSensorDelay</td><td>float</td><td><b>TODO</b></td></tr>
