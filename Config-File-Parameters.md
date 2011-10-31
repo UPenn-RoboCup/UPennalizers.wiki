@@ -28,6 +28,8 @@ This is also beneficial for sharing sets of parameters between two different con
 
 # Parameters
 
+_NOTE:_ any parameter types that have a superscript (e.g. array<sup>special</sup>) are tables or arrays that have a special format. You can find a description of these formats in the next section.
+
 <table border="1">
 
 <tr><th rowspan="2">Table</th><th colspan="3">Table Overview</th>
