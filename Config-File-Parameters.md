@@ -136,28 +136,28 @@ _NOTE:_ any parameter types that have a superscript (e.g. array<sup>special</sup
 <tr><td rowspan="4" valign="top">sit</td><td colspan="3"><i>Parameters relevant to the sit module.</i></td></tr>
   <tr><td>bodyHeight</td><td>float</td><td>Target body height for the robot to sit to, in meters.</td></tr>
   <tr><td>supportX</td><td>float</td><td>The distance the ankles rest behind the torso, in meters.</td></tr>
-  <tr><td>dpLimit</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>dpLimit</td><td>array</td><td>The max speed at which the torso can move in meters/second.</td></tr>
 
 <tr><td rowspan="3" valign="top">stance</td><td colspan="3"><i>Parameters relevant to the stance module.</i></td></tr>
-  <tr><td>dpLimit</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>dpLimit</td><td>array</td><td>The max speed at which the torso can move in meters/second.</td></tr>
   <tr><td>delay</td><td>float</td><td>Amount of time, in milliseconds, to stand still after standing to regain balance.</td></tr>
 
 <tr><td rowspan="20" valign="top">kick</td><td colspan="3"><i>Parameters relevant to the IK kick engine module.</i></td></tr>
-  <tr><td>tSensorDelay</td><td>float</td><td><b>TODO</b></td></tr>
-  <tr><td>torsoSensorParamX</td><td>array</td><td><b>TODO</b></td></tr>
-  <tr><td>torsoSensorParamY</td><td>array</td><td><b>TODO</b></td></tr>
-  <tr><td>gyroFactor</td><td>float</td><td><b>TODO</b></td></tr>
+  <tr><td>tSensorDelay</td><td>float</td><td>The delay between sending an actuator command and sensing the movement.</td></tr>
+  <tr><td>torsoSensorParamX</td><td>array</td><td>The gain for join encoder feedback in the x direction.</td></tr>
+  <tr><td>torsoSensorParamY</td><td>array</td><td>The gain for join encoder feedback in the y direction.</td></tr>
+  <tr><td>gyroFactor</td><td>float</td><td>Ratio to normalize gyro gains into units of degree/second</td></tr>
   <tr><td>ankleImuParamX</td><td>array</td><td>This is used to apply torque in the X-direction from the ankles.</td></tr>
   <tr><td>kneeImuParamX</td><td>array</td><td>This is used to apply torque in the X-direction from the knees.</td></tr>
   <tr><td>ankleImuParamY</td><td>array</td><td>This is used to apply torque in the y-direction on the ankles.</td></tr>
   <tr><td>hipImuParamY</td><td>array</td><td>This is used to apply torque in the y-direction on the hip.</td></tr>
-  <tr><td>armImuParamX</td><td>array</td><td><b>TODO</b></td></tr>
-  <tr><td>armImuParamY</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>armImuParamX</td><td>array</td><td>Gain in x direction for using arms to stabilize.</td></tr>
+  <tr><td>armImuParamY</td><td>array</td><td>Gain in y direction for using arms to stabilize.</td></tr>
   <tr><td>qLArm</td><td>array</td><td>Kick arm pose for left arm</td></tr>
   <tr><td>qRArm</td><td>array</td><td>Kick arm pose for right arm</td></tr>
   <tr><td>armGain</td><td>float</td><td>Controls amount of arm swinging during kick.  Smaller value = larger swing.</td></tr>
-  <tr><td>supportCompL</td><td>array</td><td><b>TODO</b></td></tr>
-  <tr><td>supportCompR</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>supportCompL</td><td>array</td><td>Change in (x,y,z) coordinates of left foot from calculated position for better stabilization during kick.</td></tr>
+  <tr><td>supportCompR</td><td>array</td><td>Change in (x,y,z) coordinates of right foot from calculated position for better stabilization during kick.</td></tr>
   <tr><td>kickLeft</td><td>array</td><td>Kick states for left-forward kick.</td></tr>
   <tr><td>kickRight</td><td>array</td><td>Kick states for right-forward kick.</td></tr>
   <tr><td>kickSideLeft</td><td>array</td><td>Kick states for left-side kick.</td></tr>
