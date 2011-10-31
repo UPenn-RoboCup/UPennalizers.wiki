@@ -5,7 +5,7 @@ Download and install the [Webots Simulator](http://www.cyberbotics.com/download)
 For the rest of the instructions _$WEBOTS_HOME_ is the top level directory where webots is installed. Set the team to the WebotsController:
 
 ```shell
-cd $WEBOTS_HOME/projects/contests/robostadium/controllers
+cd $WEBOTS_HOME/projects/contests/robotstadium/controllers
 sudo mv nao_team_1 nao_team_1.bak
 sudo ln -s ~/UPennalizers/WebotsController nao_team_1
 ```
