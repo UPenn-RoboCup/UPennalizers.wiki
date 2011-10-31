@@ -27,6 +27,7 @@ This is also beneficial for sharing sets of parameters between two different con
 
 
 # Parameters
+
 <table border="1">
 
 <tr><th rowspan="2">Table</th><th colspan="3">Table Overview</th>
@@ -95,9 +96,9 @@ This is also beneficial for sharing sets of parameters between two different con
   <tr><td>xMax</td><td>float</td><td>Maximum valid distance the robot can be along the x-axis, from the center.</td></tr>
   <tr><td>yMax</td><td>float</td><td>Maximum valid distance the robot can be along the y-axis, from the center.</td></tr>
   <tr><td>goalWidth</td><td>float</td><td>Width of the goal (post center to center).</td></tr>
-  <tr><td>postYellow</td><td>array</td><td>TODO</td></tr>
-  <tr><td>postCyan</td><td>array</td><td>TODO</td></tr>
-  <tr><td>spot</td><td>array</td><td>TODO</td></tr>
+  <tr><td>postYellow</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>postCyan</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>spot</td><td>array</td><td><b>TODO</b></td></tr>
   <tr><td>landmarkCyan</td><td>array</td><td>Position of the cyan landmark in the world.</td></tr>
   <tr><td>landmarkYellow</td><td>array</td><td>Position of the yellow landmark in the world.</td></tr>
   <tr><td>cResample</td><td>int</td><td>Interval to resample the particle filter.</td></tr>
@@ -113,13 +114,13 @@ This is also beneficial for sharing sets of parameters between two different con
   <tr><td>nonDefenderPenalty</td><td>float</td><td>Penalty, in meters, to give to robots that are not the current defender in determing roles.</td></tr>
 
 <tr><td rowspan="11" valign="top">head</td><td colspan="3"><i>Head parameters including camera positions and neck limits.</i></td></tr>
-  <tr><td>camOffsetZ<td>float</td><td>TODO</td></tr>
+  <tr><td>camOffsetZ<td>float</td><td><b>TODO</b></td></tr>
   <tr><td>pitchMin<td>float</td><td>Min pitch of the neck, in radians</td></tr>
   <tr><td>pitchMax<td>float</td><td>Max pitch of the neck, in radians</td></tr>
   <tr><td>yawMin<td>float</td><td>Min yaw of the neck, in radians</td></tr>
   <tr><td>yawMax<td>float</td><td>Max yaw of the neck, in radians</td></tr>
-  <tr><td>cameraPos<td>array<sup>cam_pos</sup></td><td>TODO</td></tr>
-  <tr><td>cameraAngle<td>array<sup>cam_angle</sup></td><td>TODO</td></tr>
+  <tr><td>cameraPos<td>array<sup>cam_pos</sup></td><td><b>TODO</b></td></tr>
+  <tr><td>cameraAngle<td>array<sup>cam_angle</sup></td><td><b>TODO</b></td></tr>
   <tr><td>neckX<td>float</td><td>Distance from the robot center of mass to the neck joint along the robot x-axis.</td></tr>
   <tr><td>neckZ<td>float</td><td>Distance from the robot center of mass to the neck joint along the robot z-axis.</td></tr>
   <tr><td>bodyTilt<td>float</td><td>Normal tilt of the robot while standing, in radians.</td></tr>
@@ -132,14 +133,36 @@ This is also beneficial for sharing sets of parameters between two different con
 
 <tr><td rowspan="4" valign="top">sit</td><td colspan="3"><i>Parameters relevant to the sit module.</i></td></tr>
   <tr><td>bodyHeight</td><td>float</td><td>Target body height for the robot to sit to, in meters.</td></tr>
-  <tr><td>supportX</td><td>float</td><td>TODO</td></tr>
-  <tr><td>dpLimit</td><td>array</td><td>TODO</td></tr>
+  <tr><td>supportX</td><td>float</td><td><b>TODO</b></td></tr>
+  <tr><td>dpLimit</td><td>array</td><td><b>TODO</b></td></tr>
 
 <tr><td rowspan="3" valign="top">stance</td><td colspan="3"><i>Parameters relevant to the stance module.</i></td></tr>
-  <tr><td>dpLimit</td><td>array</td><td>TODO</td></tr>
+  <tr><td>dpLimit</td><td>array</td><td><b>TODO</b></td></tr>
   <tr><td>delay</td><td>float</td><td>Amount of time, in seconds, to stand still after standing to regain balance.</td></tr>
 
 <tr><td rowspan="1" valign="top">kick</td><td colspan="3"><i>Parameters relevant to the IK kick engine module.</i></td></tr>
+  <tr><td>tSensorDelay</td><td>float</td><td><b>TODO</b></td></tr>
+  <tr><td>torsoSensorParamX</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>torsoSensorParamY</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>gyroFactor</td><td>float</td><td><b>TODO</b></td></tr>
+  <tr><td>ankleImuParamX</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>kneeImuParamX</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>ankleImuParamY</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>hipImuParamY</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>armImuParamX</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>armImuParamY</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>qLArm</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>qRArm</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>armGain</td><td>float</td><td><b>TODO</b></td></tr>
+  <tr><td>supportCompL</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>supportCompR</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>kickLeft</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>kickRight</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>kickSideLeft</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>kickSideRight</td><td>array</td><td><b>TODO</b></td></tr>
+
+
+
 
 <tr><td rowspan="19" valign="top">walk</td><td colspan="3"><i>Parameters relevant to the ZMP walk engine module.</i></td></tr>
   <tr><td>tStep</td><td>float</td><td>The tStep defines how long it will take for a robot to take its next step, in seconds.</td></tr>
@@ -172,6 +195,7 @@ This is also beneficial for sharing sets of parameters between two different con
 --xxx  
 --Deadband defines the range of values that will not be considered as perturbation  
 -->
+
 
 ## Example
 
