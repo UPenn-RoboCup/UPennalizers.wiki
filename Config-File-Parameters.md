@@ -147,10 +147,10 @@ _NOTE:_ any parameter types that have a superscript (e.g. array<sup>special</sup
   <tr><td>torsoSensorParamX</td><td>array</td><td><b>TODO</b></td></tr>
   <tr><td>torsoSensorParamY</td><td>array</td><td><b>TODO</b></td></tr>
   <tr><td>gyroFactor</td><td>float</td><td><b>TODO</b></td></tr>
-  <tr><td>ankleImuParamX</td><td>array</td><td><b>TODO</b></td></tr>
-  <tr><td>kneeImuParamX</td><td>array</td><td><b>TODO</b></td></tr>
-  <tr><td>ankleImuParamY</td><td>array</td><td><b>TODO</b></td></tr>
-  <tr><td>hipImuParamY</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>ankleImuParamX</td><td>array</td><td>This is used to apply torque in the X-direction from the ankles.</td></tr>
+  <tr><td>kneeImuParamX</td><td>array</td><td>This is used to apply torque in the X-direction from the knees.</td></tr>
+  <tr><td>ankleImuParamY</td><td>array</td><td>This is used to apply torque in the y-direction on the ankles.</td></tr>
+  <tr><td>hipImuParamY</td><td>array</td><td>This is used to apply torque in the y-direction on the hip.</td></tr>
   <tr><td>armImuParamX</td><td>array</td><td><b>TODO</b></td></tr>
   <tr><td>armImuParamY</td><td>array</td><td><b>TODO</b></td></tr>
   <tr><td>qLArm</td><td>array</td><td><b>TODO</b></td></tr>
@@ -158,10 +158,10 @@ _NOTE:_ any parameter types that have a superscript (e.g. array<sup>special</sup
   <tr><td>armGain</td><td>float</td><td><b>TODO</b></td></tr>
   <tr><td>supportCompL</td><td>array</td><td><b>TODO</b></td></tr>
   <tr><td>supportCompR</td><td>array</td><td><b>TODO</b></td></tr>
-  <tr><td>kickLeft</td><td>array</td><td><b>TODO</b></td></tr>
-  <tr><td>kickRight</td><td>array</td><td><b>TODO</b></td></tr>
-  <tr><td>kickSideLeft</td><td>array</td><td><b>TODO</b></td></tr>
-  <tr><td>kickSideRight</td><td>array</td><td><b>TODO</b></td></tr>
+  <tr><td>kickLeft</td><td>array</td><td>Kick states for left-forward kick.</td></tr>
+  <tr><td>kickRight</td><td>array</td><td>Kick states for right-forward kick.</td></tr>
+  <tr><td>kickSideLeft</td><td>array</td><td>Kick states for left-side kick.</td></tr>
+  <tr><td>kickSideRight</td><td>array</td><td>Kick states for right-side kick.</td></tr>
 
 
 
