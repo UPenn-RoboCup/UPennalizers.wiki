@@ -23,7 +23,7 @@ The implementation also includes hysteresis to avoid unwanted oscillations betwe
 The policies followed by each role are determined from potential field that are dynamically generated based on the current game state. The values in the potential fields represent the desired walk velocity of the robot. The policies for each role are a combination of point based attraction and repulsion fields. Let _(x, y)_ denote the robot position, _(x<sub>i</sub> , y<sub>i</sub> )_ denote a position of interest and _s_ the extent of the attraction. 
 
 <p align="center"><i>d = &radic;((x<sub>i</sub> - x)^2 + (y<sub>i</sub> - y)^2)<br>
-&theta; = arctan(y<sub>i</sub> - y)/(x<sub>i</sub> - x))</i></p>
+&theta; = arctan((y<sub>i</sub> - y)/(x<sub>i</sub> - x))</i></p>
 
 Then an attraction field, _A(x<sub>i</sub> , y<sub>i</sub> )_ is determined as follows:
 
