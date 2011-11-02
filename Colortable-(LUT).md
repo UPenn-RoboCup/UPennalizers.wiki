@@ -60,11 +60,20 @@ The first step in training the classifier is to log images from the robot/platfo
 
 ### Training the Colortable
 
-Start the colortable gui:
+1. Start the colortable gui:
 ```matlab
 >> colortable
 initializing global COLORTABLE struct...done
 ```
-
 The following GUI should open:
 <p align="center"><img src="https://fling.seas.upenn.edu/~robocup/files/figures/colortable/colortable_gui.png"/><br>Colortable GUI</p>
+1. Click the __Load Montage__ button in the top left and select the yuyv montage you want to load:
+<p align="center"><img src="https://fling.seas.upenn.edu/~robocup/files/figures/colortable/load_montage.png"/><br>Load Montage</p>
+1. For each image in the montage click on the pixels that correspond to each color.
+    * Select the color from the radio button list.
+    * Click on pixels in the image that you want to be classified as that color.
+<p align="center"><img src="https://fling.seas.upenn.edu/~robocup/files/figures/colortable/colortable_click.png"/></p>
+    * There are a couple different types of clicks you can do:
+        * __\<Left Click\>__ - Select the pixels as positive examples for that color.
+        * __\<Shift\> + \<Left Click\>__ - Select the pixels as negative examples for that color.
+        * __\<Alt\> + \<Left Click\>__ - De-select the pixels (both positive and negative).
