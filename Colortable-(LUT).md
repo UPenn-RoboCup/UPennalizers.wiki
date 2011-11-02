@@ -15,10 +15,11 @@ y = 0b11000011;
 u = 0b00110001;
 v = 0b00001110;
 // discard the 2 least significant bits
-y = y >> 2; \\ 0b110000;
-u = u >> 2; \\ 0b001100;
-v = v >> 2; \\ 0b000011;
-index = (y << 12) | (u << 6) | v; \\ 0b110000001100000011;
+y = y >> 2; // 0b110000;
+u = u >> 2; // 0b001100;
+v = v >> 2; // 0b000011;
+// concatenate bits to create the index
+index = (y << 12) | (u << 6) | v; // 0b110000001100000011;
 ```
 
 The LUT is a array, with 2<sup>18</sup>, where the value stored at each index is the color label for that index.
