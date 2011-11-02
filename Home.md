@@ -26,13 +26,16 @@
 
 <li> Implementation/Tutorials
 <ol type="a">
+<li> System
+<ol type="1">
 <li> [[Config File | Config File Parameters]]
 <li> [[Shared Memory]]
+<li> <a href="http://www.seas.upenn.edu/~robocup/files/docs/index.html">Platform Specific Library APIs</a>
+</ol>
 <li> [[Colortable | Colortable (LUT)]]
 <li> [[World Model]]
 <li> [[Keyframing | Keyframing-Motion]]
 <li> [[Inter-Robot Communication | Inter Robot Communication]]
-<li> <a href="http://www.seas.upenn.edu/~robocup/files/docs/index.html">Platform Specific Library APIs</a>
 </ol>
 
 <li> Debugging Tools
