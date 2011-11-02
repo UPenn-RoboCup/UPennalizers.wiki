@@ -40,14 +40,21 @@ Now it is just a matter of learning the mapping between the YUV color values to 
 The actual colors/names do not actually matter, just the mapping between the YUV values and whatever you define as each label.
 
 
-There are many methods and theories about what the best way to learn the classification is. We provide a MATLAB program that uses supervised learning with a Gaussian Mixture Model approach to learn the classification.
-
+There are many methods and theories about what the best way to learn the classification is. We provide a MATLAB program, described below, that uses supervised learning with a Gaussian Mixture Model approach to learn the classification.
 
 ## MATLAB Colortable Utility
 
-We provide a MATLAB utility in _Lib/Util/Matlab/colortable_ to aid in this process. A color classifier can be constructed in a number of different ways, the utility we provide uses a Gaussian Mixture Model to train the classifier.
-
+We provide a MATLAB utility in _Lib/Util/Matlab/colortable_ to aid in this process. The utility we provide uses a Gaussian Mixture Model to train the classifier.
 
 ### Log Files
 
-The first step in training the classifier is to log images from the robot/platform you will be using. 
+The first step in training the classifier is to log images from the robot/platform you will be using. The utility takes in an WxHxN array of the YUYV image data. If you use the MATLAB [[logger | Logging]] we provide you can use the _convert_logs_ utility to extract the images 
+
+```matlab
+>> % The function takes in the string path that contains the saved log files.
+>> %   For each 'log_*.mat' file in the directory it will extract the 
+>> %   yuyv image data and save the image array as 'yuyv_*.mat'
+>> % The 'yuyv_*.mat' file is what you will load into the colortable utility
+>> convert_logs('path/to/log/files');
+```
+
