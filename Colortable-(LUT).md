@@ -58,3 +58,13 @@ The first step in training the classifier is to log images from the robot/platfo
 >> convert_logs('path/to/log/files');
 ```
 
+### Training the Colortable
+
+Start the colortable gui:
+```matlab
+>> colortable
+initializing global COLORTABLE struct...done
+```
+
+The following GUI should open:
+<p align="center"><img src="https://fling.seas.upenn.edu/~robocup/files/figures/colortable/colortable_gui.png"/><br>Colortable GUI</p>
