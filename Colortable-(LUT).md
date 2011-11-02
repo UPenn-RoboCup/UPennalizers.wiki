@@ -1,7 +1,24 @@
-Color segmentation/classification is an essential step in the vision system. We implement this using a _look-up table_ (LUT). The LUT is a mapping between the YUV pixel values to a color label. (When we use the term, _COLORTABLE_, it is synonymous with the LUT).
+Color segmentation/classification is an essential step in the vision system. We implement this using a _look-up table_ (LUT). The LUT is a mapping between the YUV pixel values to a color label. (The term _COLORTABLE_ is synonymous with the LUT).
 
 
+## LUT Format
 
+### YUV Index
+
+We use a special index created from the YUV color values to map the trained colors 
+
+The raw YUV values are three 8-bit numbers. The first thing we do is discard the 2 least significant bits from each of the channels leaving three 6-bit numbers. This reduction is done to reduce the size of possible color combinations and as a result decreasing the required memory and increasing the processing time. We make the assumption that least significant bits do not provide enough information to help in the classification and ignoring them will not greatly affect our ability to distinguish colors.
+
+The YUV index is then just the concatenation of these 6 bit values, Y then U then V.
+For example:
+```c
+y = 0b110000;
+u = 0b001100;
+v = 0b000011;
+index = (y << 12) | (u << 6) | v = 0b110000001100000011;
+```
+
+The LUT is a array, with 2<sup>18</sup>, where the value stored at each index is the color label for that index.
 
 
 ## MATLAB Colortable Utility
@@ -9,6 +26,6 @@ Color segmentation/classification is an essential step in the vision system. We 
 We provide a MATLAB utility in _Lib/Util/Matlab/colortable_ to aid in this process. A color classifier can be constructed in a number of different ways, the utility we provide uses a Gaussian Mixture Model to train the classifier.
 
 
-## Log Files
+### Log Files
 
-The first step in 
+The first step in training the classifier is to log images from the robot/platform you will be using. 
