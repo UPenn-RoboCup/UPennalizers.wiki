@@ -32,7 +32,7 @@ Now it is just a matter of learning the mapping between the YUV color values to 
 <li>Orange - Ball</li>
 <li>Cyan - Goal 1</li>
 <li>Yellow - Goal 2</li>
-<li>Green - Field<li>
+<li>Green - Field</li>
 <li>White - Lines/Robots</li>
 <li>Blue - Robot Uniform 1</li>
 <li>Pink - Robot Uniform 1</li>
