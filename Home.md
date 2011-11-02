@@ -4,7 +4,7 @@
 
 <li> Setup
 <ol type="a">
-<li> [[Development Workstation | Install]]
+<li> [[Development Workstation | Setup Development Workstation]]
 <li> [[Webots Simulation]]
 <li> Robots:
 <ol type="1">
