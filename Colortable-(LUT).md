@@ -121,3 +121,7 @@ To generate this display use _lut_montage.m_:
 ```
 
 <p align="center"><img src="https://fling.seas.upenn.edu/~robocup/files/figures/colortable/lut_montage.png"/><br>LUT Montage</p>
+
+This visualization is helpful in determining the LUT's ability to discriminate between the color classes. The display shows the color classification in the YUV colorspace, neighboring pixels in the image are similar to each other in color. The closer together that the classification regions are then the more similar those color classes are. If the classes get too close, or are touching/adjacent to each other, it means that the class label for pixels in that region are ambiguous. Ideally you want to see some separation between all of the color classes.
+
+__NOTE:__ Depending on the color classes you are using and the environment it may be impossible to get a perfect separation of the color classes as shown in the example LUT montage. The color classifier will have a limit in the information it can provide and will only get you so far in detecting objects.
