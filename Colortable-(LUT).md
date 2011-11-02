@@ -10,10 +10,15 @@ The raw YUV values are three 8-bit numbers. The first thing we do is discard the
 The YUV index is then just the concatenation of these 6 bit values, Y then U then V.
 For example:
 ```c
-y = 0b110000;
-u = 0b001100;
-v = 0b000011;
-index = (y << 12) | (u << 6) | v = 0b110000001100000011;
+// original YUV values
+y = 0b11000011;
+u = 0b00110001;
+v = 0b00001110;
+// discard the 2 least significant bits
+y = y >> 2; \\ 0b110000;
+u = u >> 2; \\ 0b001100;
+v = v >> 2; \\ 0b000011;
+index = (y << 12) | (u << 6) | v; \\ 0b110000001100000011;
 ```
 
 The LUT is a array, with 2<sup>18</sup>, where the value stored at each index is the color label for that index.
