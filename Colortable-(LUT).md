@@ -77,3 +77,47 @@ The following GUI should open:
         * __\<Left Click\>__ - Select the pixels as positive examples for that color.
         * __\<Shift\> + \<Left Click\>__ - Select the pixels as negative examples for that color.
         * __\<Alt\> + \<Left Click\>__ - De-select the pixels (both positive and negative).
+    * Press the left and right arrow buttons to change images.
+1. After you have gone through all the images and indicated the color labels, close the GUI.
+
+All of the data collected during the training is stored in the global struct _COLORTABLE_. You can use the __Save Colors__ button to save this struct. You can load the data to use later, e.g. if you collect more logs and wish to augment your current training data.
+
+If you want to use a saved colortable just load the struct before starting the colortable GUI:
+```matlab
+>> load('my_colortable.mat');
+>> colortable
+```
+The utility will then use that colortable data instead of starting a new one.
+
+### Create the LUT
+
+Now that you have the training data you can create the LUT to use for the color classification.
+
+1. Use the Gaussian smear function to create the mixture model:
+```matlab
+>> % the function accesses the global COLORTABLE struct directly 
+>> %   so no arguments are needed
+>> colortable_smear();
+```
+1. Create the actual LUT array from the mixture model:
+```matlab
+>> % the function accesses the global COLORTABLE struct directly 
+>> lut = colortable_lut();
+```
+1. Finally, save the LUT as a binary file so that the Lua code can load and use it:
+```matlab
+>> write_lut_file(lut, 'my_luar_lut.raw');
+```
+
+### Verify the LUT Quality
+
+It is a good idea to verify the quality of the LUT that you created. A poor LUT will result in poor performance of the vision algorithms. There is a trade off between the LUT's ability to generalize and discrimination between the color classes. It is somewhat dependent on the target application so there is no quantitative way to compare classifications and that determination will be up to the user.
+
+We provide another utility to help visualize the LUT classification you produced by plotting the 3-D YUV classification. This is accomplished by transforming the index based LUT into the 3-D YUV colorspace representation. We then take _slices_ of the resulting cube at set Y (luminescence) values. This produces a series of images showing the U-V plane for that Y value.
+
+To generate this display use _lut_montage.m_:
+```matlab
+>> lut_montage(lut);
+```
+
+<p align="center"><img src="https://fling.seas.upenn.edu/~robocup/files/figures/colortable/lut_montage.png"/><br>LUT Montage</p>
