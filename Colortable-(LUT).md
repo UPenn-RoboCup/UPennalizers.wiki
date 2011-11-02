@@ -24,6 +24,20 @@ index = (y << 12) | (u << 6) | v; // 0b110000001100000011;
 
 The LUT is a array, with 2<sup>18</sup>, where the value stored at each index is the color label for that index.
 
+## Color Classification
+
+Now it is just a matter of learning the mapping between the YUV color values to the color labels we are interested in. For RoboCup the colors of interest are:
+
+<ul>
+<li>Orange - Ball</li>
+<li>Cyan - Goal 1</li>
+<li>Yellow - Goal 2</li>
+<li>Green - Field<li>
+<li>White - Lines/Robots</li>
+<li>Blue - Robot Uniform 1</li>
+<li>Pink - Robot Uniform 1</li>
+</ul>
+The actual colors/names do not actually matter, just the mapping between the YUV values and whatever you define as each label.
 
 ## MATLAB Colortable Utility
 
