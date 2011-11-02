@@ -39,6 +39,10 @@ Now it is just a matter of learning the mapping between the YUV color values to 
 </ul>
 The actual colors/names do not actually matter, just the mapping between the YUV values and whatever you define as each label.
 
+
+There are many methods and theories about what the best way to learn the classification is. We provide a MATLAB program that uses supervised learning with a Gaussian Mixture Model approach to learn the classification.
+
+
 ## MATLAB Colortable Utility
 
 We provide a MATLAB utility in _Lib/Util/Matlab/colortable_ to aid in this process. A color classifier can be constructed in a number of different ways, the utility we provide uses a Gaussian Mixture Model to train the classifier.
