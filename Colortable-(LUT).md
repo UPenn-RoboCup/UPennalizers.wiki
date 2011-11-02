@@ -3,8 +3,6 @@ Color segmentation/classification is an essential step in the vision system. We 
 
 ## LUT Format
 
-### YUV Index
-
 We use a special index created from the YUV color values to map the trained colors 
 
 The raw YUV values are three 8-bit numbers. The first thing we do is discard the 2 least significant bits from each of the channels leaving three 6-bit numbers. This reduction is done to reduce the size of possible color combinations and as a result decreasing the required memory and increasing the processing time. We make the assumption that least significant bits do not provide enough information to help in the classification and ignoring them will not greatly affect our ability to distinguish colors.
