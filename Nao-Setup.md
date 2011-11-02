@@ -10,7 +10,7 @@ Unfortunately, due to the way the Nao OS is setup, installing external packages 
 
 3. Place the USB stick back into the robot and boot the robot. After it has booted completely shut down the robot and remove the USB stick. (This is done to allow the dual partition system that Aldebaran uses to be setup correctly before we install our software.)
 
-_NOTE:_ You should already have the `NaoqiSDK` and `NaoqiCTC` enviornment variables [[setup | Install]] on your development computer.
+_NOTE:_ You should already have the `NaoqiSDK` and `NaoqiCTC` enviornment variables [[setup | Setup Development Workstation]] on your development computer.
 
 ## Install Script
 
