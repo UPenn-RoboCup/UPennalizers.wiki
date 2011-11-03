@@ -1,6 +1,6 @@
 ## Local Logging
 
-The shared memory interface makes logging important information very easy. It allows the user to log data without affecting the currently running system in any way. There is also the added benefit of being able to log data using your preferred language.
+The shared memory interface makes logging information very easy. It allows the user to log data without affecting the currently running system in any way. There is also the added benefit of being able to log data using your preferred language.
 
 We use MATLAB as our main logging program. The main/important information we log is the information relevant to the vision processing subsystem. This information is used in training the [[colortables | Colortable (LUT)]] and in testing the vision processing algorithms offline. The data we record includes:
 
