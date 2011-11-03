@@ -92,3 +92,25 @@ The **joint key commands** below will move the joints one way; using **SHIFT+com
 **test_keyframe.lua** runs through the entire frame at real speed.  **test_keyframe2.lua** has the ability to run one frame at a time.  For both of these scripts, the syntax is:
 
 > lua test\_keyframe.lua  _filename_
+
+## File Format
+
+
+Keyframe Motions (km_*):
+
+  Keyframe motions are scripted, open loop motions that the robots can run. These are mainly used for the get-up routine and kicks. All keframe motions we provide have the following naming convention: km_<Name>.lua (e.g. km_StandupFromFront.lua is the keyframe motion file for standing up from the robots front/stomach).
+
+Keyframe motions are Lua tables with the following members:
+
+    mot
+      -- table name
+    mot.servos
+      -- list of motors/servos you want to control.
+    mot.keyframes
+      -- list of frames that the robot will go through
+      stiffness
+        -- the motor stiffness/hardness for this frame
+      angles
+        -- the target motor positions for this frame
+      duration
+        -- the amount of time that it should take the robot to reach the target motor positions
