@@ -95,10 +95,7 @@ The **joint key commands** below will move the joints one way; using **SHIFT+com
 
 ## File Format
 
-
-Keyframe Motions (km_*):
-
-  Keyframe motions are scripted, open loop motions that the robots can run. These are mainly used for the get-up routine and kicks. All keframe motions we provide have the following naming convention: km_<Name>.lua (e.g. km_StandupFromFront.lua is the keyframe motion file for standing up from the robots front/stomach).
+All keframe motions we provide have the following naming convention: km_<Name>.lua (e.g. km_StandupFromFront.lua is the keyframe motion file for standing up from the robots front/stomach).
 
 Keyframe motions are Lua tables with the following members:
 
