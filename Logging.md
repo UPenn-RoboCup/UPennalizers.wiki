@@ -15,7 +15,7 @@ To log this information locally you just need to copy over the _Lib/Util/Matlab_
 >> Logger
 ```
 
-The logger will save the current state information every few milliseconds into a MATLAB struct array, saving the struct after it has stored a set number of entries (~100) as _/tmp/log_<timestamp>.mat_.
+The logger will save the current state information every few milliseconds into a MATLAB struct array, saving the struct after it has stored a set number of entries (~100) as _/tmp/log\_<timestamp>.mat_.
 
 ## Remote Logging
 
