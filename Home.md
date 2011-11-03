@@ -17,10 +17,10 @@
 
 <li> Approach Overview
 <ol type="a">
-<li> [[Walk Engine]]
-<li> [[Kick Engine]]
 <li> [[Vision]]
 <li> [[Localization]]
+<li> [[Walk Engine]]
+<li> [[Kick Engine]]
 <li> [[Team Coordination]]
 </ol>
 
