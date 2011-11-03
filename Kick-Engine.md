@@ -1,7 +1,5 @@
 Until last year, our kicks consisted of scripted sequences of motions that were played in an open-loop fashion. We will now be transitioning to a somewhat different strategy. Instead of walking up to the ball, stopping, and kicking, the robots will be able to perform a "walking kick" (kicking the ball without stopping first to do so). This will require the robot to adapt its kick based on the ball position.
 
-So far, the strategy employed by our goalie robot has been to constantly reposition itself based on the ball position in order to "cover the angles". The goalie does not react to kicks from opposing players. One of the goals of this year will be to implement motions that the goalie carries out if an opponent kicks the ball towards it. Due to the relative fragility of the robots, diving to the floor is a dangerous option. Other options will have to be explored. Further, the goalie should be able to recover quickly after it has carried out a "save". One strategy would be to have the robot spreads its legs in order to block the ball.
-
 We define our kicks through a gyro-stabilized kick engine.  All of these files are accessible in the main Config file and allow convenient parameter tweaking.  New kicks can be defined with just a few lines of code.  Kicks may be tested with the **test_kick.lua** script. (See bottom of page for details)
 
 ## Kicking parameters
