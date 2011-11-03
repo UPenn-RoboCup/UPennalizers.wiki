@@ -42,6 +42,7 @@
 <ol type="a">
 <li> [[Debug Printing]]
 <li> [[Shared Memory Debugging]]
+<li> [[Logging]]
 </ol>
 
 <li> Misc.
