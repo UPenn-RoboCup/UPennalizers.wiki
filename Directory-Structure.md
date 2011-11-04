@@ -35,6 +35,6 @@ _player.lua_ is the main entry point for the code and contains the robot's main 
   <li><b>Motion</b><blockquote>Here is where all of the robot's motions are defined. It contains the walk and kick engines along with keyframe motions used for the get-up routines.</blockquote>
   <li><b>Util</b><blockquote>Utility functions are located here. The base finite state machine description and a Lua vector class are defined here.</blockquote>
   <li><b>Vision</b><blockquote>The main image processing pipeline is located here. It uses the output from the low level image processing to detect objects of interest (ball, goals, lines, spot, and landmarks).</blockquote>
-  <li><b>World</b><blockquote>This is the code relating to the robots world model.</blockquote>
+  <li><b>World</b><blockquote>This is the code relating to the robots world model and localization.</blockquote>
 </ul>
 
