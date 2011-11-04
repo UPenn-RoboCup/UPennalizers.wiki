@@ -15,7 +15,8 @@ The following will contain a brief description of the code following the provide
   <li> <b>Util</b><blockquote>These are all of the C/C++ utility function libraries.</blockquote>
     <ul type="none">
     <li> <b>CArray</b><blockquote>CArray allows access to C arrays in Lua.</blockquote>
-    <li> <b>Shm</b><blockquote>Shm is the Lua interface to Boost shared memory objects (only used for the Nao).</blockquote>
+    <li> <b>CUtil</b><blockquote>CUtil provides access to a few C functions such as, bitwise operations and _sizeof_. It also contains the serialization and de-serialization for C arrays.</blockquote>
+    <li> <b>Shm</b><blockquote>Shm is the Lua interface to Boost shared memory objects.</blockquote>
     <li> <b>Unix</b><blockquote>This library provides a Lua interface to a number of important Unix functions; including time, sleep, and chdir to name a few.</blockquote>
     </ul>
   <li> <b>NaoQi</b><blockquote>This contains the custom NaoQi module allowing access to the Nao device communication manager in Lua.</blockquote>
