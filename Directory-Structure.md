@@ -27,11 +27,11 @@ _player.lua_ is the main entry point for the code and contains the robot's main 
 
 <ul type="none">
   <li><b>BodyFSM</b><blockquote>The state machine definition and states for the robot body are found here. These robot states include spinning to look for the ball, walking toward the ball and kicking the ball when positioned.</blockquote>
-  <li><b>Config</b><blockquote>This directory contains the only high level platform dependent code, in the form of configuration files. \texttt{Config.lua} links to other environment-dependent configuration files, where the walk parameters, camera parameters and the names of the device interface libraries to use are all defined.</blockquote>
+  <li><b>Config</b><blockquote>This directory contains the only high level platform dependent code, in the form of configuration files. <tt>Config.lua</tt> links to other environment-dependent configuration files, where the walk parameters, camera parameters and the names of the device interface libraries to use are all defined.</blockquote>
   <li><b>Dev</b><blockquote>This directory contains the Lua modules for controlling the devices (actuators/sensors) on the robot.</blockquote>
   <li><b>Data</b><blockquote>This directory contains any logging information produced. Currently this is only in the form of saved images.</blockquote>
   <li><b>HeadFSM</b><blockquote>The head state machine definition and states are located here. The head is controlled separately from the rest of the body and transitions between searching for the goals, searching for the ball, and tracking the ball once found.</blockquote>
-  <li><b>Lib</b><blockquote>Lib contains all of the compiled, low level C libraries and Lua files that were created in \texttt{./Lib}.</blockquote>
+  <li><b>Lib</b><blockquote>Lib contains all of the compiled, low level C libraries and Lua files that were created in <tt>Lib</tt>.</blockquote>
   <li><b>Motion</b><blockquote>Here is where all of the robot's motions are defined. It contains the walk and kick engines along with keyframe motions used for the get-up routines.</blockquote>
   <li><b>Util</b><blockquote>Utility functions are located here. The base finite state machine description and a Lua vector class are defined here.</blockquote>
   <li><b>Vision</b><blockquote>The main image processing pipeline is located here. It uses the output from the low level image processing to detect objects of interest (ball, goals, lines, spot, and landmarks).</blockquote>
