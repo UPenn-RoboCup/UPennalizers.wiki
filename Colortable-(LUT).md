@@ -22,7 +22,7 @@ v = v >> 2; // 0b000011;
 index = (y << 12) | (u << 6) | v; // 0b110000001100000011;
 ```
 
-The LUT is a array, with 2<sup>18</sup>, where the value stored at each index is the color label for that index.
+The LUT is a array, with 2<sup>18</sup> entries, where the value stored at each index is the color label for that index.
 
 ## Color Classification
 
