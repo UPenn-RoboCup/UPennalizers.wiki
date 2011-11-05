@@ -29,7 +29,6 @@ This is also beneficial for sharing sets of parameters between two different con
 # Parameters
 
 _NOTE:_ any parameter types that have a superscript (e.g. array<sup>special</sup> ) are tables or arrays that have a special format. You can find a description of these formats in the next section.
-
 <table border="1">
 
 <tr><th rowspan="2">Table</th><th colspan="3">Table Overview</th>
@@ -69,8 +68,8 @@ _NOTE:_ any parameter types that have a superscript (e.g. array<sup>special</sup
   <tr><td>y_center</td><td>int</td><td>Vertical center of the raw YUYV image in pixels.</td></tr>
   <tr><td>focal_length</td><td>int</td><td>Focal length of the camera in pixels.</td></tr>
   <tr><td>focal_base</td><td>int</td><td>Width, in pixels, of the image size used in the focal length calculation..</td></tr>
-  <tr><td>auto_param</td><td>array<sup>cam_param</sup></td><td>Array of camera parameter tables. These should be the parameters for any <i>auto</i> settings for the camera (auto exposure, auto gain, etc.). These parameters are set before those in the <i>param</i> array.</td></tr>
-  <tr><td>param</td><td>array<sup>cam_param</sup></td><td>Array of camera parameter tables. The array should contain all other available parameters not specified in the <i>auto_param</i> array.These parameters are set after those in the <i>auto_param</i> array.</td></tr>
+  <tr><td>auto_param</td><td>table<sup>cam_param</sup></td><td>Array of camera parameter tables. These should be the parameters for any <i>auto</i> settings for the camera (auto exposure, auto gain, etc.). These parameters are set before those in the <i>param</i> array.</td></tr>
+  <tr><td>param</td><td>table<sup>cam_param</sup></td><td>Array of camera parameter tables. The array should contain all other available parameters not specified in the <i>auto_param</i> array.These parameters are set after those in the <i>auto_param</i> array.</td></tr>
   <tr><td>lut_file</td><td>string</td><td>Name of the look up table to use for color classification.</td></tr>
 
 <tr><td rowspan="17" valign="top">vision</td><td colspan="3"><i>Parameters relevant to the Vision system.</i></td></tr>
@@ -163,9 +162,6 @@ _NOTE:_ any parameter types that have a superscript (e.g. array<sup>special</sup
   <tr><td>kickSideLeft</td><td>array</td><td>Kick states for left-side kick.</td></tr>
   <tr><td>kickSideRight</td><td>array</td><td>Kick states for right-side kick.</td></tr>
 
-
-
-
 <tr><td rowspan="19" valign="top">walk</td><td colspan="3"><i>Parameters relevant to the ZMP walk engine module.</i></td></tr>
   <tr><td>tStep</td><td>float</td><td>The tStep defines how long it will take for a robot to take its next step, in seconds.</td></tr>
   <tr><td>bodyHeight</td><td>float</td><td>The body height of the robot, in meters; changing this will alter how high the robot's natural stance is.</td></tr>
@@ -186,17 +182,41 @@ _NOTE:_ any parameter types that have a superscript (e.g. array<sup>special</sup
   <tr><td>fsrOn</td><td>bool</td><td>Flag to enable/disable the foot sensor based stabilization.</td></tr>
   <tr><td>jointFeedbackOn</td><td>bool</td><td>Flag to enable/disable the joint encoder based feedback.</td></tr>
 
+</table>
+
+
+### Special Parameter Formats
+
+<table border="1">
+
+<tr><th>Param Type</th><th colspan="3">Decription</th>
+
+<tr><td>table<sup>cam_param</sup></td><td>
+A <i>cam_param</i> table is an array of tables that have two entries: <i>key</i> and <i>val</i>. Where <i>key</i> is the string name of the camera parameter and <i>val</i> is the value to set. The following is a simple example of a <i>cam_param</i> table to set the camera brightness and gain:<br>
+<code class="blockcode">cam_param = {{key='brightness', val=100}, {key='gain', val=64}};</code>
+</td></tr>
+
+<tr><td>array<sup>cam_pos</sup></td><td>
+The <i>cam_pos</i> parameter is an array of position vectors, <code class="inlinecode">{x, y, z}</code>, indicating the position of the camera.
+</td></tr>
+
+<tr><td>array<sup>cam_angle</sup></td><td>
+The <i>cam_angle</i> parameter is an array of Euler angles, <code class="inlinecode">{x, y, z}</code>, indicating the rotation of the camera.
+</td></tr>
+
+
+<tr><td>array<sup>gyro_stab</sup></td><td>
+The <i>gyro_stab</i>, gyro stability, parameter format is an array with the following format: <code class="inlinecode">{alpha, gain, xxx, deadband}</code>
+<ul type="none">
+<li>alpha - Alters how quickly the torque is applied in response to perturbation. 
+<li>gain - Alters how much torque is applied in response to perturbation.
+<li>xxx - TODO
+<li>deadband - Defines the range of values that will not be considered as perturbation.
+</ul>
+</td></tr>
 
 </table>
 
-<!-- gyro_stab format
---Parameters listed below are used in the gyro stabilization code  
---Parameters in the tables are {alpha, gyro gain, xxx, deadband}  
---Alpha alters how quickly the torque is applied in response to perturbation  
---Gain alters how much torque is applied in response to perturbation  
---xxx  
---Deadband defines the range of values that will not be considered as perturbation  
--->
 
 
 ## Example
