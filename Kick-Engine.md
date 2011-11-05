@@ -1,6 +1,6 @@
-Until last year, our kicks consisted of scripted sequences of motions that were played in an open-loop fashion. We will now be transitioning to a somewhat different strategy. Instead of walking up to the ball, stopping, and kicking, the robots will be able to perform a "walking kick" (kicking the ball without stopping first to do so). This will require the robot to adapt its kick based on the ball position.
+The kick engine we developed allows the robots to perform a "walking kick" (kicking the ball without stopping first to do so). This will require the robot to adapt its kick based on the ball position.
 
-We define our kicks through a gyro-stabilized kick engine.  All of these files are accessible in the main Config file and allow convenient parameter tweaking.  New kicks can be defined with just a few lines of code.  Kicks may be tested with the **test_kick.lua** script. (See bottom of page for details)
+We define our kicks through a gyro-stabilized kick engine.  All of these files are accessible in the main [[Config File | Config File Parameters]] and allow convenient parameter tweaking.  New kicks can be defined with just a few lines of code.  Kicks may be tested with the **test_kick.lua** script. (See bottom of page for details)
 
 ## Kicking parameters
 
