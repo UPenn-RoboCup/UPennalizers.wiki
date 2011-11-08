@@ -6,6 +6,9 @@
 <ol type="a">
 <li> [[Development Workstation | Setup Development Workstation]]
 <li> [[Webots Simulation]]
+<ol type="1">
+<li> [[Webots Controller | Webots Controller]]
+</ol>
 <li> Robots:
 <ol type="1">
 <li> [[DARwIn OP | Darwin OP Setup]]
