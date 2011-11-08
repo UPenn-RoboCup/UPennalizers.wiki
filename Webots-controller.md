@@ -8,16 +8,16 @@ To use the script, make a link to Test/webots_Control.lua in the Player director
 
 Once you've done this, run Webots as per usual.
 
-Once webots is running and you've opened the nao1.wbt world file, click on the robot so that it is highlighted and get ready to control the robot.a
+Once webots is running and you've opened the nao1.wbt world file, click on the robot so that it is highlighted and get ready to control the robot.
 
-<ol>
-  <li>Changing the robot's body position (Do this first)</li>
+<ol type="1">
+  <li>Changing the robot's body position (Do this first)
     <ul>
       <li>Press 7 to make the robot sit.
-      <li>Press 8 to make the robot enter 'stand' position. (This must be done immediately after simulation begins      before you can interact with the robot) This will also make the robot stop walking.</li>
+      <li>Press 8 to make the robot enter 'stand' position. (This must be done immediately after simulation begins      before you can interact with the robot) This will also make the robot stop walking.
       <li>Press 9 to make the robot begin walking.
     </ul>
-  <li>Making the robot walk</li>
+  <li>Making the robot walk
     <ul>
       <li>Press i to increase forward walk velocity.
       <li>Press , to decrease forward walk velocity (even into the negatives).
@@ -27,12 +27,12 @@ Once webots is running and you've opened the nao1.wbt world file, click on the r
 <li>Press ; to increase right-sidestep velocity.
 <li>Press k to walk in place.
 </ul>
-<li>Making the robot kick</li>
+<li>Making the robot kick
 <ul>
 <li>Press 1 to make the robot kick forward with its left foot.
 <li>Press 2 to make the robot kick forward with its right foot.
 </ul>
-<li>Moving the robot's head</li>
+<li>Moving the robot's head
 <ul>
 <li>Press w to tilt the robot's head up.
 <li>Press x to tilt the robot's head down.
