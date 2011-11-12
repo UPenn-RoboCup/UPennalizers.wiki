@@ -1,3 +1,5 @@
+DARwIn OP Robot comes with Ubuntu 9.10. However we recommend newer vision Ubuntu for performance purpose. This instruction gives an example for Installing Ubuntu 10.10 on DARwIn OP
+
 **Installing Ubuntu 10.10 on Darwin OP**  
 
 1. Go to http://www.ubuntu.com/download/ubuntu/download and download Ubuntu version 10.10.  
