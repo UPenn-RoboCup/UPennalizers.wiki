@@ -44,4 +44,5 @@ First check if the thing you want to indicate(for example, the ball or the goal)
 In Monitor, there are 4 types of post, type 0 is undefined, type 1 is a left post, type 2 is a right post, and type 3 is two posts. The difference between the posts can be seen visually: type 0 is just a rectangle, type 1 has a rectangle with a line going right, type 2 has a rectangle with a line going left, and type 3 has two rectangles with a line connecting them. 
 
 This is a screenshot of type 2: 
+
 ![Monitor](https://fling.seas.upenn.edu/~robocup/files/figures/type_2.jpg)
