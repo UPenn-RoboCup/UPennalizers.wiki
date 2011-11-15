@@ -38,3 +38,5 @@ monitor
 **How to Add new Detection Indicators to the code:**
 
 First check if the thing you want to indicate(for example, the ball or the goal) is detected. If so, get the information of the thing from Broadcast.lua. Then use this information to draw circles or rectangles or lines on the third graph.
+
+![Monitor](https://fling.seas.upenn.edu/~robocup/files/figures/type_2.jpg)
