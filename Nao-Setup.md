@@ -17,10 +17,10 @@ _NOTE:_ You should already have the `NaoqiSDK` and `NaoqiCTC` enviornment variab
 In the `UPennalizers/Install` directory there is a script called _install_nao.sh_. This is a shell script that should work for any Unix based OS. To execute it:
 ```shell
 cd UPennalizers/Install
-./install_nao.sh &amp;lt;path/to/usb/root/partition&amp;gt; &amp;lt;path/to/usb/user/partition&amp;gt;
+./install_nao.sh &amp;amp;lt;path/to/usb/root/partition&amp;amp;gt; &amp;amp;lt;path/to/usb/user/partition&amp;amp;gt;
 ```
 
-The Nao OS is installed on the USB stick in two separate partitions. The _root_ partition that contains the system files and the _user_ partition that contains the home directories for the users. `&amp;lt;path/to/usb/root/partition&amp;gt;` and `&amp;lt;path/to/usb/user/partition&amp;gt;` refer to these partitions respectively.
+The Nao OS is installed on the USB stick in two separate partitions. The _root_ partition that contains the system files and the _user_ partition that contains the home directories for the users. `&amp;amp;lt;path/to/usb/root/partition&amp;amp;gt;` and `&amp;amp;lt;path/to/usb/user/partition&amp;amp;gt;` refer to these partitions respectively.
 
 __IMPORTANT:__ Make sure you _Safely Remove_ the drive.
 
@@ -52,11 +52,11 @@ Tape the wrists so that the seams on the forearm and hand match up, with the pal
 
  
 
-&amp;lt;p align=&amp;quot;center&amp;quot;&amp;gt;
-&amp;lt;img width=&amp;quot;405px&amp;quot; width=&amp;quot;228px&amp;quot; src=&amp;quot;http://www.seas.upenn.edu/~robocup/files/taped_wrists_side.jpg&amp;quot;/&amp;gt;
-&amp;lt;img width=&amp;quot;405px&amp;quot; width=&amp;quot;228px&amp;quot; src=&amp;quot;http://www.seas.upenn.edu/~robocup/files/taped_wrists_top.jpg&amp;quot;/&amp;gt;
-&amp;lt;br&amp;gt;When taped, the Nao wrists should look like this (the pictures were taken while all joints were zeroed).
-&amp;lt;/p&amp;gt;
+&amp;amp;lt;p align=&amp;amp;quot;center&amp;amp;quot;&amp;amp;gt;
+&amp;amp;lt;img width=&amp;amp;quot;405px&amp;amp;quot; width=&amp;amp;quot;228px&amp;amp;quot; src=&amp;amp;quot;http://www.seas.upenn.edu/~robocup/files/taped_wrists_side.jpg&amp;amp;quot;/&amp;amp;gt;
+&amp;amp;lt;img width=&amp;amp;quot;405px&amp;amp;quot; width=&amp;amp;quot;228px&amp;amp;quot; src=&amp;amp;quot;http://www.seas.upenn.edu/~robocup/files/taped_wrists_top.jpg&amp;amp;quot;/&amp;amp;gt;
+&amp;amp;lt;br&amp;amp;gt;When taped, the Nao wrists should look like this (the pictures were taken while all joints were zeroed).
+&amp;amp;lt;/p&amp;amp;gt;
 
 ## Networking
 
@@ -67,26 +67,26 @@ You may also need to setup the network configuration for your Nao. We recommend 
 
 Running the code on the Nao is a little cumbersome because of the NaoQi process.
 
-&amp;lt;ol&amp;gt;
-&amp;lt;li&amp;gt;First start the NaoQi process in a screen:
+&amp;amp;lt;ol&amp;amp;gt;
+&amp;amp;lt;li&amp;amp;gt;First start the NaoQi process in a screen:
 ```shell
 screen -S naoqi
 /opt/naoqi/bin/naoqi
 ```
 You can press the key combination CTRL+A+D to detach the screen.
-&amp;lt;li&amp;gt;Start the cognition process:
+&amp;amp;lt;li&amp;amp;gt;Start the cognition process:
 ```shell
 screen -S cog
 cd ~/Player
 lua run_cognition.lua
 ```
-&amp;lt;/ol&amp;gt;
+&amp;amp;lt;/ol&amp;amp;gt;
 
-&amp;lt;b&amp;gt;NOTE:&amp;lt;/b&amp;gt; Currently, when the NaoQi process is killed the espeak process is still running and you cannot restart NaoQi until it is killed. To do so just run `killall espeak` before restarting NaoQi.
+&amp;amp;lt;b&amp;amp;gt;NOTE:&amp;amp;lt;/b&amp;amp;gt; Currently, when the NaoQi process is killed the espeak process is still running and you cannot restart NaoQi until it is killed. To do so just run `killall espeak` before restarting NaoQi.
 
 
 
-&amp;lt;!--
+&amp;amp;lt;!--
 ## Under Construction ##
 #UPennalizers RoboCup 2011 Open Source Release}
 ##Introduction
@@ -144,7 +144,7 @@ lua run_cognition.lua
 
       \begin{description}
         \item \texttt{Body} \\
-          Body contains the device interface for controlling the robot&amp;#39;s sensors and actuators. This includes controlling joint angles, reading IMU data, etc. 
+          Body contains the device interface for controlling the robot&amp;amp;#39;s sensors and actuators. This includes controlling joint angles, reading IMU data, etc. 
         \item \texttt{Camera} \\
           Camera contains the device interface for controlling the robots camera.
         \item \texttt{Kinematics} \\ 
@@ -169,7 +169,7 @@ lua run_cognition.lua
 
 ###High Level *./Player*
   
-    \texttt{player.lua} is the main entry point for the code and contains the robot&amp;#39;s main loop.
+    \texttt{player.lua} is the main entry point for the code and contains the robot&amp;amp;#39;s main loop.
     
     \begin{description}
       \item \texttt{BodyFSM} \\
@@ -185,7 +185,7 @@ lua run_cognition.lua
       \item \texttt{Lib} \\
         Lib contains all of the compiled, low level C libraries and Lua files that were created in \texttt{./Lib}.
       \item \texttt{Motion} \\
-        Here is where all of the robot&amp;#39;s motions are defined. It contains the walk and kick engines along with keyframe motions used for the get-up routines.
+        Here is where all of the robot&amp;amp;#39;s motions are defined. It contains the walk and kick engines along with keyframe motions used for the get-up routines.
       \item \texttt{Util} \\
         Utility functions are located here. The base finite state machine description and a Lua vector class are defined here.
       \item \texttt{Vision} \\
@@ -196,7 +196,7 @@ lua run_cognition.lua
 
 ##Compiling
 
-  There are three phases for getting the code running. The first is compiling all the necessary C/C++ libraries and the NaoQi module (if needed). The second is `setup&amp;#39;, which consists of copying the necessary low level libraries and Lua files from the \texttt{./Lib} directory to the \texttt{./Player/Lib} directory so they can be used by the high level code. The final set is installing. This is only necessary for the Nao. If you are only using the Webots simulator you will not have to install anything. We provide Makefiles and scripts to complete all of these tasks assuming you have all external dependencies installed correctly.
+  There are three phases for getting the code running. The first is compiling all the necessary C/C++ libraries and the NaoQi module (if needed). The second is `setup&amp;amp;#39;, which consists of copying the necessary low level libraries and Lua files from the \texttt{./Lib} directory to the \texttt{./Player/Lib} directory so they can be used by the high level code. The final set is installing. This is only necessary for the Nao. If you are only using the Webots simulator you will not have to install anything. We provide Makefiles and scripts to complete all of these tasks assuming you have all external dependencies installed correctly.
 
   \begin{description}
     \item \texttt{Webots} \\
@@ -205,15 +205,15 @@ lua run_cognition.lua
     \item \texttt{Nao} \\
       \begin{enumerate}
         \item Download the SDK, CTC and the latest opennao OS image tool from the download center provided by Aldebaran, and make sure that NaoqiCTC and NaoqiSDK are declared in \texttt{\textasciitilde /.bashrc}\\
-        \texttt{\$ echo &amp;quot;export NaoqiCTC=&amp;lt;path\_to\_CTC&amp;gt;&amp;quot; &amp;gt;&amp;gt; \textasciitilde/.bashrc}\\
-        \texttt{\$ echo &amp;quot;export NaoqiSDK=&amp;lt;path\_to\_sdk&amp;gt;&amp;quot; &amp;gt;&amp;gt; \textasciitilde/.bashrc}
+        \texttt{\$ echo &amp;amp;quot;export NaoqiCTC=&amp;amp;lt;path\_to\_CTC&amp;amp;gt;&amp;amp;quot; &amp;amp;gt;&amp;amp;gt; \textasciitilde/.bashrc}\\
+        \texttt{\$ echo &amp;amp;quot;export NaoqiSDK=&amp;amp;lt;path\_to\_sdk&amp;amp;gt;&amp;amp;quot; &amp;amp;gt;&amp;amp;gt; \textasciitilde/.bashrc}
         \item Shut off the Nao and remove the headpiece. Take the USB drive from the robot and mount it on your computer.
         \item Use the \texttt{flash-usbstick} tool provided in the Aldebaran SDK to install a clean version of the OS onto the USB drive.\\
-        \texttt{\$ &amp;lt;path\_to\_sdk&amp;gt;/bin/flash\_usbstick &amp;lt;path\_to\_opennao\_image&amp;gt;}
+        \texttt{\$ &amp;amp;lt;path\_to\_sdk&amp;amp;gt;/bin/flash\_usbstick &amp;amp;lt;path\_to\_opennao\_image&amp;amp;gt;}
         \item Once complete, replace the USB drive in the robot. Start the robot and wait for it to completely boot. Then shut the robot down and remove the USB drive.
         \item Remount the USB drive on your computer and note the path to the USB root partition and the user partition on the drive.  The root partition will have many more folder in it, like \texttt{bin}, \texttt{dev}, and \texttt{home}. 
         \item From the \texttt{./Install} directory, run the \texttt{install\_nao.sh} script: \\
-          \texttt{\$ ./install\_nao &amp;lt;path/to/usb/root/partition&amp;gt; &amp;lt;path/to/usb/user/partition&amp;gt;}\\
+          \texttt{\$ ./install\_nao &amp;amp;lt;path/to/usb/root/partition&amp;amp;gt; &amp;amp;lt;path/to/usb/user/partition&amp;amp;gt;}\\
         Install Matlab and make sure to remove \texttt{connman} and \texttt{naopathe}.  
         \item After the script completes place the USB drive back into the robot. Replace the headpiece and turn the robot on.
         \item The robot will boot and start running the Player code. Tap the chest button to calibrate it, and then press it for three seconds to put the robot into ready.  Press the chest button to transition into ready and then again to move into the normal body state machine (searching for the ball, kicking, etc), called playing. From here, button presses will transition the robot from playing to penalize (sitting) and vica versa, indefinitely.
@@ -233,7 +233,7 @@ lua run_cognition.lua
       \item \texttt{Aldebaran vs UPennalizers NaoQi}\\
       There are two versions of the naoqi process that can be run: a version that runs Aldebaran code and a version that runs UPennalizers code.  To run UPennalizers code, \texttt{/home/nao/naoqi/preferences/autoload.ini} should look like the following:\\\\
       \texttt{$[$core$]$\\albase\\\\$[$extra$]$\\devicecommunicationmanager\\dcmlua\\\\$[$remote$]$}\\\\
-      Removing \texttt{autoload.ini} will allow Aldebaran&amp;#39;s naoqi to run.  \\
+      Removing \texttt{autoload.ini} will allow Aldebaran&amp;amp;#39;s naoqi to run.  \\
       
       \item \texttt{Separating NaoQi and other Modules}\\
       The naoqi process updates at $100$Hz, and includes the Body, Head, and Game state machines as well as all of the Motion updates and calibration.  For testing purposes, the naoqi process, which takes a long time to start, can be separated from these other modules to decrease re-start time.
@@ -270,6 +270,4 @@ lua run_cognition.lua
       Again, make sure you are in \texttt{./Lib}\\
       \texttt{\$ make setup\_nao}\\
       Now, the libraries in \texttt{Player/Lib} are updated so that copying the entire \texttt{Player} directory onto the robot will run the newly compiled code. 
---&amp;gt;
-
-Running the Robot
+--&amp;amp;gt;
