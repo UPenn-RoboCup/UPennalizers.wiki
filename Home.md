@@ -5,17 +5,15 @@
 <li> Setup
 <ol type="a">
 <li> [[Development Workstation | Setup Development Workstation]]
+<li> Platforms:
+<ol type="1">
 <li> [[Webots Simulation]]
-<ol type="1">
-<li> [[Webots Controller | Webots Controller]]
-</ol>
-<li> Robots:
-<ol type="1">
 <li> [[DARwIn OP | Darwin OP Setup]]
 <li> [[Nao | Nao Setup]]
 <li> [[Networking]]
 </ol>
 <li> [[Compiling and Updating the Code | Compiling and Updating Code]]
+
 </ol>
 
 <li> Approach Overview
@@ -47,6 +45,7 @@
 <li> [[Debug Printing]]
 <li> [[Shared Memory Debugging]]
 <li> [[Logging]]
+<li> [[Webots Controller | Webots Controller]]
 </ol>
 
 <li> Misc.
