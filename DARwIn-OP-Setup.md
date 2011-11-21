@@ -1,4 +1,4 @@
-DARwIn OP Robot comes with Ubuntu 9.10. However we recommend newer vision Ubuntu for performance purpose. This instruction gives an example for [[Installing Ubuntu 10.10 on DARwIn OP | Install Ubuntu 10.10]]
+The DARwIn-OP Robot comes with Ubuntu 9.10 preinstalled. However, we recommend a newer version of Ubuntu for performance and feature extension purposes. Follow [[Installing Ubuntu 10.10 on DARwIn OP | Install Ubuntu 10.10]] for our recommendation.
 
 ## Install Packages and Dependencies
    
