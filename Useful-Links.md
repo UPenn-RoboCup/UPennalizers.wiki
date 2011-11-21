@@ -12,7 +12,7 @@ This page contains links to external resources that you may find useful.
     * [Official Ubuntu Site](http://www.ubuntu.com/) (recommended distribution for beginners)
         * [Installation Instructions](https://help.ubuntu.com/community/Installation) (32 bit ubuntu 9.10 or 10.04 is recommended)
     * [Linux Intro Tutorials](http://www.linux-tutorial.info/toc)
-    * [Glossary of Important Linux Terms](http://www.linux-tutorial.info/modules.php?name=MContent&amp;obj=glossary)
+    * [Glossary of Important Linux Terms](http://www.linux-tutorial.info/modules.php?name=MContent&obj=glossary)
     * [Description of a few Important Linux Commands](http://www-uxsup.csx.cam.ac.uk/pub/doc/suse/suse9.0/userguide-9.0/ch24s04.html)
 * **RoboCup**
     * [Official RoboCup Site](http://www.robocup.org/)
@@ -22,5 +22,4 @@ This page contains links to external resources that you may find useful.
     * [RoboCup Nao Support Page](http://users.aldebaran-robotics.com/)
 
 * **Git**
-    * [Learn about GitHub Branching](http://learn.github.com/p/branching.html)
-    * [Access remote (GitHub) branches](http://stackoverflow.com/questions/67699/how-do-i-clone-all-remote-branches-with-git)
+    * [Access remote (GitHub) branches with Git](http://stackoverflow.com/questions/67699/how-do-i-clone-all-remote-branches-with-git)
