@@ -20,3 +20,6 @@ This page contains links to external resources that you may find useful.
 * **Aldebaran/Nao**
     * [Official Aldebaran Site](http://www.aldebaran-robotics.com/)
     * [RoboCup Nao Support Page](http://users.aldebaran-robotics.com/)
+
+* **Git**
+    * [Access remote (GitHub) branches with Git](http://stackoverflow.com/questions/67699/how-do-i-clone-all-remote-branches-with-git)
