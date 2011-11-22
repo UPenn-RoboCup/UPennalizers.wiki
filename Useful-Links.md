@@ -23,3 +23,4 @@ This page contains links to external resources that you may find useful.
 
 * **Git**
     * [Access remote (GitHub) branches with Git](http://stackoverflow.com/questions/67699/how-do-i-clone-all-remote-branches-with-git)
+    * [Git Reference](http://gitref.org/)
