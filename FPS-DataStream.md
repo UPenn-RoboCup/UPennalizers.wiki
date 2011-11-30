@@ -20,17 +20,17 @@ http://www.ee.surrey.ac.uk/Teaching/Unix/ (A beginners guide to the Unix and Lin
 )
 
 
-(Step2)Type in:
+**(Step2)Type in:**
  cd Player/ (go to Player folder)
 *(ls can check everything inside Player folder)
 
 
-(Step3)Type in:
+**(Step3)Type in:**
 opt/naoqi/bin/naoqi 
 (By the way, please check how many terminals you have before run naoqi;  just type in screen –ls, then do killall screen, killall espeak, and …….do screen –ls again ,,,make sure no useless screen in your terminal)
 
 
-(Step4)Type in:
+**(Step4)Type in:**
 Open a new terminal please: and go to Player folder 
  cd Player
 ls (check file in Player folder)
@@ -39,7 +39,7 @@ lua run_cognition.lua   (run cognition.lua file)
 Now  use “Ctrl+A+D” lead you to your old terminal (running naoqi)
 
 
-(Step5)Type in :
+**(Step5)Type in :**
 cd ..    (leave Player folder)
 cd matlab (cd to matlab folder)
 run matlab –jvm ( open matlab)
@@ -68,7 +68,7 @@ robocup humanoid robot mailing list(Georgia Institute of Technology);
 https://mailman.cc.gatech.edu/mailman/listinfo/robocup-humanoid
 
 
-Matlab SC:
+**Matlab SC:**
 
 % Ashleigh Thomas, Mark Zhu, and Liz Fedalei
 % November 2011
