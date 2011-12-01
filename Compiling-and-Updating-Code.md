@@ -15,7 +15,7 @@ where `<platform>` is the platform from the list below that you are using.
 <tr>
 <th>platform</th><th>description</th>
 <tr>
-<td>setup_webots</td><td>Compiles and sets up the code for the Nao Webots simulation</td>
+<td>setup_webots_nao</td><td>Compiles and sets up the code for the Nao Webots simulation</td>
 </tr><tr>
 <td>setup_webots_op</td><td>Compiles and sets up the code for the DARwIn OP Webots simulation</td>
 </tr><tr>
@@ -27,7 +27,7 @@ where `<platform>` is the platform from the list below that you are using.
 
 For example, to compile the code to use with the Nao Webots simulator you would run:
 ```
-make setup_webots
+make setup_webots_nao
 ```
 
 The _Makefile_ will compile all the necessary code for your platform and copy the resulting libraries into the `UPennalizers/Player/Lib` directory so that they will be available to the main Lua program.
