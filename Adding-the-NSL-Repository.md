@@ -5,7 +5,7 @@
 * To work on a pre-existing branch, type:
     * git checkout -tb nsl-existing-branch remotes/nsl/nsl-existing-branch
 
-* Work on this branch as normal.  To commit changes:
+* Work on this branch as normal.  To commit changes and push them to the NSL repository:
     * git commit -m "My changes are ..."
     * git push nsl nsl-branch-to-push
 
