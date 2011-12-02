@@ -3,7 +3,7 @@
     * git fetch nsl
 
 * To work on a pre-existing branch, type:
-    * git checkout -tb nsl-master remotes/nsl/nsl-master
+    * git checkout -tb nsl-existing-branch remotes/nsl/nsl-existing-branch
 
 * Work on this branch as normal.  To commit changes:
     * git commit -m "My changes are ..."
