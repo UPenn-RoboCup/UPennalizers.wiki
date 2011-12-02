@@ -2,6 +2,11 @@
     * git remote add nsl [pennkey]@eniac.seas.upenn.edu:nsl-private
     * git fetch nsl
 
+Specific Development Plan
+=========================
+
+General Notes
+=============
 * To work on a pre-existing branch, type:
     * git checkout -tb nsl-existing-branch remotes/nsl/nsl-existing-branch
 
