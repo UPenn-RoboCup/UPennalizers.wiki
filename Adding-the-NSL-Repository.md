@@ -1,6 +1,6 @@
 First, clone the UPennalizers code base.  In the clone directory, run:
-*git remote add nsl [pennkey]@eniac.seas.upenn.edu:NSL_Clone
-*git fetch nsl
+* git remote add nsl [pennkey]@eniac.seas.upenn.edu:NSL_Clone
+* git fetch nsl
 
 To work on a pre-existing branch, type:
 *git checkout -tb nsl-master remotes/nsl/nsl-master
