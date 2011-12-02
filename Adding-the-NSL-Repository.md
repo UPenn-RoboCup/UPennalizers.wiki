@@ -20,3 +20,6 @@
 * To update one nsl branches (similar to svn update)
     * git checkout nsl-branch-to-update
     * git pull nsl nsl-branch-to-update
+
+* [Resetting bad recent commits](http://stackoverflow.com/questions/2016543/cant-push-after-git-reset-soft-head#2016622)
+    * git push -f
