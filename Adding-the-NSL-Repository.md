@@ -4,6 +4,11 @@
 
 Specific Development Plan
 =========================
+Suppose you want to develop a feature.  Do this:
+* Make a new branch:
+    * git branch nsl-new-branch
+    * git checkout nsl-new-branch
+    * git push nsl nsl-new-branch
 
 General Notes
 =============
