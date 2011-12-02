@@ -22,7 +22,7 @@
     * git pull nsl nsl-branch-to-update
     * To check if there are new branches:
       * git checkout master
-      * git pull nsl
+      * git fetch nsl
 
 * [Resetting bad recent commits](http://stackoverflow.com/questions/2016543/cant-push-after-git-reset-soft-head#2016622)
     * git push -f
