@@ -1,14 +1,32 @@
 * First, clone the UPennalizers code base.  In the clone directory, run:
     * git remote add nsl [pennkey]@eniac.seas.upenn.edu:nsl-private
     * git fetch nsl
+    * git checkout -tb nsl-master remotes/nsl/nsl-master
 
 Specific Development Plan
 =========================
 Suppose you want to develop a feature.  Do this:
-* Make a new branch:
-    * git branch nsl-new-branch
-    * git checkout nsl-new-branch
-    * git push nsl nsl-new-branch
+
+* Make a new branch for you new feature, say a new walk:
+    * git branch nsl-walk
+    * git checkout nsl-walk
+    * git push nsl nsl-walk
+
+* Work on code here.  After you do a "git add" and "git commit", you need to put your updates back to the server
+    * git push nsl
+
+* If you want to merge recent changes from nsl-master, do this:
+    * git checkout nsl-walk
+    * git merge nsl-master
+    * git push nsl
+
+* If you are done with your branch and want to merge it to nsl-master, do this:
+    * git checkout nsl-master
+    * git merge nsl-walk
+    * git push nsl
+    * If want to delete your branch after adding your feature, do this:
+      * git push nsl :nsl-walk (this deletes your nsl-walk branch from the private git repo)
+      * git branch -d nsl-walk (this deletes your nsl-walk branch from your local computer)
 
 General Notes
 =============
