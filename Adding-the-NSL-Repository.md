@@ -2,9 +2,6 @@
     * git remote add nsl [pennkey]@eniac.seas.upenn.edu:nsl-private
     * git fetch nsl
 
-* To check if there are new branches:
-    * git pull nsl
-
 * To work on a pre-existing branch, type:
     * git checkout -tb nsl-existing-branch remotes/nsl/nsl-existing-branch
 
@@ -23,6 +20,9 @@
 * To update one nsl branches (similar to svn update)
     * git checkout nsl-branch-to-update
     * git pull nsl nsl-branch-to-update
+    * To check if there are new branches:
+      * git checkout master
+      * git pull nsl
 
 * [Resetting bad recent commits](http://stackoverflow.com/questions/2016543/cant-push-after-git-reset-soft-head#2016622)
     * git push -f
