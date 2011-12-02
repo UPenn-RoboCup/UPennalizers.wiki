@@ -26,3 +26,4 @@ This page contains links to external resources that you may find useful.
     * [Git Reference](http://gitref.org/)
     * [Create a remote branch](http://coders-log.blogspot.com/2009/05/creating-remote-branch-with-git.html)
     * [Comparing Branches](http://blog.m1key.me/2011/05/git-compare-branches.html)
+    * [Removing Sensitive Commits](http://help.github.com/remove-sensitive-data/)
