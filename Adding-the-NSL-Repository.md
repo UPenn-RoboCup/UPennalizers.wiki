@@ -57,5 +57,8 @@ General Notes
       * git checkout master
       * git fetch nsl
 
+* To see what is going on:
+    * git remote show nsl
+
 * [Resetting bad recent commits](http://stackoverflow.com/questions/2016543/cant-push-after-git-reset-soft-head#2016622)
     * git push -f
