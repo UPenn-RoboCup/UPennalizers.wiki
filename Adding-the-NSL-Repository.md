@@ -7,7 +7,7 @@
 
 * Work on this branch as normal.  To commit changes:
     * git commit -m "My changes are ..."
-    * git push nsl-branch-to-push
+    * git push nsl nsl-branch-to-push
 
 * To add a new branch to the NSL repo
     * git branch nsl-new-branch
