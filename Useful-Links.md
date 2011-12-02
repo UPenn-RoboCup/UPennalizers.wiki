@@ -25,3 +25,4 @@ This page contains links to external resources that you may find useful.
     * [Access remote (GitHub) branches with Git](http://stackoverflow.com/questions/67699/how-do-i-clone-all-remote-branches-with-git)
     * [Git Reference](http://gitref.org/)
     * [Create a remote branch](http://coders-log.blogspot.com/2009/05/creating-remote-branch-with-git.html)
+    * [Comparing Branches](http://blog.m1key.me/2011/05/git-compare-branches.html)
