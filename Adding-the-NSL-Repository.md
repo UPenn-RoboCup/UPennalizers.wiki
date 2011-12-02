@@ -14,6 +14,9 @@
     * git checkout nsl-new-branch
     * git push nsl nsl-new-branch
 
+* To Delete this branch when you have merged it to nsl-master:
+    * git push nsl :branch-to-delete
+
 * To update one nsl branches (similar to svn update)
     * git checkout nsl-branch-to-update
     * git pull nsl nsl-branch-to-update
