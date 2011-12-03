@@ -13,17 +13,17 @@ Suppose you want to develop a feature.  Do this:
     * git push nsl nsl-walk
 
 * Work on code here.  After you do a "git add" and "git commit", you need to put your updates back to the server
-    * git push nsl
+    * git push nsl nsl-walk
 
 * If you want to merge recent changes from nsl-master, do this:
     * git checkout nsl-walk
     * git merge nsl-master
-    * git push nsl
+    * git push nsl nsl-walk
 
 * If you are done with your branch and want to merge it to nsl-master, do this:
     * git checkout nsl-master
     * git merge nsl-walk
-    * git push nsl
+    * git push nsl nsl-master
     * If want to delete your branch after adding your feature, do this:
       * git push nsl :nsl-walk (this deletes your nsl-walk branch from the private git repo)
       * git branch -d nsl-walk (this deletes your nsl-walk branch from your local computer)
