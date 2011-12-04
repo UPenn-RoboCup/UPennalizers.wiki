@@ -8,6 +8,7 @@ Specific Development Plan
 Suppose you want to develop a feature.  Do this:
 
 * Make a new branch for you new feature, say a new walk:
+    * git checkout nsl-master
     * git branch nsl-walk
     * git checkout nsl-walk
     * git push nsl nsl-walk
