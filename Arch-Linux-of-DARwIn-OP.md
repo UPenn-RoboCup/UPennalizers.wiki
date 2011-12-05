@@ -6,7 +6,8 @@ Download the [Core Installation Media](http://www.archlinux.org/download/).  Thi
 
 * Boot the DARwIn-OP from the LiveUSB
   * You can use the automatic partitioning tool if you like.  This was our configuration, using the manual tool:
-    * [<-- 50MB; Filesystem: ext4; Mountpoint: /boot-->][<-- 200MB swap -->][<-- Remaining Space; Filesystem: ext4; Mountpoint: / -->]
+
+`[<-- 50MB; Filesystem: ext4; Mountpoint: /boot-->][<-- 200MB swap -->][<-- Remaining Space; Filesystem: ext4; Mountpoint: / -->]`
 
 * In addition to the default package set for core, select these packages:
   * wireless_tools
