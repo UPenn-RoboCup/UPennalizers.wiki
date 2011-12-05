@@ -72,7 +72,7 @@ Supporting Programs
 UPennalizers Codebase
 =====================
 * Install the necessary libraries
-  * yaourt -S boost lua espeak
+  * yaourt -S boost lua espeak base-devel
 * For faster code executing with less debugging information, install [luajit](http://luajit.org/)
   * yaourt -S luajit
 
@@ -98,6 +98,10 @@ Code Management on the Robot
 ============================
 * Install git
   * yaourt -S git
+
+TODO
+====
+Try [Awesome](https://wiki.archlinux.org/index.php/Awesome) with lua
 
 Notes
 ===========================
