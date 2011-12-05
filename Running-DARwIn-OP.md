@@ -1,4 +1,4 @@
-*Setup your computer's Wired ethernet interface to be:
+* Setup your computer's Wired ethernet interface to be:
     * IP Address: 192.168.123.2
     * Netmask: 255.255.255.0
 
@@ -9,14 +9,14 @@
 * Ensure that all lua and screen processes are killed:
     * sudo killall lua luajit screen
 
-Start the Device Communication Manager:
+* Start the Device Communication Manager:
     * screen -S dcm
     * luajit run_dcm.lua
 
-Start the Vision Communication Manager:
-* screen -S vcm
-* luajit run_vcm.lua
+* Start the Vision Communication Manager:
+    * screen -S vcm
+    * luajit run_vcm.lua
 
-Start the Vision Testing Process:
-* screen -S player
-* luajit test_vision.lua
+* Start the Vision Testing Process:
+    * screen -S player
+    * luajit test_vision.lua
