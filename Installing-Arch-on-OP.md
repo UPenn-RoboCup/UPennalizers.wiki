@@ -14,3 +14,4 @@
 
 * Add a new user: (Arch Wiki)[https://wiki.archlinux.org/index.php/Users_and_Groups#User_management]
   * useradd -m -g users -G wheel darwin
+  * passwd darwin
