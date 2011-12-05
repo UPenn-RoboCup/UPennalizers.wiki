@@ -2,7 +2,7 @@
   * wireless_tools
   * pacman-mirrorlist
   * sudo
-  * NOT:
+* Deselect these packages:
   * ppp
   * lvm2
 
@@ -28,6 +28,9 @@
 address=192.168.0.2
 netmask=255.255.255.0
 gateway=192.168.22.1`
+
+* Grab the internet in order to install packages
+  * sudo dhcpcd eth0
 
 * Add SSH so you can connect to the robot (https://wiki.archlinux.org/index.php/Secure_Shell)
   * sudo pacman -Syu > To update pacman to see the latest packages
