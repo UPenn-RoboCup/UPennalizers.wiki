@@ -11,7 +11,21 @@
     * Set root password
 
 * Reboot doesn't work for some kernels, so just shutdown
+  * Login as root
+  * visudo
+    * Uncomment the line near the end with wheel in it - people in the wheel group can use sudo
 
 * Add a new user: (Arch Wiki)[https://wiki.archlinux.org/index.php/Users_and_Groups#User_management]
   * useradd -m -g users -G wheel darwin
   * passwd darwin
+  * exit
+  * login as darwin
+
+* Setup the wired ethernet interface (https://wiki.archlinux.org/index.php/Network)
+  * sudo nano /etc/rc.local
+  * Set up networking with these lines:
+
+> interface=eth0
+> address=192.168.0.2
+> netmask=255.255.255.0
+> gateway=192.168.22.1
