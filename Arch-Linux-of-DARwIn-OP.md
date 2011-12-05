@@ -15,13 +15,13 @@
   * visudo
     * Uncomment the line near the end with wheel in it - people in the wheel group can use sudo
 
-* Add a new user: (Arch Wiki)[https://wiki.archlinux.org/index.php/Users_and_Groups#User_management]
+* Add a [New User](https://wiki.archlinux.org/index.php/Users_and_Groups#User_management)
   * useradd -m -g users -G wheel darwin
   * passwd darwin
   * exit
   * login as darwin
 
-* Setup the wired ethernet interface (https://wiki.archlinux.org/index.php/Network)
+* [Setup Networking](https://wiki.archlinux.org/index.php/Network)
   * sudo nano /etc/rc.local
   * Set up networking with these lines:
 `interface=eth0
@@ -32,11 +32,11 @@ gateway=192.168.22.1`
 * Grab the internet in order to install packages
   * sudo dhcpcd eth0
 
-* Add SSH so you can connect to the robot (https://wiki.archlinux.org/index.php/Secure_Shell)
+* Add [SSH](https://wiki.archlinux.org/index.php/Secure_Shell) for connecting to the robot
   * sudo pacman -Syu > To update pacman to see the latest packages
   * sudo pacman -S openssh
 
-* Install a better network connection manager (https://wiki.archlinux.org/index.php/Netcfg)
+* Install a better [network connection manager](https://wiki.archlinux.org/index.php/Netcfg)
   * sudo pacman -S netcfg
 
 * Install [yaourt](http://archlinux.fr/yaourt-en#get_it) for easier package management and access to more packages
