@@ -44,6 +44,7 @@ gateway=192.168.22.1`
   * sudo dhcpcd eth0
 
 * Perform a system upgrade to get all the latest and greatest software
+  * sudo rm /etc/profile.d/locale.sh
   * sudo pacman -Syu
 
 Supporting Programs
