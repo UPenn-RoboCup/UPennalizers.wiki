@@ -1,3 +1,11 @@
+### NOTE: This will destroy all data on the DARwIn-OP
+
+Download the [Core Installation Media](http://www.archlinux.org/download/).  This installation was performed using the [August, 2011 Release](https://wiki.archlinux.org/index.php/DeveloperWiki:2011.08.19)
+
+* Put the [installation media on a USB stick](https://wiki.archlinux.org/index.php/USB_Installation_Media)
+
+* Boot the DARwIn-OP from the LiveCD
+
 * In addition to the default package set for core, select these packages:
   * wireless_tools
   * pacman-mirrorlist
@@ -29,17 +37,22 @@ address=192.168.0.2
 netmask=255.255.255.0
 gateway=192.168.22.1`
 
-* Grab the internet in order to install packages
+* Grab a wired internet connection in order to install packages
   * sudo dhcpcd eth0
+
+* Perform a system upgrade to get all the latest and greatest software
+  * sudo pacman -Syu
+
+* Install [yaourt](http://archlinux.fr/yaourt-en#get_it) for easier package management and access to more packages
 
 * Add [SSH](https://wiki.archlinux.org/index.php/Secure_Shell) for connecting to the robot
   * sudo pacman -Syu > To update pacman to see the latest packages
-  * sudo pacman -S openssh
+  * yaourt -S openssh
 
 * Install a better [network connection manager](https://wiki.archlinux.org/index.php/Netcfg)
-  * sudo pacman -S netcfg
+  * yaourt -S netcfg
 
-* Install [yaourt](http://archlinux.fr/yaourt-en#get_it) for easier package management and access to more packages
+
 
 Notes
 ===========================
