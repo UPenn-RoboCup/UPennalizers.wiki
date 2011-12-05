@@ -46,15 +46,35 @@ gateway=192.168.22.1`
 * Perform a system upgrade to get all the latest and greatest software
   * sudo pacman -Syu
 
+Supporting Programs
+===================
 * Install [yaourt](http://archlinux.fr/yaourt-en#get_it) for easier package management and access to more packages
 
 * Add [SSH](https://wiki.archlinux.org/index.php/Secure_Shell) for connecting to the robot
   * sudo pacman -Syu > To update pacman to see the latest packages
   * yaourt -S openssh
+  * Ensure [X11 forwarding](https://wiki.archlinux.org/index.php/SSH#X11_Forwarding) works so that guvcview works over ssh.
+    * Copy ~/.Xauthority to /root/ so you can run sudo guvcview
+    * Other Resources: [Blog](http://linuxtechres.blogspot.com/2010/09/x-windows-port-forwarding-with-sudo-and.html), [Gentoo Wiki](http://en.gentoo-wiki.com/wiki/X-Forwarding)
 
 * Install a better [network connection manager](https://wiki.archlinux.org/index.php/Netcfg)
   * yaourt -S netcfg
 
+* Install latest guvcview for debugging camera parameters
+  * yaourt -S guvcview-svn
+
+* [UNSUPPORTED] VNC support is unsupported, but you may [investigate it](https://wiki.archlinux.org/index.php/Virtual_Network_Computing)
+  * We had some success with tigervnc: yaourt -S tigervnc
+
+UPennalizers Codebase
+=====================
+* Install the necessary libraries
+  * yaourt -S boost lua
+* For faster code executing with less debugging information, install [luajit](http://luajit.org/)
+  * yaourt -S luajit
+
+Robotis Codebase
+================
 
 Code Management on the Robot
 ============================
