@@ -36,7 +36,8 @@ gateway=192.168.22.1`
   * sudo pacman -Syu > To update pacman to see the latest packages
   * sudo pacman -S openssh
 
-===========
+
 Note for Network Operations
+===========================
 
 http://www.archlinux.org/news/deprecation-of-net-tools/
