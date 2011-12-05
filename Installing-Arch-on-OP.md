@@ -37,7 +37,8 @@ gateway=192.168.22.1`
   * sudo pacman -S openssh
 
 
-Note for Network Operations
+Notes
 ===========================
+1. http://www.archlinux.org/news/initscripts-update-manual-intervention-required/
 
-http://www.archlinux.org/news/deprecation-of-net-tools/
+2. http://www.archlinux.org/news/deprecation-of-net-tools/
