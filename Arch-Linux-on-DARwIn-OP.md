@@ -56,6 +56,10 @@ gateway=192.168.22.1`
   * yaourt -S netcfg
 
 
+Code Management on the Robot
+============================
+* Install git
+  * yaourt -S git
 
 Notes
 ===========================
