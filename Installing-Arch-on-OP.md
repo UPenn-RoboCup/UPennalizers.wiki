@@ -25,9 +25,10 @@
   * sudo nano /etc/rc.local
   * Set up networking with these lines:
 `interface=eth0
-
 address=192.168.0.2
-
 netmask=255.255.255.0
-
 gateway=192.168.22.1`
+
+* Add SSH so you can connect to the robot (https://wiki.archlinux.org/index.php/Secure_Shell)
+  * sudo pacman -Syu > To update pacman to see the latest packages
+  * sudo pacman -S openssh
