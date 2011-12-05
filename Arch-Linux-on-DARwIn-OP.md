@@ -43,7 +43,7 @@ gateway=192.168.22.1`
 * Grab a wired internet connection in order to install packages
   * sudo dhcpcd eth0
 
-* Perform a system upgrade to get all the latest and greatest software
+* Perform a system upgrade to get all the latest and greatest software.  [Important Note](http://www.archlinux.org/news/initscripts-update-manual-intervention-required/)
   * sudo rm /etc/profile.d/locale.sh
   * sudo pacman -Syu
 
@@ -106,6 +106,4 @@ Try [Awesome](https://wiki.archlinux.org/index.php/Awesome) with lua
 
 Notes
 ===========================
-1. http://www.archlinux.org/news/initscripts-update-manual-intervention-required/
-
-2. http://www.archlinux.org/news/deprecation-of-net-tools/
+1. [ifconfig is no longer used](http://www.archlinux.org/news/deprecation-of-net-tools/)
