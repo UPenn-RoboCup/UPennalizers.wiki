@@ -55,13 +55,16 @@ Supporting Programs
   * yaourt -S openssh
   * Ensure [X11 forwarding](https://wiki.archlinux.org/index.php/SSH#X11_Forwarding) works so that guvcview works over ssh.
     * Copy ~/.Xauthority to /root/ so you can run sudo guvcview
-    * Other Resources: [Blog](http://linuxtechres.blogspot.com/2010/09/x-windows-port-forwarding-with-sudo-and.html), [Gentoo Wiki](http://en.gentoo-wiki.com/wiki/X-Forwarding)
+    * Other Resources: [A Blog](http://linuxtechres.blogspot.com/2010/09/x-windows-port-forwarding-with-sudo-and.html), [Gentoo Wiki](http://en.gentoo-wiki.com/wiki/X-Forwarding)
 
-* Install a better [network connection manager](https://wiki.archlinux.org/index.php/Netcfg)
+* A better [network connection manager](https://wiki.archlinux.org/index.php/Netcfg)
   * yaourt -S netcfg
 
-* Install latest guvcview for debugging camera parameters
+* Camera debugging
   * yaourt -S guvcview-svn
+
+* [Button press shutdown](https://wiki.archlinux.org/index.php/Acpid)
+  * yaourt -S acpid
 
 * [UNSUPPORTED] VNC support is unsupported, but you may [investigate it](https://wiki.archlinux.org/index.php/Virtual_Network_Computing)
   * We had some success with tigervnc: yaourt -S tigervnc
@@ -69,9 +72,24 @@ Supporting Programs
 UPennalizers Codebase
 =====================
 * Install the necessary libraries
-  * yaourt -S boost lua
+  * yaourt -S boost lua espeak
 * For faster code executing with less debugging information, install [luajit](http://luajit.org/)
   * yaourt -S luajit
+
+* Add darwin to the uucp group (for ttyUSB0 access)
+  * gpasswd -a darwin uucp
+
+* [Edit the hostname](https://wiki.archlinux.org/index.php/Configuring_Network#Set_the_hostname_ to be the robot's name (betty, felix, linus, lucy, scarface, jiminy, etc.)
+  * in /etc/rc.conf
+  * in /etc/hosts
+
+* Download and install the latest code base
+  * If you wish to track the latest code with GIT, see the section on Code Management and skip this section
+  * wget https://github.com/UPenn-RoboCup/UPennalizers/zipball/master -O upenn_open_source.zip
+  * unzip upenn_open_source.zip
+  * cd UPenn-RoboCup-UPennalizers*/Lib
+  * make setup_op
+  
 
 Robotis Codebase
 ================
