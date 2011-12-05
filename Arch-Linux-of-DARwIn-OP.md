@@ -36,6 +36,10 @@ gateway=192.168.22.1`
   * sudo pacman -Syu > To update pacman to see the latest packages
   * sudo pacman -S openssh
 
+* Install a better network connection manager (https://wiki.archlinux.org/index.php/Netcfg)
+  * sudo pacman -S netcfg
+
+* Install [yaourt](http://archlinux.fr/yaourt-en#get_it) for easier package management and access to more packages
 
 Notes
 ===========================
