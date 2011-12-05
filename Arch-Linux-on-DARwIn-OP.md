@@ -1,6 +1,6 @@
 ### NOTE: This will destroy all data on the DARwIn-OP
 
-Download the [Core Installation Media](http://www.archlinux.org/download/).  This installation was performed using the [August, 2011 Release](https://wiki.archlinux.org/index.php/DeveloperWiki:2011.08.19)
+Download the [Arch Linux Core Installation Media](http://www.archlinux.org/download/).  This installation was performed using the [August, 2011 Release](https://wiki.archlinux.org/index.php/DeveloperWiki:2011.08.19)
 
 * Put the [installation media on a USB stick](https://wiki.archlinux.org/index.php/USB_Installation_Media)
 
