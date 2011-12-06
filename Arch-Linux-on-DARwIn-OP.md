@@ -80,7 +80,7 @@ UPennalizers Codebase
 * Add darwin to the uucp group (for ttyUSB0 access)
   * gpasswd -a darwin uucp
 
-* [Edit the hostname](https://wiki.archlinux.org/index.php/Configuring_Network#Set_the_hostname_ to be the robot's name (betty, felix, linus, lucy, scarface, jiminy, etc.)
+* [Edit the hostname](https://wiki.archlinux.org/index.php/Configuring_Network#Set_the_hostname_) to be the robot's name (betty, felix, linus, lucy, scarface, jiminy, etc.)
   * in /etc/rc.conf
   * in /etc/hosts
 
@@ -94,11 +94,19 @@ UPennalizers Codebase
 
 Robotis Codebase
 ================
+* Right now, there is no full download of the code, excepting SVN.  Acquire the code as directed in Code Management
+
 
 Code Management on the Robot
 ============================
-* Install git
-  * yaourt -S git
+* To track UPenn's code
+  * Install git: yaourt -S git
+  * If you have commit privledges: git clone git@github.com:UPenn-RoboCup/UPennalizers.git
+  * Else: git clone git://github.com/UPenn-RoboCup/UPennalizers.git
+
+* To track robotis' code:
+  * Install subversion: yaourt -S subversion
+  * svn co https://darwinop.svn.sourceforge.net/svnroot/darwinop darwinop
 
 TODO
 ====
