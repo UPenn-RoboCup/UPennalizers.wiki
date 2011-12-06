@@ -4,17 +4,19 @@
 
 * Connect to DARwIn-OP via ssh:
     * ssh darwin@192.168.123.1
-    * cd ~/Desktop/nsl
+    * cd ~/Desktop/nsl/Player
 
 * Ensure that all lua and screen processes are killed:
     * sudo killall lua luajit screen
 
 * Start the Device Communication Manager:
     * screen -S dcm
+    * cd Lib/
     * luajit run_dcm.lua
 
 * Start the Vision Communication Manager:
     * screen -S vcm
+    * cd Vision/
     * luajit run_vcm.lua
 
 * Start the Vision Testing Process:
