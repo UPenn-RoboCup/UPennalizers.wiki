@@ -38,6 +38,17 @@ make macosx
 sudo make install
 ```
 
+Set up your UDP port to accept larger packet sizes so that the Monitor functionalities work properly:
+```shell
+sudo nano /etc/sysctl.conf
+```
+Add these lines to the bottom:
+
+```shell
+net.inet.udp.recvspace=147456
+net.inet.udp.maxdgram=65536
+```
+and reboot your computer.
 ### Nao Robot
 
 If you plan on using the Nao robot we recommend setting up a virtual machine using the Ubuntu instructions in order get the cross compilation to work correctly. We do not have a way to compile the code natively on a Mac at this time.
