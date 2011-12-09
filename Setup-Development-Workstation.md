@@ -1,10 +1,20 @@
 This page contains instructions on how to install the program. These instructions will go over how to setup a personal computer for development or simulation.
 
-## Ubuntu/Debian
+## Linux
 
 First install the third party packages:
 
-    sudo apt-get install build-essential lua5.1 liblua5.1-0-dev swig libboost1.40-dev
+Ubuntu/Debian:
+```
+sudo apt-get install build-essential lua5.1 liblua5.1-0-dev swig libboost1.40-dev
+```
+
+Fedora/YUM:
+```
+sudo yum groupinstall "Development Tools"
+sudo yum install readline-devel lua-devel swig boost-devel
+```
+
 
 Then check out the git repository:
 
