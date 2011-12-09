@@ -59,6 +59,21 @@ net.inet.udp.recvspace=147456
 net.inet.udp.maxdgram=65536
 ```
 and reboot your computer.
+
+To use webots, adjust your shared memory size, in case you change camera sizes:
+```shell
+sudo nano /etc/sysctl.conf
+```
+Add these lines to the bottom:
+```shell
+kern.sysv.shmmax=16777216
+kern.sysv.shmmin=1
+kern.sysv.shmmni=128
+kern.sysv.shmseg=32
+kern.sysv.shmall=4096
+```
+
+
 ### Nao Robot
 
 If you plan on using the Nao robot we recommend setting up a virtual machine using the Ubuntu instructions in order get the cross compilation to work correctly. We do not have a way to compile the code natively on a Mac at this time.
