@@ -60,11 +60,12 @@ net.inet.udp.maxdgram=65536
 ```
 and reboot your computer.
 
-To use webots, adjust your shared memory size, in case you change camera sizes:
+To use webots with larger camera sizes, adjust your system shared memory paramters.
+### NOTE: This may cause your system
 ```shell
 sudo nano /etc/sysctl.conf
 ```
-Add these lines to the bottom:
+These are the important parameters, however, the numbers may vary for your system.
 ```shell
 kern.sysv.shmmax=16777216
 kern.sysv.shmmin=1
