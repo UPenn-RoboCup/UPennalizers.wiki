@@ -1,5 +1,7 @@
 Now that you have your development computer and robot (or simulation environment) setup we can compile and run the code. This page will go over how to compile and update the code to use with each robot or simulation.
 
+Grab our code from github
+
 ## Compiling the Code
 
 The `UPennalizers/Lib` directory contains all of the library code that you will need to compile. This directory contains all of the platform specific libraries as well as the platform independent libraries. We provide a _Makefile_ that will make compiling the code for your desired platform easy.
