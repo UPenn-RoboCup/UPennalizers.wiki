@@ -7,7 +7,13 @@ The DARwIn-OP Robot comes with Ubuntu 9.10 preinstalled. However, we recommend a
 
 **Installing Lua from source**
 1. http://www.lua.org/versions.html#5.2
-2. Install Lua 5.1		
+2. Install Lua 5.1
+3. wget http://www.lua.org/ftp/lua-5.1.4.tar.gz
+4. tar xvvf lua-5.1.4.tar.gz
+5. cd lua-5.1.4
+6. make linux
+7. sudo make install
+		
 
 **Downloading and Installing the Boost headers**
 
