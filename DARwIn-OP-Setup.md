@@ -5,6 +5,11 @@ The DARwIn-OP Robot comes with Ubuntu 9.10 preinstalled. However, we recommend a
 1. Install packages through aptitude.    
 `sudo apt-get install wget build-essential subversion git-core libreadline6-dev`
 
+2. This will be a problem with Ubuntu 9.10.  To correct this problem, edit the sources.list file
+`vi /etc/apt/sources.list`
+
+Then replace every .us. with .old-releases
+
 **Installing Lua from source**
 1. http://www.lua.org/versions.html#5.2
 
