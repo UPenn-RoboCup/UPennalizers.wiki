@@ -6,25 +6,29 @@ The DARwIn-OP Robot comes with Ubuntu 9.10 preinstalled. However, we recommend a
 `sudo apt-get install wget build-essential subversion git-core libreadline6-dev`
 
 2. This will be a problem with Ubuntu 9.10.  To correct this problem, edit the sources.list file
-`vi /etc/apt/sources.list`
 
-Then replace every .us. with .old-releases
+        `vi /etc/apt/sources.list`
+
+3. Then replace every .us. with .old-releases.  In VI you can use this command
+
+        `:%s/.something.us./.old-releases`
+
+4. This needs to be updated
 
 **Installing Lua from source**
-1. http://www.lua.org/versions.html#5.2
+1. Download lua.  http://www.lua.org/versions.html#5.2
 
 2. Install Lua 5.1
 
-3. wget http://www.lua.org/ftp/lua-5.1.4.tar.gz
+        `wget http://www.lua.org/ftp/lua-5.1.4.tar.gz`
 
-4. tar xvvf lua-5.1.4.tar.gz
+        `tar xvvf lua-5.1.4.tar.gz`
 
-5. cd lua-5.1.4
+        `cd lua-5.1.4`
 
-6. make linux
+        `make linux`
 
-7. sudo make install
-		
+        `sudo make install`		
 
 **Downloading and Installing the Boost headers**
 
