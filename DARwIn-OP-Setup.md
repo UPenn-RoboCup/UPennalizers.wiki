@@ -7,11 +7,11 @@ The DARwIn-OP Robot comes with Ubuntu 9.10 preinstalled. However, we recommend a
 
 2. This will be a problem with Ubuntu 9.10.  To correct this problem, edit the sources.list file
 
-        `vi /etc/apt/sources.list`
+`vi /etc/apt/sources.list`
 
 3. Then replace every .us. with .old-releases.  In VI you can use this command
-
-        `:%s/.something.us./.old-releases`
+        
+`:%s/.something.us./.old-releases`
 
 4. This needs to be updated
 
