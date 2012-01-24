@@ -9,11 +9,9 @@ The DARwIn-OP Robot comes with Ubuntu 9.10 preinstalled. However, we recommend a
 
 `vi /etc/apt/sources.list`
 
-3. Then replace every .us. with .old-releases.  In VI you can use this command
+3. Then replace every .us.archive with .old-releases.  In VI you can use this command
         
-`:%s/.something.us./.old-releases`
-
-4. This needs to be updated
+`:%s/.us.archive/.old-releases`
 
 **Installing Lua from source**
 1. Download lua.  http://www.lua.org/versions.html#5.2
