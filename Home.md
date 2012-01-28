@@ -13,7 +13,7 @@
 <li> [[Networking]]
 </ol>
 <li> [[Compiling and Updating the Code | Compiling and Updating Code]]
-
+<li> [[Running the Code | Running the Code]]
 </ol>
 
 <li> Approach Overview
