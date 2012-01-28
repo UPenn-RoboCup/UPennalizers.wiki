@@ -1,3 +1,5 @@
+Currently, due to different low level controller from hardware, running the code on different platform has slightly different process.
+
 ## Running the code on Nao
 
 Running the code on the Nao is a little cumbersome because of the NaoQi process.
