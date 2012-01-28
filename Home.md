@@ -46,6 +46,7 @@
 <li> [[Shared Memory Debugging]]
 <li> [[Logging]]
 <li> [[Webots Controller | Webots Controller]]
+<li> [[Monitor | Monitor]]
 </ol>
 
 <li> Misc.
