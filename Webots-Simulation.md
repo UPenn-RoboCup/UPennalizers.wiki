@@ -24,7 +24,7 @@ Now When _robotstadium_ is started in Webots, choose either robotstadium_darwin-
 
 You will see two error dialogs from Webots saying that it can not find _nao_team_1.c_. This is expected, just press _OK_.
 
-__NOTICE__
+__NOTICE__ If you want to play robostadium_darwin-op_vs_nao.wbt or robostadium_nao_vs_darwin-op.wbt, two different copy of UPennalizers are required with controller path set to each WebotsController. 
 
 <!--
 ### Setting up Webots
