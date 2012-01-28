@@ -20,11 +20,11 @@ sudo mv darwin-op_team_1 darwin-op_team_1.bak
 sudo ln -s ~/UPennalizers/WebotsController darwin-op_team_1
 ```
 
-Now When _robotstadium_ is started in Webots, choose either robotstadium_darwin-op_vs_darwin-op.wbt or robostadium_nao_vs_nao.wbt, then it will automatically start our code for Team 1.
+Now When _robotstadium_ is started in Webots, choose either _robotstadium_darwin-op_vs_darwin-op.wbt_ or _robostadium_nao_vs_nao.wbt_, then it will automatically start our code for Team 1.
 
 You will see two error dialogs from Webots saying that it can not find _nao_team_1.c_. This is expected, just press _OK_.
 
-__NOTICE__ If you want to play robostadium_darwin-op_vs_nao.wbt or robostadium_nao_vs_darwin-op.wbt, two different copy of UPennalizers are required with controller path set to each WebotsController. 
+__NOTICE__ If you want to play _robostadium_darwin-op_vs_nao.wbt_ or _robostadium_nao_vs_darwin-op.wbt_, two different copy of UPennalizers are required with controller path set to each WebotsController. 
 
 <!--
 ### Setting up Webots
