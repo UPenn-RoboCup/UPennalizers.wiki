@@ -1,3 +1,4 @@
+
 **Motivation:** It is helpful to be able to visualize where the ball and goal are to detect mistakes. 
 
 **Brief Description:** Monitor obtains information about the ball and goal. It then draws a circle around the ball and a rectangle around the post. It will draw one or two rectangles based on whether the robot can see one or two posts. Monitor also draws a line on top of the rectangle if there is one post or draws a line between the two rectangles if there are two posts. 
