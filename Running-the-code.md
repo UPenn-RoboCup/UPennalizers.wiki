@@ -1,3 +1,6 @@
+
+
+
 # Running the code on Nao
 
 Running the code on the Nao is a little cumbersome because of the NaoQi process.
