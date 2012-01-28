@@ -23,3 +23,23 @@ lua run_cognition.lua
 
 
 ## Running the Code on DARwIn-OP
+<ol>
+<li> Start Dynamixal communication process
+```shell
+screen -S dcm
+cd ~/UPennalizers/Player/Lib
+lua run_dcm.lua
+```
+<li> Start the cognition process
+```shell
+screen -S vcm
+cd ~/UPennalizers/Player
+lua run_cognition.lua
+```
+<li> Start player or testing script
+```shell
+screen -S player
+cd ~/UPennalizers/Player
+lua player.lua
+```
+</ol>
