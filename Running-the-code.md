@@ -1,7 +1,4 @@
-
-
-
-# Running the code on Nao
+## Running the code on Nao
 
 Running the code on the Nao is a little cumbersome because of the NaoQi process.
 
@@ -23,4 +20,4 @@ lua run_cognition.lua
 <b>NOTE:</b> Currently, when the NaoQi process is killed the espeak process is still running and you cannot restart NaoQi until it is killed. To do so just run `killall espeak` before restarting NaoQi.
 
 
-# Running the Code on DARwIn-OP
+## Running the Code on DARwIn-OP
