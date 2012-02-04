@@ -23,3 +23,5 @@ Troubleshooting
 
 - If you get errors at the end of step 9, it could be due to baud rate differences in the motors. Ensure that all motors are at a baud rate of 1MHz.
 
+- THE BAUD RATES ALWAYS CHANGE!!!! More specifically, when you update the firmware. But more often than not, all errors are due to baud rate differences.
+
