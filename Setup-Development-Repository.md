@@ -3,6 +3,9 @@
 Checkout New Development Repository
 ===================================
 
+
+Add Development Repository to Current Repository
+================================================
 * First, clone the UPennalizers code base.  In the clone directory, run:
     * git remote add nsl [pennkey]@eniac.seas.upenn.edu:nsl-private
     * git fetch nsl
