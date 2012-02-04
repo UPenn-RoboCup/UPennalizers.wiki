@@ -21,4 +21,5 @@ These steps have to be followed to update the motor firmware using Linux.
 ---------------------------------------------------------------------------------------------------------------
 Troubleshooting 
 
-- If you get errors, it could be due to baud rate differences in the motors
+- If you get errors at the end of step 9, it could be due to baud rate differences in the motors. Ensure that all motors are at a baud rate of 1MHz.
+
