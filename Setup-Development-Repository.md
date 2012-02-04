@@ -18,7 +18,7 @@ git checkout -tb dev-master remotes/dev/master
 ```
 
 Development Guidance
-====================
+==============================
 Suppose you want to develop a feature.  Do this:
 
 * Make a new branch for you new feature, say a new walk:
