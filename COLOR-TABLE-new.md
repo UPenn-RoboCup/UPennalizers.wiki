@@ -16,3 +16,12 @@ After running dcm, vcm, test_walk, and test_vision:
 11. Go to /Player/Config go check the config file that the colortable maps on to (the rest would be commented).
 12. Open that config file and change the name of the LUT file declared (at the very bottom).
 
+NOTE: 
+- Go to UPennalizers/Lib
+- make setup_op
+- cd Platform/OP/Comm
+- nano LuaOPMonitorCommWired.cc (to find out the right port num and IP)
+- run dcm, cognition (not in Vision folder), and say "luajit run_monitor.lua"
+
+13. In MATLAB, say "startup" and then "MonitorNet".
+
