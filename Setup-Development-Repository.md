@@ -32,30 +32,29 @@ to change the base branch.
 
 * Make a new branch for you new feature, say a new walk:
 ```
-    * git branch nsl-walk
-    * git checkout nsl-walk
-    * git push nsl nsl-walk
+git branch nsl-walk
+git checkout nsl-walk
+git push origin nsl-walk
+```
 
 * Work on code here.  After you do a "git add" and "git commit", you need to put your updates back to the server
-    * git push nsl nsl-walk
+    * git push origin nsl-walk
 
-* If you want to merge recent changes from nsl-master, do this:
+* If you want to merge recent changes from master, do this:
     * git checkout nsl-walk
-    * git merge nsl-master
-    * git push nsl nsl-walk
+    * git merge master
+    * git push origin nsl-walk
 
-* If you are done with your branch and want to merge it to nsl-master, do this:
+* If you are done with your branch and want to merge it to master, do this:
     * git checkout nsl-master
     * git merge nsl-walk
-    * git push nsl nsl-master
+    * git push origin nsl-master
     * If want to delete your branch after adding your feature, do this:
-      * git push nsl :nsl-walk (this deletes your nsl-walk branch from the private git repo)
+      * git push origin :nsl-walk (this deletes your nsl-walk branch from the private git repo)
       * git branch -d nsl-walk (this deletes your nsl-walk branch from your local computer)
 
 * If you want to make sure that you can see any new branches that people have made, do this:
-    * git fetch nsl
-
-* If you want to make you see deleted branches, do this:
+    * git fetch origin
 
 General Notes
 =============
