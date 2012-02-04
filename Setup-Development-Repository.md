@@ -56,9 +56,11 @@ git push origin nsl-master
 git push origin :nsl-walk (this deletes your nsl-walk branch from the private git repo)
 git branch -d nsl-walk (this deletes your nsl-walk branch from your local computer)
 ```
-* If you want to make sure that you can see any new branches that people have made, do this:
-    * git fetch origin
 
+* If you want to make sure that you can see any new branches that people have made, do this:
+```
+git fetch origin
+```
 General Notes
 =============
 * To work on a pre-existing branch, type:
