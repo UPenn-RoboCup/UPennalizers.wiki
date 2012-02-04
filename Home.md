@@ -1,6 +1,6 @@
 ##**Table of Contents:**##
 
-- [[Darwin OP Initial Configuration | Darwin Initial Configuration Resources]]
+- [[Darwin OP Initial Configuration | Darwin  Initial Configuration Resources]]
 
 <ol type="I">
 
