@@ -7,9 +7,12 @@ Checkout New Development Repository
 Add Development Repository to Current Repository
 ================================================
 * Add New Repository
+
     git remote add dev [pennkey]@eniac.seas.upenn.edu:nsl-private
     git fetch dev
+
 * Checkout dev Master 
+
     git checkout -tb dev-master remotes/dev/master
 
 Specific Development Plan
