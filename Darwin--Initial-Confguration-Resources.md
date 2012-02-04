@@ -1,6 +1,6 @@
 The following pages link to steps required prior to using the Darwin :-
 
-1.Initial Configuration
+1. Initial Configuration
 
 - Software Installation - https://github.com/UPenn-RoboCup/UPennalizers/wiki/DARwIn-OP-Setup
 
