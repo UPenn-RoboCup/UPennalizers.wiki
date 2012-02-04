@@ -2,18 +2,13 @@
 
 Checkout New Development Repository
 ===================================
-* Clone the Development Repository
     * git clone [pennkey]@eniac.seas.upenn.edu:nsl-private UPennDev
-
-* 
-
 
 Add Development Repository to Current Repository
 ================================================
-* First, clone the UPennalizers code base.  In the clone directory, run:
-    * git remote add nsl [pennkey]@eniac.seas.upenn.edu:nsl-private
-    * git fetch nsl
-    * git checkout -tb nsl-master remotes/nsl/nsl-master
+* 
+    * git remote add dev [pennkey]@eniac.seas.upenn.edu:nsl-private
+    * git fetch dev
 
 Specific Development Plan
 =========================
