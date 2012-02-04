@@ -12,4 +12,7 @@ After running dcm, vcm, test_walk, and test_vision:
         NOTE: To find the resolution, type in size(LOG.camera(1).yuyv) after loading a log file.
 8. Create the color table and save the log(s) with a name, preferably including the date.
 9. use the "runner.m" function to create a .raw file that would be loaded on to the robot.
-10. Connect the robot and ssh the file on o it.
+10. ssh on to the robot and scp the file into the /Player/Data directory.
+11. Go to /Player/Config go check the config file that the colortable maps on to (the rest would be commented).
+12. Open that config file and change the name of the LUT file declared (at the very bottom).
+
