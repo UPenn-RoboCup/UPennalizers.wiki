@@ -5,7 +5,7 @@
 <li> Setup
 <ol type="a">
 <li> [[Development Workstation | Setup Development Workstation]]
-<li> [[Development Repository | Adding-Development-Repository]]
+<li> [[Development Repository | Setup-Development-Repository]]
 <li> Platforms:
 <ol type="1">
 <li> [[Webots Simulation]]
