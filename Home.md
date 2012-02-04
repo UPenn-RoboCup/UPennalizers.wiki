@@ -1,5 +1,7 @@
 ##**Table of Contents:**##
 
+- Darwin OP Initial Configuration - https://github.com/UPenn-RoboCup/UPennalizers/wiki/Darwin--Initial-Configuration-Resources
+
 <ol type="I">
 
 <li> Setup
