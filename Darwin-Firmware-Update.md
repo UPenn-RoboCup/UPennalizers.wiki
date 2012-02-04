@@ -1,0 +1,1 @@
+Here's the page we're going to note the procedure for updating the firmware.
