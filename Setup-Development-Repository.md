@@ -1,3 +1,8 @@
+UPennalizers Development Repository built on ENIAC server and will be used for competition. You can either clone a new Development Repository or Add it to current open source folder.
+
+Checkout New Development Repository
+===================================
+
 * First, clone the UPennalizers code base.  In the clone directory, run:
     * git remote add nsl [pennkey]@eniac.seas.upenn.edu:nsl-private
     * git fetch nsl
