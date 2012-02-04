@@ -23,10 +23,15 @@ Following Step assume that you are in master branch. Try
 ```
 git branch -a
 ```
-to check if there is a * in front of master
+to check if there is a * in front of master or 
+```
+git checkout -tb [branchName] remotes/origin/[branchName] 
+```
+to change the base branch.
+
 
 * Make a new branch for you new feature, say a new walk:
-    * git checkout nsl-master
+```
     * git branch nsl-walk
     * git checkout nsl-walk
     * git push nsl nsl-walk
