@@ -23,7 +23,6 @@ Following Step assume that you cloned a new development repository and in master
 to check if there is a * in front of master or git checkout -tb [branchName] remotes/origin/[branchName] to change the base branch. If you added development repository to current folder, change the repository name from origin to dev in all following commands
 
 * Make a new branch for you new feature, say a new walk:
-
 ```
 git branch nsl-walk
 git checkout nsl-walk
@@ -37,7 +36,6 @@ git push origin nsl-walk
 ```
 
 * If you want to merge recent changes from master, do this:
-
 ```
 git checkout nsl-walk
 git merge master
