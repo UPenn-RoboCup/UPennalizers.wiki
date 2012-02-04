@@ -1,0 +1,8 @@
+After running dcm, vcm, test_walk, and test_vision:
+
+1. Since MATLAB isn't on the robot anymore- copy the nsl folder from the robot to your computer.
+2. Open MATLAB (on your computer) and go to ....../nsl/Lib/Util/Matlab/
+3. run the yuyvread command
+4. In Terminal, (while test_vision is running) press g to get the new yuyvread window to start, press it again for low resolution vision, press g again for higher resolution. Press g once more for the logging to begin.
+5. The log gets saved when it reaches 100 and while it is logging use the keys A,D,W,and X to move the head around.
+6. Make sure it gets a good look at the ball and the goal post.
