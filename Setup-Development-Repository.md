@@ -19,7 +19,11 @@ git checkout -tb dev-master remotes/dev/master
 
 Development Guidance
 ==============================
-Suppose you want to develop a feature.  Do this:
+Following Step assume that you are in master branch. Try 
+```
+git branch -a
+```
+to check if there is a * in front of master
 
 * Make a new branch for you new feature, say a new walk:
     * git checkout nsl-master
