@@ -2,8 +2,9 @@
 
 Checkout New Development Repository
 ===================================
-    git clone [pennkey]@eniac.seas.upenn.edu:nsl-private UPennDev
-
+```
+git clone [pennkey]@eniac.seas.upenn.edu:nsl-private UPennDev
+```
 Add Development Repository to Current Repository
 ================================================
 * Add New Repository
