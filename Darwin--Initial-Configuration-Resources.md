@@ -16,3 +16,7 @@ The following pages link to steps required prior to using the Darwin :-
 4. Testing
 
  - [[Code for testing Vision, running VCM and DCM | Running DARwIn OP]]
+
+5. Network
+
+ - [[Network Setting | Network Setting]]
