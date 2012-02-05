@@ -17,6 +17,9 @@ git fetch dev
 git checkout -tb dev-master remotes/dev/master
 ```
 
+* Save password to server
+http://linuxproblem.org/art_9.html
+
 Development Guidance
 ==============================
 Following Step assume that you cloned a new development repository and in master branch. Try git branch -a
