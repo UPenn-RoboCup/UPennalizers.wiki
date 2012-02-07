@@ -2,15 +2,15 @@ UPennalizers Development Repository built on ENIAC server and will be used for c
 
 ### Checkout New Development Repository
 ```
-git clone [pennkey]@eniac.seas.upenn.edu:nsl-private UPennDev
+git clone [pennkey]@eniac.seas.upenn.edu:git/UPennalizers-Dev.git UPennDev
 ```
 ### Add Development Repository to Current Repository
-* Add New Repository
+Add New Repository
 ```
-git remote add dev [pennkey]@eniac.seas.upenn.edu:nsl-private
+git remote add dev [pennkey]@eniac.seas.upenn.edu:git/UPennalizers-Dev.git
 git fetch dev
 ```
-* Checkout dev Master 
+Checkout dev Master 
 ```
 git checkout -tb dev-master remotes/dev/master
 ```
