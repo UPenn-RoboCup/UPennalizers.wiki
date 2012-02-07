@@ -61,6 +61,9 @@ Supporting Programs
 * A better [network connection manager](https://wiki.archlinux.org/index.php/Netcfg)
   * yaourt -S netcfg
 
+* Development tools
+  * yaourt -S base-devel
+
 * Camera debugging
   * yaourt -S guvcview-svn
 
@@ -73,7 +76,7 @@ Supporting Programs
 UPennalizers Codebase
 =====================
 * Install the necessary libraries
-  * yaourt -S boost lua espeak base-devel
+  * yaourt -S boost lua espeak
 * For faster code executing with less debugging information, install [luajit](http://luajit.org/)
   * yaourt -S luajit
 
