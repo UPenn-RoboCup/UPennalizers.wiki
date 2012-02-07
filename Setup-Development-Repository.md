@@ -1,7 +1,6 @@
-* UPennalizers Development Repository built on ENIAC server and will be used for competition. You can either clone a new Development Repository or Add it to current open source folder.
+UPennalizers Development Repository built on ENIAC server and will be used for competition. Team member can either clone a new Development Repository or Add it to current open source folder.
 
 Checkout New Development Repository
-===================================
 ```
 git clone [pennkey]@eniac.seas.upenn.edu:nsl-private UPennDev
 ```
