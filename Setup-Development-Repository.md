@@ -4,8 +4,7 @@ UPennalizers Development Repository built on ENIAC server and will be used for c
 ```
 git clone [pennkey]@eniac.seas.upenn.edu:nsl-private UPennDev
 ```
-Add Development Repository to Current Repository
-================================================
+### Add Development Repository to Current Repository
 * Add New Repository
 ```
 git remote add dev [pennkey]@eniac.seas.upenn.edu:nsl-private
