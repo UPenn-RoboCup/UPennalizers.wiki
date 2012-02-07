@@ -20,40 +20,38 @@ Save password to server http://linuxproblem.org/art_9.html
 Following Step assume that you cloned a new development repository and in master branch. Try git branch -a
 to check if there is a * in front of master or git checkout -tb [branchName] remotes/origin/[branchName] to change the base branch. If you added development repository to current folder, change the repository name from origin to dev in all following commands
 
-* Make a new branch for you new feature, say a new walk:
+### Make a new branch for you new feature, say a new walk:
 ```
 git branch nsl-walk
 git checkout nsl-walk
 git push origin nsl-walk
 ```
-
-* Work on code here.  After you do a "git add" and "git commit", you need to put your updates back to the server
+### Work on code here.  After you do a "git add" and "git commit", you need to put your updates back to the server
 
 ```
 git push origin nsl-walk
 ```
-
-* If you want to merge recent changes from master, do this:
+### If you want to merge recent changes from master, do this:
 ```
 git checkout nsl-walk
 git merge master
 git push origin nsl-walk
 ```
 
-* If you are done with your branch and want to merge it to master, do this:
+### If you are done with your branch and want to merge it to master, do this:
 ```
 git checkout nsl-master
 git merge nsl-walk
 git push origin nsl-master
 ```
-* If want to delete your branch after adding your feature, do this:
+### If want to delete your branch after adding your feature, do this:
 
 ```
 git push origin :nsl-walk (this deletes your nsl-walk branch from the private git repo)
 git branch -d nsl-walk (this deletes your nsl-walk branch from your local computer)
 ```
 
-* If you want to make sure that you can see any new branches that people have made, do this:
+### If you want to make sure that you can see any new branches that people have made, do this:
 ```
 git fetch origin
 ```
