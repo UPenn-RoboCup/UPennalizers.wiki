@@ -17,6 +17,8 @@ git checkout -tb dev-master remotes/dev/master
 Save password to server http://linuxproblem.org/art_9.html
 
 ## General Guidance for Git
+Following Step assume that you cloned a new development repository and in master branch. Try git branch -a
+to check if there is a * in front of master or git checkout -tb [branchName] remotes/origin/[branchName] to change the base branch. If you added development repository to current folder, change the repository name from origin to dev in all following commands
 ### Commit and push 
 Always commit with comments and your name
 ```
@@ -27,9 +29,6 @@ if your laptop, setup your git config by
 git config --global user.name "Your Name"
 git config --global user.email "Your email"
 ```
-
-Following Step assume that you cloned a new development repository and in master branch. Try git branch -a
-to check if there is a * in front of master or git checkout -tb [branchName] remotes/origin/[branchName] to change the base branch. If you added development repository to current folder, change the repository name from origin to dev in all following commands
 
 ### Make a new branch for you new feature, say a new walk:
 ```
