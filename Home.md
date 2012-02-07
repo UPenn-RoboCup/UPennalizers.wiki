@@ -7,7 +7,6 @@
 <li> Setup
 <ol type="a">
 <li> [[Development Workstation | Setup Development Workstation]]
-<li> [[Development Repository | Setup-Development-Repository]]
 <li> Platforms:
 <ol type="1">
 <li> [[Webots Simulation]]
@@ -17,6 +16,7 @@
 </ol>
 <li> [[Compiling and Updating the Code | Compiling and Updating Code]]
 <li> [[Running the Code | Running the Code]]
+<li> [[Setup Development Repository (Member Only) | Setup-Development-Repository]]
 </ol>
 
 <li> Approach Overview
