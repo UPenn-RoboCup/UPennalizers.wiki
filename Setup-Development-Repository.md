@@ -1,10 +1,10 @@
 UPennalizers Development Repository built on ENIAC server and will be used for competition. Team member can either clone a new Development Repository or Add it to current open source folder.
 
-### Checkout New Development Repository
+## Checkout New Development Repository
 ```
 git clone [pennkey]@eniac.seas.upenn.edu:git/UPennalizers-Dev.git UPennDev
 ```
-### Add Development Repository to Current Repository
+## Add Development Repository to Current Repository
 Add New Repository
 ```
 git remote add dev [pennkey]@eniac.seas.upenn.edu:git/UPennalizers-Dev.git
@@ -16,7 +16,7 @@ git checkout -tb dev-master remotes/dev/master
 ```
 Save password to server http://linuxproblem.org/art_9.html
 
-### General Guidance for Git 
+## General Guidance for Git 
 Following Step assume that you cloned a new development repository and in master branch. Try git branch -a
 to check if there is a * in front of master or git checkout -tb [branchName] remotes/origin/[branchName] to change the base branch. If you added development repository to current folder, change the repository name from origin to dev in all following commands
 
