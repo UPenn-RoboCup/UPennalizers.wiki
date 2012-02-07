@@ -14,9 +14,7 @@ Checkout dev Master
 ```
 git checkout -tb dev-master remotes/dev/master
 ```
-
-* Save password to server
-http://linuxproblem.org/art_9.html
+Save password to server http://linuxproblem.org/art_9.html
 
 Development Guidance
 ==============================
