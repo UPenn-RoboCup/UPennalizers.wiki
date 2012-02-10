@@ -26,7 +26,7 @@ http://www.ee.surrey.ac.uk/Teaching/Unix/ (A beginners guide to the Unix and Lin
 
 
 **(Step3)Type in:**
-opt/naoqi/bin/naoqi 
+opt/naoqi/bin/naoqi  (Feb 11th.2012 ...I try t connect NAO RED3....this line failed)
 (By the way, please check how many terminals you have before run naoqi;  just type in screen –ls, then do killall screen, killall espeak, and …….do screen –ls again ,,,make sure no useless screen in your terminal)
 
 
@@ -75,6 +75,7 @@ https://mailman.cc.gatech.edu/mailman/listinfo/robocup-humanoid
 
 % Run this script on a robot to show the fps of the Naoqi and cognition
 % processes for debugging purposes
+% No.3 
 % Plots 'top' number of data points at a time to get a scrolling view of us data that runs indefinitely
 fps = shm('mcmFps263nao');
 
