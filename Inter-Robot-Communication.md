@@ -1,5 +1,19 @@
 Communication between the robots is done through a wireless network. Periodically, throughout the game, each robot broadcasts a [[UDP | http://en.wikipedia.org/wiki/User_Datagram_Protocol]]  message that contains the state information for that particular robot. All the robots store the messages from their team members and use the information contained in them to determine their behavior.
 
+## Comm Modules
+
+The _Comm_ modules are the actual interfaces to the network. These can vary with the robot platform so they are located in the _Lib/Platform/_ directory for each robot platform.
+
+In order for the _Comm_ modules we provide for the Nao and Darwin OP, each robot or computer must be on the same subnet (_e.g._ 192.168.0.xxx) and the modules must reflect that network. In the _luaNaoComm.cc_ and _luaOPComm.cc_ files change the defined __IP__ variable to the network mask you are on.
+
+'''
+// set network mask
+#define IP "192.168.0.255"
+'''
+
+Also, check to make sure the defined __PORT__ variables are the same for each robot.
+
+
 ## Lua Serialization
 
 We use serialized Lua data structures as the payload of the UDP packets. The _serialization.lua_ module provides the necessary functions for serializing and de-serializing the Lua data structures. Because Lua is an interpreted language serialization becomes pretty simple. All that needs to be done is format the data into a code string that can be evaluated into the original data structure. For the basic Lua data types this is fairly simple and we provide a function that will accomplish this.
