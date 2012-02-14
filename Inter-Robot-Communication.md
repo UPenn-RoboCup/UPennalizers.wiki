@@ -6,7 +6,7 @@ The _Comm_ modules are the actual interfaces to the network. These can vary with
 
 In order for the _Comm_ modules we provide for the Nao and Darwin OP, each robot or computer must be on the same subnet (_e.g._ 192.168.0.xxx) and the modules must reflect that network. In the _luaNaoComm.cc_ and _luaOPComm.cc_ files change the defined __IP__ variable to the network mask you are on.
 
-```
+```c
 // set network mask
 #define IP "192.168.0.255"
 ```
