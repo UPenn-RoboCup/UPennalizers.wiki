@@ -6,7 +6,7 @@ These steps have to be followed to update the motor firmware using Linux.
 
 3. Extract the files into a new folder on the Darwin.
 
-4. Open the "build" folder, and edit the Makefile to remove the "LinuxCamera.0" line
+4. Open the "build" folder, and edit the Makefile to remove the "LinuxCamera.o" line
 
 5. Execute "make clean" and then "make" to compile the files.
 
