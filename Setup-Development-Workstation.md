@@ -74,6 +74,27 @@ kern.sysv.shmseg=32
 kern.sysv.shmall=4096
 ```
 
+Setup MEX-file Compilation with OSX Lion and Xcode 4.3 (latest)
+
+1. Link Developer Folder which has been moved in latest Xcode
+```shell
+sudo ln -s /Applications/Xcode.app/Contents/Developer /Developer
+```
+
+2. Generate MEX option file in MATLAB
+```shell
+>> mex -setup
+```
+choose the one with gcc MEX-files
+
+3. Modify MEX option file
+```shell
+sudo nano ~/.matlab/$(MATLAB_VERSION)/mexopts.sh
+Line 166 : CC='gcc' 
+Line 167 : SDKROOT='/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.7.sdk'
+Line 181 : CXX=g++
+```
+
 
 ### Nao Robot
 
