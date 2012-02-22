@@ -29,6 +29,9 @@ In order to compile the our NaoQi module you need to set the environment variabl
 
 ## Mac OSX
 
+There are two techniques - MacPorts and Homebrew
+
+### MacPorts
 First you will need to install [MacPorts](http://www.macports.org/). Follow the instructions [here](http://www.macports.org/install.php).
 
 Install Boost and swig:
@@ -47,6 +50,23 @@ cd lua-5.1.4
 make macosx
 sudo make install
 ```
+
+### Homebrew
+
+(This guide is tested with Lion, but is known to work with Snow Leopard, with some version differences, possibly Command Lines Tools not being necessary)
+
+Install XCode 4.3
+
+Install Command Line Tools for Xcode
+
+[Install Homebrew](https://github.com/mxcl/homebrew/wiki/installation)
+
+```shell
+brew update
+brew install lua
+```
+
+### Other Mac considerations
 
 Set up your UDP port to accept larger packet sizes so that the Monitor functionalities work properly:
 ```shell
