@@ -63,8 +63,14 @@ Install Command Line Tools for Xcode
 
 ```shell
 brew update
-brew install lua
+brew install lua boost swig
 ```
+
+### Webots
+
+If you desire to use the Webots simulator:
+
+[Install Webots](http://www.cyberbotics.com/macosx)
 
 ### Other Mac considerations
 
