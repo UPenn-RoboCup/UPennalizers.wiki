@@ -9,7 +9,8 @@ Download the [Arch Linux Core Installation Media](http://www.archlinux.org/downl
 
 `[<-- 50MB; Filesystem: ext4; Mountpoint: /boot-->][<-- 200MB swap -->][<-- Remaining Space; Filesystem: ext4; Mountpoint: / -->]`
 
-* In addition to the default package set for core, select these packages:
+* In addition to the default package set for core, choose base-dev as well as base. Select these packages:
+  * netcfg
   * wireless_tools
   * pacman-mirrorlist
   * sudo
@@ -35,13 +36,12 @@ Download the [Arch Linux Core Installation Media](http://www.archlinux.org/downl
 * [Setup Networking](https://wiki.archlinux.org/index.php/Network)
   * sudo nano /etc/rc.local
   * Set up networking with these lines:
-`interface=eth0
-address=192.168.0.2
-netmask=255.255.255.0
-gateway=192.168.22.1`
+eth0="eth0 192.168.123.1 netmask 255.255.255.0 broadcast 192.168.123.255"
+INTERFACES=(eth0,wlan0)
+WIRELESS_INTERFACE="wlan0"
 
-* Grab a wired internet connection in order to install packages
-  * sudo dhcpcd eth0
+gateway="default gw 191.168.0.1"
+ROUTES=(!gateway)
 
 * Perform a system upgrade to get all the latest and greatest software.  [Important Note](http://www.archlinux.org/news/initscripts-update-manual-intervention-required/)
   * sudo rm /etc/profile.d/locale.sh
@@ -57,12 +57,6 @@ Supporting Programs
   * Ensure [X11 forwarding](https://wiki.archlinux.org/index.php/SSH#X11_Forwarding) works so that guvcview works over ssh.
     * Copy ~/.Xauthority to /root/ so you can run sudo guvcview
     * Other Resources: [A Blog](http://linuxtechres.blogspot.com/2010/09/x-windows-port-forwarding-with-sudo-and.html), [Gentoo Wiki](http://en.gentoo-wiki.com/wiki/X-Forwarding)
-
-* A better [network connection manager](https://wiki.archlinux.org/index.php/Netcfg)
-  * yaourt -S netcfg
-
-* Development tools
-  * yaourt -S base-devel
 
 * Camera debugging
   * yaourt -S guvcview-svn
