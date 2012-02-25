@@ -41,7 +41,7 @@ When developing for the actual robots you will need to copy any changes you make
 
 We recommend setting up a script using _rsync_ to make pushing changes to your robot easier. Something similar to this:
 ```
-rsync -avr --exclude=".*" UPennalizers/Player/* robot@192.168.0.101:Player/
+rsync -avr --exclude=".*" UPennalizers/Player/* nao@192.168.0.101:Player/
 ```
 
 ## NaoQi
