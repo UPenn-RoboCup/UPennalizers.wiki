@@ -41,9 +41,9 @@ When developing for the actual robots you will need to copy any changes you make
 
 We recommend setting up a script using _rsync_ to make pushing changes to your robot easier. Something similar to this:
 ```
-rsync -avr --exclude=".*" UPennalizers/Player/* nao@192.168.0.101:Player/
+rsync -avr --exclude=".*" UPennalizers/Player/* robot@192.168.0.101:Player/
 ```
-
+where you replace 'robot' with the name of the platform you are using (ie: 'nao', 'op').
 ## NaoQi
 
 If you are using the Nao robot then you will also have to compile our custom NaoQi module.
