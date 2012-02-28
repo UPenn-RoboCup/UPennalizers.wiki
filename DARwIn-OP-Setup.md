@@ -47,6 +47,9 @@ The DARwIn-OP Robot comes with Ubuntu 9.10 preinstalled. However, we recommend a
         `rm boost_1_48_0.tar.gz`  
 
 ## Installing the Open-Source Code
+
+### NOTE: This works for the 1.1 release, but the directions may change for the 1.2 release from the GitHub codebase.
+
 1. Download the latest version of the DARwIn open-source release at
 
         `https://fling.seas.upenn.edu/~robocup/wiki/`
