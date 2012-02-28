@@ -66,6 +66,10 @@ brew update
 brew install lua boost swig
 ```
 
+### Seeeduino Development
+
+[Install CrossPack-AVR](http://www.obdev.at/products/crosspack/download.html)
+
 ### Webots
 
 If you desire to use the Webots simulator:
