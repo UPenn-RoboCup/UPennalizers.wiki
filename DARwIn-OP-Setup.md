@@ -45,4 +45,63 @@ The DARwIn-OP Robot comes with Ubuntu 9.10 preinstalled. However, we recommend a
 
 7. After this, feel free to delete the tarball.    
         `rm boost_1_48_0.tar.gz`  
-				  
+
+## Installing the Open-Source Code
+1. Download the latest version of the DARwIn open-source release at
+
+        `https://fling.seas.upenn.edu/~robocup/wiki/`
+
+2. Copy the tarball to the robot.
+
+ * scp upenn_darwinop_1.0.tar.gz darwin@192.168.123.1:~/Desktop
+
+3. Navigate to the directory in which the code base is stored and run the following: ○ tar -xvf upenn_darwinop_1.0.tar.gz
+
+4. Enter the ‘Lib’ directory of the open-source directory ○ cd upenn_darwinop_1.0/Lib
+
+5. Run the following:
+
+○ make clean
+
+○ make setup_op
+
+6. Run the following:
+
+○ sudo rm /lib/udev/rules.d/95-upower-wup.rules (Or comment out all lines in it - that’s what we did)
+
+7. Reboot the robot.
+
+Running the Open-Source Code 1. Navigate to the Lib directory of the open source code.
+
+￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼○ cd ..../upenn_darwinop_1.0/Lib 2. Run the following make command:
+
+○ make setup_op
+
+3. Navigate to the Player/Lib directory
+
+○ cd ..../upenn_darwinop_1.0/Player/Lib
+
+4. Create a screen from which to run dcm. This will provide a means for the dcm to continue running even after you detach the screen (and even your computer!). ○ screen -S dcm
+
+5. Execute the following command:
+
+○ lua run_dcm.lua
+
+6. Detach the dcm screen.
+
+○ ctrl-A ctrl-D in quick succession.
+
+7. Navigate to the Player directory
+
+○ cd ..../upenn_darwinop_1.0/Player
+
+8. Create a screen to control the robot. ○ screen -S player
+
+9. Execute a lua script to control the robot. This can be any of test_vision.lua, player.lua, test_walk.lua,  etc. In this way, you can also create your own lua scripts.
+
+○ Ex: lua player.lua
+
+10. If you are running player, detach the screen by repeating step 6. Otherwise, continue to step 11.
+
+11. If you are running a test script, you can now control the robot via the terminal if your script is capable of doing so. If you are running our supplied player code, you can now exit the ssh session 
+and detach the ethernet cable from the robot. To change states, press the middle button on the DARwIn’s back.
