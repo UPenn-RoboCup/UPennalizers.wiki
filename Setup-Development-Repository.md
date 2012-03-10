@@ -4,6 +4,7 @@ UPennalizers Development Repository built on ENIAC server and will be used for c
 ```
 git clone [pennkey]@eniac.seas.upenn.edu:git/UPennalizers-Dev.git UPennDev
 ```
+[Code Status](https://fling.seas.upenn.edu/~robocup/cgi-bin/gitweb.cgi)
 ## Add Development Repository to Current Repository
 Add New Repository
 ```
