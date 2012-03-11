@@ -66,6 +66,13 @@ git branch -d nsl-walk (this deletes your nsl-walk branch from your local comput
 ```
 git fetch origin
 ```
+
+### If you want to export the codebase like svn export
+```
+git archive HEAD --format=zip > archive.zip
+git archive HEAD | gzip > archive.tar.gz
+```
+[Source](http://gitready.com/intermediate/2009/01/29/exporting-your-repository.html)
 General Notes
 =============
 * To work on a pre-existing branch, type:
