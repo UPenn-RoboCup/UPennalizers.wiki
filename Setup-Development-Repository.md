@@ -6,7 +6,7 @@ git clone [pennkey]@eniac.seas.upenn.edu:git/UPennalizers-Dev.git UPennDev
 ```
 [Code Status](https://fling.seas.upenn.edu/~robocup/cgi-bin/gitweb.cgi)
 ## Add Development Repository to Current Repository
-Add New Repository
+This is for experts only!  Add New Repository to existing git checkout
 ```
 git remote add dev [pennkey]@eniac.seas.upenn.edu:git/UPennalizers-Dev.git
 git fetch dev
@@ -60,6 +60,7 @@ git push origin nsl-master
 ```
 git push origin :nsl-walk (this deletes your nsl-walk branch from the private git repo)
 git branch -d nsl-walk (this deletes your nsl-walk branch from your local computer)
+git remote prune origin
 ```
 
 ### If you want to make sure that you can see any new branches that people have made, do this:
