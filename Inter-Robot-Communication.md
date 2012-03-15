@@ -124,6 +124,8 @@ width	160
 After the data is serialized it needs to actually be sent over the network to the other robots. This is handled by the <i>[[Comm | http://www.seas.upenn.edu/~robocup/files/docs/modules/Comm.html]]</i> module. This module is one of the platform dependent modules but we provide implementations for the Nao, DARwIn OP and Webots. After serializing the data you want to transmit it is just a simple call to _Comm_ to send the serialized data.
 
 ```lua
+> -- init.lua will include subpaths and C-libraries
+> dofile('init.lua');
 > require('serialization')
 > require('Comm')
 >
@@ -141,6 +143,8 @@ After the data is serialized it needs to actually be sent over the network to th
 Then any other robot on the network can receive the data and de-serialize it:
 
 ```lua
+> -- init.lua will include subpaths and C-libraries
+> dofile('init.lua');
 > require('serialization')
 > require('Comm')
 >
