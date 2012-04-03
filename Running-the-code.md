@@ -25,7 +25,21 @@ lua run_cognition.lua
 ```
 </ol>
 
-<b>NOTE:</b> Currently, when the NaoQi process is killed the espeak process is still running and you cannot restart NaoQi until it is killed. To do so just run `killall espeak` before restarting NaoQi.
+<b>NOTES:</b> 
+<ol>
+<li>Currently, when the NaoQi process is killed the espeak process is still running and you cannot restart NaoQi until it is killed. To do so just run `killall espeak` before restarting NaoQi.
+<li>When the robot starts up, it will already be running naoqi in the background and cognition in a screen.  to stop the naoqi process:
+```shell
+nao stop
+killall espeak
+```
+check to see if cognition is running in a screen using `screen -ls`.  If it is, then use
+```shell
+screen -r
+CTRL-C
+```
+to stop it.
+</ol>
 
 
 ## Running the Code on DARwIn-OP
