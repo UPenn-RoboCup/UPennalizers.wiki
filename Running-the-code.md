@@ -33,7 +33,7 @@ lua run_cognition.lua
 nao stop
 killall espeak
 ```
-check to see if cognition is running in a screen using `screen -ls`.  If it is, then use
+check to see if cognition is running in a screen using `screen -ls` .  If it is, then use
 ```shell
 screen -r
 CTRL-C
