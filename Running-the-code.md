@@ -10,6 +10,11 @@ Running the code on the Nao is a little cumbersome because of the NaoQi process.
 screen -S naoqi
 /opt/naoqi/bin/naoqi
 ```
+Once you see 
+'''shell
+End loading libraries
+'''
+Make sure the robot is kneeling upright.  Then tap the chest button once to calibrate.  The robot should say 'calibrating' and move into its 'relax' position.  The rest of the player code should start running at this point.  
 You can press the key combination CTRL+A+D to detach the screen.
 <li>Start the cognition process:
 ```shell
