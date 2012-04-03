@@ -22,11 +22,17 @@ Type in:
 9. Then run, "Dynamixel firmware installation" and proceed to update.
 
 NOTE:
+
 If there is an issue getting the downloaded v1.4.0 zip file on to the bot, try the following (WIRELESS):
+
 - Note ip addr of the bot
+
 - from your laptop/system, SCP the v1.4.0 zip file to the bot. How? eg:- scp (file location on your system) darwin@(above obtained ip addr of the bot)
+
 -Now you should be able to see the copied zip file on the darwin. Then Run steps 3 - 9! 
+
 -PLEASE ENSURE THAT THE USB2DYNAMIXEL CONVERTER IS IN THE TTL MODE.
+
 
 ---------------------------------------------------------------------------------------------------------------
 Troubleshooting 
