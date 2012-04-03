@@ -9,3 +9,5 @@ This explains how to change the baud rates and check motor status using Windows,
 4. Set all motors with baud rate of "34" to "1", as this is what we're running out.
 
 5. Ensure that all 20 motors are attached.
+
+PLEASE ENSURE THAT THE USB2DYNAMIXEL CONVERTER IS IN THE TTL MODE.
