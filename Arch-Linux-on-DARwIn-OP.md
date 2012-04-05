@@ -111,7 +111,7 @@ Tweaks
 ======
 * [Filesystem properties in /etc/fstab](https://wiki.archlinux.org/index.php/Fstab#atime_options)
   * Also, in fstab option, do errors=continue if having troubles with Clock not keeping time
-
+* [Decrease the timeout for GRUB to boot faster](https://wiki.archlinux.org/index.php/GRUB#Configuration)
 TODO
 ====
 Try [Awesome](https://wiki.archlinux.org/index.php/Awesome) with lua
