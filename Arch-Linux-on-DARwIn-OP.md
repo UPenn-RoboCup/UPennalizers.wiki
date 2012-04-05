@@ -119,4 +119,4 @@ Try [Awesome](https://wiki.archlinux.org/index.php/Awesome) with lua
 Notes
 ===========================
 1. [ifconfig is no longer used](http://www.archlinux.org/news/deprecation-of-net-tools/)
-2. [The fitpc2 has problems with rebooting](https://bugs.archlinux.org/task/24747)
+2. [The fitpc2 has problems with rebooting](https://bugs.archlinux.org/task/24747), [Kernel Bugzilla](https://bugzilla.kernel.org/show_bug.cgi?id=37712)
