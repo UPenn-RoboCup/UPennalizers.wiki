@@ -88,6 +88,8 @@ UPennalizers Codebase
   * cd UPenn-RoboCup-UPennalizers*/Lib
   * make setup_op
   
+* Make code run on startup
+  * edit /etc/rc.local per the instructions in the Player/startup.sh file
 
 Robotis Codebase
 ================
@@ -104,6 +106,11 @@ Code Management on the Robot
 * To track robotis' code:
   * Install subversion: yaourt -S subversion
   * svn co https://darwinop.svn.sourceforge.net/svnroot/darwinop darwinop
+
+Tweaks
+======
+* [Filesystem properties in /etc/fstab](https://wiki.archlinux.org/index.php/Fstab#atime_options)
+  * Also, in fstab option, do errors=continue if having troubles with Clock not keeping time
 
 TODO
 ====
