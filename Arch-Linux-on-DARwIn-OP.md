@@ -112,6 +112,9 @@ Tweaks
 * [Filesystem properties in /etc/fstab](https://wiki.archlinux.org/index.php/Fstab#atime_options)
   * Also, in fstab option, do errors=continue if having troubles with Clock not keeping time
 * [Decrease the timeout for GRUB to boot faster](https://wiki.archlinux.org/index.php/GRUB#Configuration)
+* USB bug fixes
+  * [Execute on CM730 Reconnect](https://wiki.archlinux.org/index.php/Execute_on_usb_insert)
+  * [Link /dev/ttyUSB0 or /dev/ttyUSB1 to /dev/cm730](http://www.reactivated.net/writing_udev_rules.html#example-pilot)
 TODO
 ====
 Try [Awesome](https://wiki.archlinux.org/index.php/Awesome) with lua
