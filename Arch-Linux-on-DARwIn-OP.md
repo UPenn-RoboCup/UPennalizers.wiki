@@ -114,7 +114,12 @@ Tweaks
 * [Decrease the timeout for GRUB to boot faster](https://wiki.archlinux.org/index.php/GRUB#Configuration)
 * USB bug fixes
   * [Execute on CM730 Reconnect](https://wiki.archlinux.org/index.php/Execute_on_usb_insert)
-  * [Link /dev/ttyUSB0 or /dev/ttyUSB1 to /dev/cm730](http://www.reactivated.net/writing_udev_rules.html#example-pilot)
+  * [FTDI Mapping](http://answers.ros.org/question/9097/how-can-i-get-a-unique-device-path-for-my)
+
+`udevadm info -a -p $(udevadm info -q path -n ttyUSB0) | egrep -i "ATTRS{serial}|ATTRS{idVendor}|ATTRS{idProduct}" -m 3`
+
+`SUBSYSTEMS=="usb", KERNEL=="ttyUSB[0-9]*", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="A8005iMK", SYMLINK+="cm730"
+`
 
 TODO
 ====
