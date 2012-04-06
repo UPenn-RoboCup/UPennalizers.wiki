@@ -117,7 +117,7 @@ Tweaks
   * [FTDI Mapping](http://answers.ros.org/question/9097/how-can-i-get-a-unique-device-path-for-my)
 
 `udevadm info -a -p $(udevadm info -q path -n ttyUSB0) | egrep -i "ATTRS{serial}|ATTRS{idVendor}|ATTRS{idProduct}" -m 3`
-
+Put the below in the /etc/udev/rules.d/52-ftdi.rules file
 `SUBSYSTEMS=="usb", KERNEL=="ttyUSB[0-9]*", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="A8005iMK", SYMLINK+="cm730"
 `
 
