@@ -49,6 +49,10 @@ and also add:
 7. After this, feel free to delete the tarball.    
         `rm boost_1_48_0.tar.gz`  
 
+## Install updated V4L2 camera drivers
+
+http://linuxtv.org/downloads/drivers/
+
 ## Installing the Open-Source Code
 
 ### NOTE: This works for the 1.1 release, but the directions may change for the 1.2 release from the GitHub codebase.
