@@ -46,17 +46,19 @@ and also add:
         `cd /usr/local/include`  
         `sudo ln -s /usr/local/boost_1_48_0/boost boost`  
 
-7. After this, feel free to delete the tarball.    
+7. After this, feel free to delete the tarball.    git clone git://linuxtv.org/media_build.git
         `rm boost_1_48_0.tar.gz`  
 
 ## Install updated V4L2 camera drivers
 1. Download latest driver:
 http://linuxtv.org/downloads/drivers/
 2. After untarring the tar.gz file, we need to build (exec the following commands):
-git clone git://linuxtv.org/media_build.git
-cd media_build
-<install patchutils, running the above command would prop a dependency error with the 'patchutils' installation fix>
-./build
+
+--`git clone git://linuxtv.org/media_build.git`
+--`cd media_build`
+--`<install patchutils, running the above command would prop a dependency error with the 'patchutils' --installation fix command>`
+--`./build`
+
 ## Installing the Open-Source Code
 
 ### NOTE: This works for the 1.1 release, but the directions may change for the 1.2 release from the GitHub codebase.
