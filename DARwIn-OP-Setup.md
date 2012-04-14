@@ -52,7 +52,7 @@ and also add:
 ## Install updated V4L2 camera drivers
 1. Download latest driver:
 http://linuxtv.org/downloads/drivers/
-2. After untarring the tar.gz file, we need to build (exec the following commands):
+2. After extracting the tar.gz file, we need to build (exec the following commands):
   `git clone git://linuxtv.org/media_build.git`
   `cd media_build`
   `<install patchutils, running the above command would prop a dependency error with the 'patchutils'  installation fix command>`
