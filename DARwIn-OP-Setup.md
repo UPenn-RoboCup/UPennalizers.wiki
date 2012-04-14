@@ -57,6 +57,7 @@ http://linuxtv.org/downloads/drivers/
   `cd media_build`
   `<install patchutils, running the above command would prop a dependency error with the 'patchutils'  installation fix command>`
   `./build`
+
   `sudo make install`
 
 ## Installing the Open-Source Code
