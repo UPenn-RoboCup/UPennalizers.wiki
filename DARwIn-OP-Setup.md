@@ -21,15 +21,15 @@ and also add:
 
 2. Install Lua 5.1
 
-        `wget http://www.lua.org/ftp/lua-5.1.4.tar.gz`
+        wget http://www.lua.org/ftp/lua-5.1.4.tar.gz
 
-        `tar xvvf lua-5.1.4.tar.gz`
+        tar xvvf lua-5.1.4.tar.gz
 
-        `cd lua-5.1.4`
+        cd lua-5.1.4
 
-        `make linux`
+        make linux
 
-        `sudo make install`		
+        sudo make install
 
 **Downloading and Installing the Boost headers**
 
