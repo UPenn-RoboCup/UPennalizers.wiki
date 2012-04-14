@@ -60,6 +60,8 @@ http://linuxtv.org/downloads/drivers/
 
   `sudo make install`
 
+-- For reference --> http://linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_Device_Drivers
+
 ## Installing the Open-Source Code
 
 ### NOTE: This works for the 1.1 release, but the directions may change for the 1.2 release from the GitHub codebase.
