@@ -7,11 +7,14 @@ The DARwIn-OP Robot comes with Ubuntu 9.10 preinstalled. However, we recommend a
 
 2. This will be a problem with Ubuntu 9.10.  To correct this problem, edit the sources.list file
 
-`vi /etc/apt/sources.list`
+https://help.ubuntu.com/community/EOLUpgrades/Karmic
 
-3. Then replace every .us.archive with .old-releases.  In VI you can use this command
-        
-`:%s/.us.archive/.old-releases`
+and also add:
+
+`deb http://fit-pc2.com/download/ubuntu/dists/karmic binary/`
+
+`deb-src http://fit-pc2.com/download/ubuntu/dists/karmic source/`
+
 
 **Installing Lua from source**
 1. Download lua.  http://www.lua.org/versions.html#5.2
