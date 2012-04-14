@@ -53,11 +53,10 @@ and also add:
 1. Download latest driver:
 http://linuxtv.org/downloads/drivers/
 2. After untarring the tar.gz file, we need to build (exec the following commands):
-
---`git clone git://linuxtv.org/media_build.git`
---`cd media_build`
---`<install patchutils, running the above command would prop a dependency error with the 'patchutils' --installation fix command>`
---`./build`
+  `git clone git://linuxtv.org/media_build.git`
+  `cd media_build`
+  `<install patchutils, running the above command would prop a dependency error with the 'patchutils'  installation fix command>`
+  `./build`
 
 ## Installing the Open-Source Code
 
