@@ -94,17 +94,20 @@ The utility will then use that colortable data instead of starting a new one.
 Now that you have the training data you can create the LUT to use for the color classification.
 
 1. Use the Gaussian smear function to create the mixture model:
+
 ```matlab
 >> % the function accesses the global COLORTABLE struct directly 
 >> %   so no arguments are needed
 >> colortable_smear();
 ```
 1. Create the actual LUT array from the mixture model:
+
 ```matlab
 >> % the function accesses the global COLORTABLE struct directly 
 >> lut = colortable_lut();
 ```
 1. Finally, save the LUT as a binary file so that the Lua code can load and use it:
+
 ```matlab
 >> write_lut_file(lut, 'my_luar_lut.raw');
 ```
@@ -116,6 +119,7 @@ It is a good idea to verify the quality of the LUT that you created. A poor LUT 
 We provide another utility to help visualize the LUT classification you produced by plotting the 3-D YUV classification. This is accomplished by transforming the index based LUT into the 3-D YUV colorspace representation. We then take _slices_ of the resulting cube at set Y (luminescence) values. This produces a series of images showing the U-V plane for that Y value.
 
 To generate this display use _lut_montage.m_:
+
 ```matlab
 >> lut_montage(lut);
 ```
