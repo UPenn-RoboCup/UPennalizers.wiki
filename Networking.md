@@ -68,6 +68,7 @@ down ifconfig wlan0 down
 You will have to change the IP address (192.168.26.101) and default gateway IP (192.168.254.6) depending on the network you are connecting to.
 
 This configuration also requires you to create a new file `/etc/wpa_supplicant/wpa_supplicant.conf` with the following contents depending on the type of security used on the network:
+
 WEP Key:
 ```shell
 ctrl_interface=/var/run/wpa_supplicant
@@ -80,6 +81,7 @@ network={
   wep_key0=hexpasskey
 }
 ```
+
 WPA Passkey Key:
 ```shell
 ctrl_interface=/var/run/wpa_supplicant
@@ -92,8 +94,6 @@ network={
   psk="PASSKEY"
 }
 ```
-
-You will need to change the _ssid_ and _wep_key0_ values depending on the network configuration.
 
 ## Aldebaran Nao
 
