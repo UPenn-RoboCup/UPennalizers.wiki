@@ -49,13 +49,13 @@ iface wlan0 inet static
 up iwconfig wlan0 essid robocup
 ```
 
-### Static IP with WEP
+### Static IP with WPA Supplicant
 
 In past RoboCup competitions the official fields have used wireless networks with WEP keys. This is one way to configure the robot using a wpa supplicant to connect to the network.
 
 The `/etc/network/interfaces` file should contain the following lines:
 ```shell
-# Static wireless IP with WEP
+# Static wireless IP with WPA Supplicant
 auto wlan0
 iface wlan0 inet manual
 up ifconfig wlan0 up
@@ -67,16 +67,29 @@ down ifconfig wlan0 down
 
 You will have to change the IP address (192.168.26.101) and default gateway IP (192.168.254.6) depending on the network you are connecting to.
 
-This configuration also requires you to create a new file `/etc/wpa_supplicant/wpa_supplicant.conf` with the following contents:
+This configuration also requires you to create a new file `/etc/wpa_supplicant/wpa_supplicant.conf` with the following contents depending on the type of security used on the network:
+WEP Key:
 ```shell
 ctrl_interface=/var/run/wpa_supplicant
 ctrl_interface_group=0
 ap_scan=1
 
 network={
-  ssid="SPL-A"
+  ssid="NETWORK NAME"
   key_mgmt=NONE
-  wep_key0=a1b0a1b0a1
+  wep_key0=hexpasskey
+}
+```
+WPA Passkey Key:
+```shell
+ctrl_interface=/var/run/wpa_supplicant
+ctrl_interface_group=0
+ap_scan=1
+
+network={
+  ssid="NETWORK NAME"
+  key_mgmt=WPA-PSK
+  psk="PASSKEY"
 }
 ```
 
