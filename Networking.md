@@ -101,4 +101,14 @@ For the `wep_key0` and `psk` fields, you need quotes if the key is a string key 
 
 The Nao robots come with a special network manager pre-installed called _connman_. In order for these instructions to work you need to disable this program. If you followed the Nao setup instructions then this should have already been done.
 
-You can make sure by checking to see if the `/etc/rc5.d/S15connman` file exists. If it does then you will need to delete it.
+To remove _connman_ from starting on boot do the following:
+
+Up to Nao V3.3 (Ubuntu based): remove the _connman_ link from _/etc/rc5.d/_
+```bash
+$ rm -f /etc/rc5.d/S15connman
+```
+
+Nao V4 (Gentoo based): use _rc-update_ to remove _connman_ from automatic startup:
+```bash
+$ rc-update del connman boot
+```
