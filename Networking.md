@@ -95,6 +95,8 @@ network={
 }
 ```
 
+For the `wep_key0` and `psk` fields, you need quotes if the key is a string key and you should leave out the quotes when using a hex key.
+
 ## Aldebaran Nao
 
 The Nao robots come with a special network manager pre-installed called _connman_. In order for these instructions to work you need to disable this program. If you followed the Nao setup instructions then this should have already been done.
