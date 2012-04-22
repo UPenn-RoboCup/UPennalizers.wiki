@@ -1,5 +1,5 @@
 The main processing pipeline segments the highest-resolution color images from the camera, forms connected
-regions, and recognizes objects from the statistics of the colored regions. The color segmentation routine classifies individual pixels in the image based upon their YCbCr values. Based upon a number of training images, a Gaussian mixture model is used to segment the YCbCr color cube into the following colors:
+regions, and recognizes objects from the statistics of the colored regions. The color segmentation routine classifies individual pixels in the image based upon their YUV values. Based upon a number of training images, a Gaussian mixture model is used to segment the YCbCr color cube into the following colors:
 
 * Orange (Ball)
 * Yellow (Goal)
