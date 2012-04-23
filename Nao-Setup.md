@@ -1,8 +1,5 @@
 ## **IMPORTANT: These setup instructions will only work for the NaoV3.3 and earlier. We are currently in the process of updating to the NaoV4. If you would like to help test a pre-release of the updated code check/email the [mailing list](http://myro.roboteducation.org/mailman/listinfo/luar-users).**
 
-***
-
-***
 
 
 In order to run the code on the Nao robot there are a few dependencies that must be installed first. 
