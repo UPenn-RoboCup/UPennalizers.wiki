@@ -1,3 +1,10 @@
+## **IMPORTANT: These setup instructions will only work for the NaoV3.3 and earlier. We are currently in the process of updating to the NaoV4. If you would like to help test a pre-release of the updated code check/email the [mailing list](http://myro.roboteducation.org/mailman/listinfo/luar-users).**
+
+***
+
+***
+
+
 In order to run the code on the Nao robot there are a few dependencies that must be installed first. 
 
 Unfortunately, due to the way the Nao OS is setup, installing external packages can be tedious. We have provided some scripts to help facilitate the process. This page will go over what these scripts are actually doing and how to use them.
@@ -270,3 +277,5 @@ exit
       Now, the libraries in \texttt{Player/Lib} are updated so that copying the entire \texttt{Player} directory onto the robot will run the newly compiled code. 
 -->
 
+
+***
