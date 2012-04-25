@@ -75,7 +75,7 @@ There are a few quirks with the camera driver that you may run into:
 The best way to avoid this is to cover the camera with a black cloth when starting the robot (or restarting the camera module). If you notice the color tint you can either restart the robot or restart the camera module as shown below.
 
 
-<b>run_cognition has a Segmentation Fault when loading the camera driver:</b> This can happen if the process is interrupted (<CTRL>+C) while loading the camera driver, to avoid it do not attempt to kill and process using the camera while the camera is still initializing. To fix it either restart the robot or restart the camera module as shown below.
+<b>run_cognition has a Segmentation Fault when loading the camera driver:</b> This can happen if the process is interrupted (CTRL + C) while loading the camera driver, to avoid it do not attempt to kill and process using the camera while the camera is still initializing. To fix it either restart the robot or restart the camera module as shown below.
 
 ### Restart the Camera Module
 
