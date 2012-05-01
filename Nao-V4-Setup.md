@@ -79,4 +79,6 @@ config_eth0="192.168.0.109 netmask 255.255.255.0"
 
 For Dynamics IP, use `config_eth0="dhcp"` instead.
 
+Save file and use `/etc/init.d/net.eth0 start|restart|stop` to start, restart or stop eth0 interface
+
 ### Wireless Interface
