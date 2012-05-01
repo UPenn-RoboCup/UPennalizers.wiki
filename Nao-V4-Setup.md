@@ -82,3 +82,24 @@ For Dynamics IP, use `config_eth0="dhcp"` instead.
 Save file and use `/etc/init.d/net.eth0 start|restart|stop` to start, restart or stop eth0 interface
 
 ### Wireless Interface
+Same in `/etc/conf.d/net`, always use WPA and dhcp as default
+
+```shell
+modules="wpa_supplicant"
+wpa_supplicant_wlan0="dhcp"
+```
+
+And set wireless ssid in `/etc/wpa_supplicant/wpa_supplicant.conf` for NONE password WIFI
+
+```shell
+ctrl_interface=/var/run/wpa_supplicant
+ctrl_interface_group=0
+ap_scan=1
+
+network={
+        ssid="AirPennNet-Guest"
+        key_mgmt=NONE
+}
+```
+
+
