@@ -69,6 +69,14 @@ Tape the wrists so that the seams on the forearm and hand match up, with the pal
 You may also need to setup the network configuration for your Nao. We recommend following the instructions [[here | Networking]] for configuring the network interfaces. However, Nao V4 has different commands to setup network.
 
 ### Ethernet / Wired Network
+Edit `/etc/conf.d/net` and add following lines
+
+```shell
+# wired static IP
+config_eth0="192.168.0.109 netmask 255.255.255.0"
+#routes_eth0="default via 192.168.0.1"
+```
+
+For Dynamics IP, use `config_eth0="dhcp"` instead.
 
 ### Wireless Interface
-
