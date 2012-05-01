@@ -68,7 +68,7 @@ Tape the wrists so that the seams on the forearm and hand match up, with the pal
 
 You may also need to setup the network configuration for your Nao. We recommend following the instructions [[here | Networking]] for configuring the network interfaces. However, Nao V4 has different commands to setup network.
 
-# Ethernet / Wired Network
+### Ethernet / Wired Network
 
-
+### Wireless Interface
 
