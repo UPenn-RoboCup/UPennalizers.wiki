@@ -89,6 +89,12 @@ modules="wpa_supplicant"
 wpa_supplicant_wlan0="dhcp"
 ```
 
+Name Static IP and router to overwrite dhcp
+```shell
+config_wlan0="96.69.123.109 netmask 255.255.255.0"
+routes_wlan0="default via 96.69.123.1"
+```
+
 And set wireless ssid in `/etc/wpa_supplicant/wpa_supplicant.conf` for NONE password WIFI
 
 ```shell
@@ -97,9 +103,19 @@ ctrl_interface_group=0
 ap_scan=1
 
 network={
-        ssid="AirPennNet-Guest"
+        ssid="NETWORK-NAME"
         key_mgmt=NONE
 }
 ```
 
+For WPA2, use 
+```shell
+network={
+  ssid="NETWORK NAME"
+  key_mgmt=WPA-PSK
+  psk="PASSKEY"
+}
+```
+
+Save file and use `/etc/init.d/net.wlan0 start|restart|stop` to start, restart or stop wlan0 interface
 
