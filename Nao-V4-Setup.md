@@ -14,7 +14,7 @@ Follow the instructions from Aldebaran for flashing the Nao OS onto the robot us
 _NOTE:_ You should already have the `NaoqiSDK` and `NaoqiCTC` enviornment variables [[setup | Setup Development Workstation]] on your development computer.
 
 ## Install Script
-
+<!--
 In the `UPennalizers/Install` directory there is a script called _install_nao.sh_. This is a shell script that should work for any Unix based OS. To execute it:
 ```shell
 cd UPennalizers/Install
@@ -43,7 +43,7 @@ __IMPORTANT:__ Make sure you _Safely Remove_ the drive.
 1. Finally, the option to remove `connman` and `naopathe` from automatically starting on boot.
     * _connman_ is a network configuration program installed by Aldebaran. We recommend doing this and to configure network configuration through the `/etc/network/interfaces` file as shown [[here | Networking]].
     * _naopathe_ is the webpage interface provided by Aldebaran. We have found this to take up a lot of the robots CPU resources and recommend removing it from automatically starting.
-
+-->
 
 ## Nao Wrists
 
