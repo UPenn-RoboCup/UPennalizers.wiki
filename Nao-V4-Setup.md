@@ -9,12 +9,7 @@ Unfortunately, due to the way the Nao OS is setup, installing external packages 
 
 ## Flash the USB Stick
 
-Follow the instructions from Aldebaran for flashing the Nao OS onto the robot
-1. Download the [Nao OS Robocup Image](http://users.aldebaran-robotics.com/) from Aldebaran. This release has been tested for version 1.10.52 of the Nao OS. You may also find the Nao SDK and the Nao Cross Compiler tools on the "Nao Documentation and Software" CD-ROM provided from Aldebaran.
-
-2. Use the `$NaoqiSDK/bin/flash_usbstck` utility provided by Aldebaran to copy the image to the USB stick.
-
-3. Place the USB stick back into the robot and boot the robot. After it has booted completely shut down the robot and remove the USB stick. (This is done to allow the dual partition system that Aldebaran uses to be setup correctly before we install our software.)
+Follow the instructions from Aldebaran for flashing the Nao OS onto the robot using the [_NAOFlasher_](http://www.aldebaran-robotics.com/documentation/software/naoflasher/index.html) utility.
 
 _NOTE:_ You should already have the `NaoqiSDK` and `NaoqiCTC` enviornment variables [[setup | Setup Development Workstation]] on your development computer.
 
