@@ -129,3 +129,5 @@ Notes
 ===========================
 1. [ifconfig is no longer used](http://www.archlinux.org/news/deprecation-of-net-tools/)
 2. [The fitpc2 has problems with rebooting](https://bugs.archlinux.org/task/24747), [Kernel Bugzilla](https://bugzilla.kernel.org/show_bug.cgi?id=37712)
+3. [Upgrade issues](http://www.archlinux.org/news/filesystem-upgrade-manual-intervention-required/)
+4. [Upgrade issues](http://www.archlinux.org/news/initscripts-update-manual-intervention-required/)
