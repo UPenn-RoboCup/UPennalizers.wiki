@@ -59,7 +59,8 @@ Supporting Programs
     * Other Resources: [A Blog](http://linuxtechres.blogspot.com/2010/09/x-windows-port-forwarding-with-sudo-and.html), [Gentoo Wiki](http://en.gentoo-wiki.com/wiki/X-Forwarding)
 
 * Camera debugging
-  * yaourt -S guvcview-svn
+  * yaourt -S guvcview
+  * yaourt -S  ttf-dejavu
 
 * [Button press shutdown](https://wiki.archlinux.org/index.php/Acpid)
   * yaourt -S acpid
