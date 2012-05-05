@@ -71,9 +71,15 @@ Supporting Programs
 UPennalizers Codebase
 =====================
 * Install the necessary libraries
-  * yaourt -S boost lua espeak
+  * yaourt -S boost espeak
+  * yaourt -S lua
 * For faster code executing with less debugging information, install [luajit](http://luajit.org/)
   * yaourt -S luajit
+* You can just install luajit, too
+  * cd /usr/include
+  * sudo ln -s luajit-2.0 lua
+  * cd /usr/bin
+  * sudo ln -s luajit lua
 
 * Add darwin to the uucp group (for ttyUSB0 access)
   * gpasswd -a darwin uucp
