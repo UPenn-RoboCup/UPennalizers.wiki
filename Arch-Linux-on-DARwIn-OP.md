@@ -62,6 +62,9 @@ Supporting Programs
   * yaourt -S guvcview
   * yaourt -S  ttf-dejavu
 
+* Screen Sessions
+  * yaourt -S screen
+
 * [Button press shutdown](https://wiki.archlinux.org/index.php/Acpid)
   * yaourt -S acpid
 
