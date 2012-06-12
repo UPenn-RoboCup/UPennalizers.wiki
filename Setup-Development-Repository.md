@@ -4,6 +4,11 @@ UPennalizers Development Repository built on ENIAC server and will be used for c
 ```
 git clone [pennkey]@eniac.seas.upenn.edu:git/UPennalizers-Dev.git UPennDev
 ```
+Checkout NaoCompetition 
+```
+git checkout -tb NaoCompeition origin/NaoCompetition
+```
+
 [Code Status](https://fling.seas.upenn.edu/~robocup/cgi-bin/gitweb.cgi)
 ## Add Development Repository to Current Repository
 This is for experts only!  Add New Repository to existing git checkout
