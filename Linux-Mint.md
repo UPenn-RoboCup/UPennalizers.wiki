@@ -13,5 +13,5 @@
   * cd /usr/local/include
   * sudo ln -s luajit-2.0 lua
 * cd
-
+* usermod -a -G dialout darwinhp
 * https://github.com/UPenn-RoboCup/UPennalizers/wiki/Setup-Development-Repository
