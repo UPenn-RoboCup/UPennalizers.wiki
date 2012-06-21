@@ -29,7 +29,7 @@ Then an attraction field, _A(x<sub>i</sub> , y<sub>i</sub> )_ is determined as f
 
 <p align="center"><i>
 &Delta;x = max(-s, min(d, s)) * cos(&theta;)<br>
-&Delta;y = max(-s, min(d, s)) * \sin(&theta;)<br>
+&Delta;y = max(-s, min(d, s)) * sin(&theta;)<br>
 A(x<sub>i</sub> , y<sub>i</sub> ) = (&Delta;x, &Delta;y)
 </i></p>
 
