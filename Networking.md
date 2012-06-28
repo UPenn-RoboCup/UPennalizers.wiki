@@ -4,7 +4,7 @@ __NOTE:__ It is always a good idea to make a backup copy of any system files you
 
 To make connecting to and working with the robots easy, we give each robot a static IP address.
 
-The best way to go about this on the **NaoV3** (running modified Ubuntu) is to edit the `/etc/network/interfaces` file. Open the file in your editor of choice and add the following:
+The best way to go about this on the **Nao V3.x** (running modified Ubuntu) is to edit the `/etc/network/interfaces` file. Open the file in your editor of choice and add the following:
 ```shell
 # set Ethernet static IP address 192.168.0.101
 auto eth0
@@ -14,7 +14,7 @@ iface eth0 inet static
   network 192.168.0.0
 ```
 
-On the **NaoV4** (running modified Gentoo) you will have to edit the '/etc/conf.d/net' file. Open the file in your editor of choice and add the following:
+On the **Nao V4** (running modified Gentoo) you will have to edit the '/etc/conf.d/net' file. Open the file in your editor of choice and add the following:
 ```shell
 # wired static IP
 config_eth0="192.168.0.101 netmask 255.255.255.0"
@@ -45,7 +45,7 @@ These examples assume the wireless network interface is named wlan0.
 
 ### Static IP with No Password
 
-If you are using the **NaoV3**, setting up a static IP address for a wireless network without any required password can be done in a similar fashion as the wired interface through the `/etc/network/interfaces` file. The following is what we use on our RoboCup wireless router.
+If you are using the **Nao V3.x**, setting up a static IP address for a wireless network without any required password can be done in a similar fashion as the wired interface through the `/etc/network/interfaces` file. The following is what we use on our RoboCup wireless router.
 ```shell
 # Static Wireless IP with No Password
 auto wlan0
@@ -57,7 +57,7 @@ iface wlan0 inet static
 up iwconfig wlan0 essid robocup
 ```
 
-For the **NaoV4**, setting up a static IP address for a wireless network without a password is similar to setting up the wired interface through the '/etc/conf.d/net' file. For our RoboCup wireless router, we would use this configuration:
+For the **Nao V4**, setting up a static IP address for a wireless network without a password is similar to setting up the wired interface through the '/etc/conf.d/net' file. For our RoboCup wireless router, we would use this configuration:
 ```shell
 # wireless static IP
 config_wlan0="192.168.1.101 netmask 255.255.255.0"
@@ -68,7 +68,7 @@ routes_wlan0="default via 192.168.1.1"
 
 In past RoboCup competitions the official fields have used wireless networks with WEP keys. This is one way to configure the robot using a wpa supplicant to connect to the network.
 
-**NaoV3:**
+**Nao V3.x:**
 The `/etc/network/interfaces` file should contain the following lines:
 ```shell
 # Static wireless IP with WPA Supplicant
@@ -81,7 +81,7 @@ down killall wpa_supplicant
 down ifconfig wlan0 down
 ```
 
-**NaoV4:**
+**Nao V4:**
 Edit the '/etc/conf.d/net' file so that it contains the following lines:
 ```shell
 # prefer wpa_supplicant over wireless-tools
@@ -96,7 +96,7 @@ routes_wlan0="default via 192.168.254.6"
 
 You will have to change the IP address (192.168.26.101) and default gateway IP (192.168.254.6) depending on the network you are connecting to.
 
-Regardless of whether you are using the **NaoV3** or **NaoV4**, this configuration also requires you to create a new file `/etc/wpa_supplicant/wpa_supplicant.conf` with the following contents depending on the type of security used on the network:
+Regardless of whether you are using the **Nao V3.x** or **NaoV4**, this configuration also requires you to create a new file `/etc/wpa_supplicant/wpa_supplicant.conf` with the following contents depending on the type of security used on the network:
 
 WEP Key:
 ```shell
