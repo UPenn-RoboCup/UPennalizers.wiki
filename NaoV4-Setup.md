@@ -1,4 +1,3 @@
-
 In order to run the code on the Nao robot there are a few dependencies that must be installed first. 
 
 Unfortunately, due to the way the Nao OS is setup, installing external packages can be tedious. We have provided some scripts to help facilitate the process. This page will go over what these scripts are actually doing and how to use them.
@@ -47,7 +46,7 @@ cd /media/usb
 5. Removes `connman` and `naopathe` from automatically starting on boot.
     * _connman_ is a network configuration program installed by Aldebaran. We recommend doing this and to configure network configuration through the `/etc/conf.d/net` file as shown [[here | Networking]].
     * _naopathe_ is the webpage interface provided by Aldebaran. We have found this to take up a lot of the robots CPU resources and recommend removing it from automatically starting.
-6. Finally, you can choose to set up networking on the Nao. 
+6. Finally, you can choose to set up networking on the Nao. If you choose to do so, complete the IP addresses as prompted. This step saves the configuration to the '/etc/conf.d/net' file, and adds the net.eth0 process to rc-update.
 
 ## Nao Wrists
 
