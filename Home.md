@@ -11,7 +11,7 @@
 <ol type="1">
 <li> [[Webots Simulation]]
 <li> [[DARwIn OP | Darwin OP Setup]]
-<li> [[Nao | Nao Setup]]
+<li> [[NaoV3 | Nao Setup]]
 <li> [[Networking]]
 </ol>
 <li> [[Compiling and Updating the Code | Compiling and Updating Code]]
