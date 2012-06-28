@@ -49,6 +49,7 @@ where you replace 'robot' with the name of the platform you are using (ie: 'nao'
 ## NaoQi
 
 If you are using the Nao robot then you will also have to compile our custom NaoQi module.
+Note: NaoQi and its preferences are copied onto the with the install script mentioned [[here | NaoV4 Setup]].
 
 1. From the `UPennalizers/Lib` directory run: <br>
 ```
@@ -76,3 +77,14 @@ nao start
 ```
 
 You should only need to do this once per robot as we only use NaoQi to provide the access to the actuators and sensors.
+
+##Lua
+
+Included in this release is the source code for the version of Lua used with our code. To compile Lua for the Nao:
+```shell
+cd UPennalizers/Lib/Lua/src
+make -f Makefile.cmake
+```
+Then copy the './src/build/lua' and './src/build/liblua.so' files to '/usr/local/bin/lua' and '/usr/local/lib/liblua.so' _on the Nao_.
+
+Note: This files are already copied onto the Nao using the install script discussed [[here | NaoV4 Setup]].
