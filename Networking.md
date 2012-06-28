@@ -96,7 +96,7 @@ routes_wlan0="default via 192.168.254.6"
 
 You will have to change the IP address (192.168.26.101) and default gateway IP (192.168.254.6) depending on the network you are connecting to.
 
-Regardless of whether you are using the **Nao V3.x** or **NaoV4**, this configuration also requires you to create a new file `/etc/wpa_supplicant/wpa_supplicant.conf` with the following contents depending on the type of security used on the network:
+Regardless of whether you are using the **Nao V3.x** or **Nao V4**, this configuration also requires you to create a new file `/etc/wpa_supplicant/wpa_supplicant.conf` with the following contents depending on the type of security used on the network:
 
 WEP Key:
 ```shell
