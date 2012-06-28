@@ -23,7 +23,7 @@ Then check out the git repository:
 
 ### Nao Robot
 
-If you are going to be using the code on the Nao robots you will need to [download the NaoQi SDK and Cross-Compilation Toolchain](http://users.aldebaran-robotics.com/) provided by Aldebaran. Version 1.10 is the last tested and verified working NaoQi release we use.
+If you are going to be using the code on the Nao robots you will need to [download the NaoQi SDK and Cross-Compilation Toolchain](http://users.aldebaran-robotics.com/) provided by Aldebaran. For Nao V3.3, version 1.10 is the last tested and verified working NaoQi release we use. For Nao V4, version 1.12.5 is required.
 
 In order to compile the our NaoQi module you need to set the environment variables `NaoqiSDK` and `NaoqiCTC` to the path of the extracted NaoQi SDK and CTC respectively.
 
