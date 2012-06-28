@@ -21,7 +21,9 @@ where `<platform>` is the platform from the list below that you are using.
 </tr><tr>
 <td>setup_webots_op</td><td>Compiles and sets up the code for the DARwIn OP Webots simulation</td>
 </tr><tr>
-<td>setup_nao</td><td>Compiles and sets up the code to run on the Nao robot</td>
+<td>setup_nao</td><td>Compiles and sets up the code to run on the Nao V3.x robot</td>
+</tr><tr>
+<td>setup_naov4</td><td>Compiles and sets up the code to run on the Nao V4 robot</td>
 </tr><tr>
 <td>setup_op</td><td>Compiles and sets up the code to run on the DARwIn OP robot</td>
 </tr>
