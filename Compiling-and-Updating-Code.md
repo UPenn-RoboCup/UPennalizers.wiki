@@ -73,8 +73,8 @@ make
 1. Copy the compiled libdcmlua.so file onto the Nao:
 ```
 scp ./build-cross-atom/sdk/lib/naoqi/libdcmlua.so nao@192.168.0.101:naoqi/lib/naoqi
-``` 
-1. Change the `naoqi/preferences/autoload.ini` file on the Nao to be:<br>
+```
+1. Change the `naoqi/preferences/autoload.ini` file on the Nao to be:
 ```
 [core]
 albase
@@ -85,7 +85,7 @@ dcmlua
 
 [remote]
 ```
-1. Restart NaoQi:<br>
+1. Restart NaoQi:
 ```
 nao stop
 nao start
