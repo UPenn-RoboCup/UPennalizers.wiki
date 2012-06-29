@@ -51,14 +51,29 @@ where you replace 'robot' with the name of the platform you are using (ie: 'nao'
 If you are using the Nao robot then you will also have to compile our custom NaoQi module.
 Note: NaoQi and its preferences are copied onto the with the install script mentioned [[here | NaoV4 Setup]].
 
-1. From the `UPennalizers/Lib` directory run: <br>
+1. Download [NaoQi Atom Cross-Compilation Toolchain](http://users.aldebaran-robotics.com/) from Aldebaran. /path/to/ctc will be used from now on as the path to the extracted cross compilation toolchain.
+1. Download and install [qiBuild](https://github.com/aldebaran/qibuild/)
+1. Create qiBuild toolchain for the Nao Atom
 ```
-make naoqi
+qitoolchain create cross-atom /path/to/ctc/toolchain.xml
 ```
-1. Copy the library onto the robot: <br>
+1. Configure the project
 ```
-scp NaoQi/build/sdk/lib/naoqi/* nao@192.168.0.101:naoqi/lib/naoqi/
+qibuild configure -c cross-atom
 ```
+1. Build the library
+```
+qibuild make -c cross-atom
+```
+1. Compile NaoQi
+```
+cd UPennalizers/Lib/NaoQi_v1.12
+make
+```
+1. Copy the compiled libdcmlua.so file onto the Nao:
+```
+scp ./build-cross-atom/sdk/lib/naoqi/libdcmlua.so nao@192.168.0.101:naoqi/lib/naoqi
+``` 
 1. Change the `naoqi/preferences/autoload.ini` file on the Nao to be:<br>
 ```
 [core]
