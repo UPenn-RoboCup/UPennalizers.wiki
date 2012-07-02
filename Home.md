@@ -9,7 +9,6 @@
 <ol type="1">
 <li> [[Webots Simulation]]
 <li> [[DARwIn OP | Darwin OP Setup]]
-      - [[Darwin OP Initial Configuration | Darwin  Initial Configuration Resources]]
 <li> [[Nao V3 | NaoV3 Setup]]
 <li> [[Nao V4 | NaoV4 Setup]]
 <li> [[Networking]]
