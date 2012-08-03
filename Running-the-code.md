@@ -43,23 +43,28 @@ to stop it.
 
 
 ## Running the Code on DARwIn-OP
-<ol>
-<li> Start Dynamixal communication process
+<ol> 
+You should be in Player folder ( ~/UPennDev/Player), then do the following:
+<li> Start Dynamixel communication process
 ```shell
 screen -S dcm
-cd ~/UPennalizers/Player/Lib
 lua run_dcm.lua
 ```
 <li> Start the cognition process
 ```shell
-screen -S vcm
-cd ~/UPennalizers/Player
+screen -S vcm 
 lua run_cognition.lua
 ```
 <li> Start player or testing script
 ```shell
 screen -S player
-cd ~/UPennalizers/Player
-lua player.lua
+lua run_main_op.lua
+```
+
+OR
+
+```shell
+Press 's' & ENTER , shortkey replacing entire series of above 3 steps for running main player code.
+Note: Not applicable in OpenSource2012 branch
 ```
 </ol>
