@@ -8,6 +8,7 @@
 <li> Platforms:
 <ol type="1">
 <li> [[Webots Simulation (Without License)]]
+<li> [[Webots Simulation (With License)]]
 <li> [[DARwIn OP | Darwin OP Setup]]
 <li> [[Nao V3 | NaoV3 Setup]]
 <li> [[Nao V4 | NaoV4 Setup]]
