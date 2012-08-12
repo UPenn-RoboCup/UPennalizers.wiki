@@ -12,8 +12,8 @@
 <li> [[DARwIn OP | Darwin OP Setup]]
 <li> [[Nao V3 | NaoV3 Setup]]
 <li> [[Nao V4 | NaoV4 Setup]]
-<li> [[Networking]]
 </ol>
+<li> [[Networking]]
 <li> [[Compiling and Updating the Code | Compiling and Updating Code]]
 <li> [[Running the Code | Running the Code]]
 <li> [[Setup Development Repository (Member Only) | Setup-Development-Repository]]
