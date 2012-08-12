@@ -1,8 +1,9 @@
 Provided the user has a webots license (production or academic), it is possible to make use of more advanced Webots functionality.
 
 First, the user must move to the root Lib directory and run the following commands:
-     make clean
-     make setup_webots_X
+
+          make clean
+          make setup_webots_X
 
 where X is the name of the platform one wants to simulate. For example, to simulate the Nao platform, one would type the command `make setup_webots_nao`. For more information on the compilation process, please refer to the root Makefile.
 
