@@ -3,24 +3,24 @@ The following pages link to steps required prior to using the Darwin :-
 
 1. Initial Configuration
 
- - [[Software Installation | DARwIn OP Setup]]
+    - [[Software Installation | DARwIn OP Setup]]
 
-1. Motor Setup
+2. Motor Setup
 
- - [[Baud rate and Motor ID setup using Windows | Baud Rate   Windows]]
- - [[Firmware Update using Linux| Firmware Update]]
+    - [[Baud rate and Motor ID setup using Windows | Baud Rate   Windows]]
+    - [[Firmware Update using Linux| Firmware Update]]
 
-1. Setting the Color Table
+3. Setting the Color Table
 
- - [[Calibrating the color table | Colortable (LUT)]]
+    - [[Calibrating the color table | Colortable (LUT)]]
 
-1. Testing
+4. Testing
 
- - [[Code for testing Vision, running VCM and DCM | Running DARwIn OP]]
+    - [[Code for testing Vision, running VCM and DCM | Running DARwIn OP]]
 
-1. Network
+5. Network
 
- - [[Network Setting | Network Setting]]
+    - [[Network Setting | Network Setting]]
 
 
 
