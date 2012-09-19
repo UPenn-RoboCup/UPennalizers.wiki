@@ -66,18 +66,6 @@ Tape the wrists so that the seams on the forearm and hand match up, with the pal
 
 If you chose not to set up networking with the install script, or if you need to change your initial networking configuration, you may also need to setup the network configuration for your Nao. We recommend following the instructions [[here | Networking]] for configuring the network interfaces.
 
-## Nao Camera
-
-There are a few quirks with the camera driver that you may run into:
-
-<b>The images from the camera are all green (red or blue) tinted:</b> The firmware provided by Aldebaran for the camera do a color calibration when they are started. If, when the camera is started (this is the camera firmware, not our code/driver), a large portion of the field of view is taken up by a bright color (e.g. the robot is looking strait down at the green field) then the calibration will cause the images to all have the color tint.
-
-The best way to avoid this is to cover the camera with a black cloth when starting the robot (or restarting the camera module). If you notice the color tint you can either restart the robot or restart the camera module as shown below.
-
-
-<b>run_cognition has a Segmentation Fault when loading the camera driver:</b> This can happen if the process is interrupted (CTRL + C) while loading the camera driver, to avoid it do not attempt to kill and process using the camera while the camera is still initializing. To fix it either restart the robot or restart the camera module as shown below.
-
-
 <!--
 ## Under Construction ##
 #UPennalizers RoboCup 2012 Open Source Release}
