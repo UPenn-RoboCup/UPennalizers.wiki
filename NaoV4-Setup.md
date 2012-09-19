@@ -4,7 +4,7 @@ Unfortunately, due to the way the Nao OS is setup, installing external packages 
 
 ## Flash the USB Stick
 
-1. Download the [Nao OS Robocup Image](http://users.aldebaran-robotics.com/) from Aldebaran. This release has been tested for version 1.10.52 of the Nao OS. You may also find the Nao SDK and the Nao Cross Compiler tools on the "Nao Documentation and Software" CD-ROM provided from Aldebaran.
+1. Download the [Nao OS Robocup Image](http://users.aldebaran-robotics.com/) from Aldebaran. This release has been tested for version 1.12.5 of the Nao OS. You may also find the Nao SDK and the Nao Cross Compiler tools on the "Nao Documentation and Software" CD-ROM provided from Aldebaran.
 
 2. Use the NaoFlasher utility provided by Aldebaran to copy the image to the USB stick (make sure the "Factory Reset" box is checked).
 
