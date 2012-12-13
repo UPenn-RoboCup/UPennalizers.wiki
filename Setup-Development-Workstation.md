@@ -6,7 +6,7 @@ First install the third party packages:
 
 Ubuntu/Debian:
 ```
-sudo apt-get install build-essential lua5.1 liblua5.1-0-dev swig libboost1.40-dev
+sudo apt-get install build-essential lua5.1 liblua5.1-0-dev swig libboost1.48-dev
 ```
 
 Fedora/YUM:
@@ -20,6 +20,13 @@ Then check out the git repository:
 
     git clone https://github.com/UPenn-RoboCup/UPennalizers.git
 
+### Webots
+
+If you desire to use the Webots simulator please download from here:
+
+[Install Webots](http://www.cyberbotics.com/archive/linux/)
+
+Note that the current code does not run on Webots 7, so it is recommended that you use 6.4.4 for now.
 
 ### Nao Robot
 
