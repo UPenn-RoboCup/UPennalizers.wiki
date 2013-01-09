@@ -27,6 +27,7 @@ If you desire to use the Webots simulator please download from here:
 [Install Webots](http://www.cyberbotics.com/archive/linux/)
 
 Note that the current code does not run on Webots 7, so it is recommended that you use 6.4.3 for now.
+The versions beyond 6.4.3 have a different model of the DARwIn OP compared to the one used in our code base.
 
 ### Nao Robot
 
