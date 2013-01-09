@@ -26,7 +26,7 @@ If you desire to use the Webots simulator please download from here:
 
 [Install Webots](http://www.cyberbotics.com/archive/linux/)
 
-Note that the current code does not run on Webots 7, so it is recommended that you use 6.4.4 for now.
+Note that the current code does not run on Webots 7, so it is recommended that you use 6.4.3 for now.
 
 ### Nao Robot
 
