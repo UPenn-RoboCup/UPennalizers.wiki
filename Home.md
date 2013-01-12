@@ -41,6 +41,7 @@
 <li> [[World Model]]
 <li> [[Keyframing | Keyframing-Motion]]
 <li> [[Inter-Robot Communication | Inter Robot Communication]]
+<li> [[Git Ettiquette]]
 </ol>
 
 <li> Debugging Tools
