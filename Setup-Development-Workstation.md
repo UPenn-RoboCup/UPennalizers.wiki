@@ -76,6 +76,8 @@ brew install lua boost swig
 
 ### Seeeduino Development
 
+If you need to flash firmware:
+
 [Install CrossPack-AVR](http://www.obdev.at/products/crosspack/download.html)
 
 ### Webots
