@@ -63,7 +63,7 @@ sudo make install
 
 (This guide is tested with Lion, but is known to work with Snow Leopard, with some version differences, possibly Command Lines Tools not being necessary)
 
-Install XCode 4.3
+Install XCode 4.3 (or latest version)
 
 Install Command Line Tools for Xcode
 
