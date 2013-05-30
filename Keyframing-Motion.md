@@ -105,9 +105,12 @@ Keyframe motions are Lua tables with the following members:
       -- list of motors/servos you want to control.
     mot.keyframes
       -- list of frames that the robot will go through
-      stiffness
+      stiffness (Only for NaoV3 and below)
         -- the motor stiffness/hardness for this frame
       angles
         -- the target motor positions for this frame
       duration
         -- the amount of time that it should take the robot to reach the target motor positions
+## Example Keyframe File
+The following was made in preparation for the 2013 Robocup Internationals. A NaoV4 head was swapped onto a NaoV3 body following a malfunction with the corresponding V4 body. As such, a V3 keyframe file was adapted to V4 and annotated nicely.
+
