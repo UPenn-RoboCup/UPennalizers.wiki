@@ -39,7 +39,7 @@
 <li> <a href="http://www.seas.upenn.edu/~robocup/files/docs/index.html">Platform Specific Library APIs</a>
 </ol>
 <li> [[Colortables | Colortable (LUT)]]
-<li> [[Colortables2 | Colortable2 (LUT)]]
+<li> [[Colortables - DarwinOP | Colortable - DarwinOP]]
 <li> [[World Model]]
 <li> [[Keyframing | Keyframing-Motion]]
 <li> [[Inter-Robot Communication | Inter Robot Communication]]
