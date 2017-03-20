@@ -29,7 +29,7 @@ This is where all of the global logging parameters and files are defined.
 
 If you just want log statements to be printed, but not saved to a file, you can disable enableLogFiles. 
 
-If you need to run a few runs without the logs being cleared, you can disable overwriting, but make sure to re-enable it when you are done as the logs can get quite large. If you need to save a certain log file for an extended period of time I would suggest copying it over to your computer or some other secure location as the entire folder of Logs gets cleared before each new run. In case anyone in the future needs to know where this overwrite is performed it is in run_arbitrator.lua (line 22 at time of writing).
+If you need to run a few runs without the logs being cleared, you can disable overwriting, but make sure to re-enable it when you are done as the logs can get quite large. If you need to save a certain log file for an extended period of time I would suggest copying it over to your computer or some other secure location as the entire folder of Logs gets cleared before each new run. In case anyone in the future needs to know where this overwrite is performed it is in [run_arbitrator.lua](https://github.com/UPenn-RoboCup/UPennDev/blob/Dev2017/Player/run_arbitrator.lua) (line 22 at time of writing).
 
 If you are getting more information printed out than you want to see (or not enough information) you can change to logLevel to the desired level. Anything logged at a lower level than the current logLevel will not be printed or logged. Fatal is the highest level and trace is the lowest level.
 
