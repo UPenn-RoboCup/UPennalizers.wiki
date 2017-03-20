@@ -4,7 +4,7 @@
 
 <li> Setup
 <ol type="a">
-<li> [[Development Workstation | Setup Development Workstation]]
+<li> [[Computer Setup]]
 <li> Platforms:
 <ol type="1">
 <li> [[Webots Simulation (Without License)]]
