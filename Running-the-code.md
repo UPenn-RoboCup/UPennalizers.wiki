@@ -18,7 +18,7 @@ Each "screen" has a name, and a value associated to this "screen". The name can 
 * `killall screen`: terminate all existing threads
 * `kill <value associated to that screen>`: terminate a specific thread currently running
 
-If there's any missing screens, that means some threads are not started properly and might have crashed. First try manually starting the thread again and see if an error message occurs. For detailed assistance for debugging crashed screens, check out [[Fixing crashed processes and Debugging]]
+If there's any missing screens, that means some threads are not started properly and might have crashed. First try manually starting the thread again and see if an error message occurs. For detailed assistance for debugging crashed screens, check out [[Fixing crashed processes and Debugging tips]]
 
 ## Parallel Processes <a name="processes"></a>
 Each "screen" that you see when doing `screen -ls` is a separate process / thread that runs independently (might share memory and low level dependencies). For instance, the Hardware Abstraction Level runs separate from the behavior code, the Nao kernel (its OS) runs separate from vision or sound detection. Another advantage of using parallel threads is to allow the execution to be more modular and build on each other. For instance, after ./game is run on the robot, one only needs to start a new script called "run_main.lua" to start the game code. Similarly, whistle detection or camera calibration can be easily added to and removed from the basic structures depending on the situations.
