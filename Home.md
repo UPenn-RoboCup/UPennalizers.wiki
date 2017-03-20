@@ -9,15 +9,6 @@
 <li> [[Connecting to Robot]]
 <li> [[Running the Code | Running the Code]]
 <li> [[Setup GitHub Repository for Development (Member Only) | Setup-Development-Repository]]
-<li> Platform Setup (for reference):
-<ol type="1">
-<li> [[Webots Simulation (Without License)]]
-<li> [[Webots Simulation (With License)]]
-<li> [[DARwIn OP | Darwin OP Setup]]
-<li> [[Nao V3 | NaoV3 Setup]]
-<li> [[Nao V4 | NaoV4 Setup]]
-<li> [[Robot Network Setup | Networking]]
-</ol>
 </ol>
 
 <li> Module Overview
@@ -39,12 +30,6 @@
 <li> [[Inter-Robot Communication | Inter Robot Communication]]
 <li> [[Config File | Config File Parameters]]
 <li> [[Git Etiquette]]
-<li> Advanced
-<ol type="1">
-<li> [[Colortables - DarwinOP | Colortable - DarwinOP]]
-<li> [[Shared Memory]]
-<li> <a href="http://www.seas.upenn.edu/~robocup/files/docs/index.html">Platform Specific Library APIs</a>
-</ol>
 </ol>
 
 <li> Debugging Tools
@@ -55,12 +40,6 @@
 <li> [[Testing and Debugging Localization]]
 <li> [[Testing and Debugging Behavior]]
 <li> [[Testing and Debugging Role Switching]]
-<li> More advanced debugging, for reference
-<ol type="1">
-<li> [[Webots Controller | Webots Controller]]
-<li> [[Debug Printing]]
-<li> [[Shared Memory Debugging]]
-</ol>
 </ol>
 
 <li> Misc.
@@ -69,9 +48,26 @@
 <li> [[Bash, Lua, and Git Basic Tutorials| Basic Tutorials]]
 </ol>
 
+<li> Advanced (and possibly outdated)
+<ol type="a">
+<li> [[Colortables - DarwinOP | Colortable - DarwinOP]]
+<li> [[Shared Memory]]
+<li> <a href="http://www.seas.upenn.edu/~robocup/files/docs/index.html">Platform Specific Library APIs</a>
+<li> [[Webots Controller | Webots Controller]]
+<li> [[Debug Printing]]
+<li> [[Shared Memory Debugging]]
+<li> Platform Setup:
+<ol type="1">
+<li> [[Webots Simulation (Without License)]]
+<li> [[Webots Simulation (With License)]]
+<li> [[DARwIn OP | Darwin OP Setup]]
+<li> [[Nao V3 | NaoV3 Setup]]
+<li> [[Nao V4 | NaoV4 Setup]]
+<li> [[Robot Network Setup | Networking]]
+</ol>
 </ol>
 
-
+</ol>
 ###**Additional resources available at (Most of this is outdated):**###
 
 * [Mailing List](http://myro.roboteducation.org/mailman/listinfo/luar-users) for discussing this code
