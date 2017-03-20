@@ -8,7 +8,11 @@ To effectively play soccer, it is important that different players have differen
 * Defender 2 - This player works with the Defender to guard the goal, this player is exactly the same as the defender, except they move to a different position on the field to cover more area
 * Goalie - This player stays in the goal to block shots. This is the only player who doesn't switch roles. The player with jersey number 1 is always the goalie.
 
-These roles are designed so that one player will always be attacking the ball and that other players will try to be in positions where the ball might likely come. If the ball comes close to one of the other players, they will switch to be the attacker and try to kick the ball towards the goal. When our players can get to the ball and kick towards the goal quickly, this strategy works very well.
+These roles are designed so that one player will always be attacking the ball and that other players will try to be in positions where the ball might likely come. If the ball comes close to one of the other players, they will switch to be the attacker and try to kick the ball towards the goal. When our players can get to the ball and kick towards the goal quickly, this strategy works very well. An example of this strategy in action is shown below.
+
+![](https://fling.seas.upenn.edu/~robocup/files/figures/Role1.png)
+
+![](https://fling.seas.upenn.edu/~robocup/files/figures/Role2.png)
 
 ## Team Communication
 
