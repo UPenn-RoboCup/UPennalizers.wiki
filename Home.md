@@ -63,7 +63,7 @@
 <li> Misc.
 <ol type="a">
 <li> [[Useful Links]]
-<li> [[Bash, Lua, and Git | Basic Tutorials]]
+<li> [[Bash, Lua, and Git Basic Tutorials| Basic Tutorials]]
 </ol>
 
 </ol>
