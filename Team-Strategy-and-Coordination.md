@@ -33,4 +33,4 @@ To carry out the role switching computations, players compute the distance to th
 
 If there aren't 5 players on the field, the roles get assigned with approximately the same priority (Attacker, Defender, Supporter, Defender2) but can change depending on if the Goalie is in play or not (for example, if we have no goalie, a second defender is more important than a supporter). 
 
-More information about role switching and debugging can be found in [[Behavior and role switching debugging]]
+More information about role switching and debugging can be found in [[Testing and Debugging Role Switching]]
