@@ -26,7 +26,7 @@
 <li> [[Localization]]
 <li> [[Walk Engine]]
 <li> [[Kick Engine]]
-<li> [[Team Coordination]]
+<li> [[Team Strategy and Coordination]]
 <li> [[Finite State Machines (FSM)]]
 </ol>
 
