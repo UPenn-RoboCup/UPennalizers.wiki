@@ -25,4 +25,4 @@ Some tips for testing and debugging localization:
 * In the monitor, you can change the player field display to show the particles from the filter (click on the third from top button labeled Map 1 until it says Pview). This is very helpful for checking how updates affect particle spread or if there is divergence in the particles.
 * If you don't care about seeing the particles, you can always use the Team Monitor or the GameState Visualizer to monitor the robots position wirelessly. This can be a lot easier than walking around tethered to the robot for long periods of time.
 * Connect to the [[arb screen | Running the code]] to see debug logs from the localization system. The localization system is also already integrated with the [[Logging]] system so feel free to add or modify logging commands as needed to help understand what is going on.
-* Some old, but still relevant information about some of the World/Localization code can be found [[here|| World Model]]
+* Some old, but still relevant information about some of the World/Localization code can be found [[here | World Model]]
