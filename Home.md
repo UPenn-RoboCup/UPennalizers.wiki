@@ -8,6 +8,7 @@
 <li> [[Compiling and Updating the Code | Compiling and Updating Code]]
 <li> [[Connecting to Robot]]
 <li> [[Running the Code | Running the Code]]
+<li> [[Setup GitHub Repository for Development (Member Only) | Setup-Development-Repository]]
 <li> Platform Setup (for reference):
 <ol type="1">
 <li> [[Webots Simulation (Without License)]]
@@ -17,7 +18,6 @@
 <li> [[Nao V4 | NaoV4 Setup]]
 <li> [[Robot Network Setup | Networking]]
 </ol>
-<li> [[Setup Development Repository (Member Only) | Setup-Development-Repository]]
 </ol>
 
 <li> Approach Overview
