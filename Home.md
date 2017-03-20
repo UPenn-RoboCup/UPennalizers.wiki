@@ -1,22 +1,22 @@
-##**Table of Contents:**##
+## **Table of Contents:**
 
 <ol type="I">
 
 <li> Setup
 <ol type="a">
 <li> [[Computer Setup]]
-<li> Platform Setup:
+<li> [[Compiling and Updating the Code | Compiling and Updating Code]]
+<li> [[Connecting to Robot]]
+<li> [[Running the Code | Running the Code]]
+<li> Platform Setup (for reference):
 <ol type="1">
 <li> [[Webots Simulation (Without License)]]
 <li> [[Webots Simulation (With License)]]
 <li> [[DARwIn OP | Darwin OP Setup]]
 <li> [[Nao V3 | NaoV3 Setup]]
 <li> [[Nao V4 | NaoV4 Setup]]
-</ol>
 <li> [[Robot Network Setup | Networking]]
-<li> [[Compiling and Updating the Code | Compiling and Updating Code]]
-<li> [[Connecting to Robot]]
-<li> [[Running the Code | Running the Code]]
+</ol>
 <li> [[Setup Development Repository (Member Only) | Setup-Development-Repository]]
 </ol>
 
