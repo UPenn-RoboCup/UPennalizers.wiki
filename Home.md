@@ -20,7 +20,7 @@
 </ol>
 </ol>
 
-<li> Approach Overview
+<li> Module Overview
 <ol type="a">
 <li> [[Vision]]
 <li> [[Localization]]
