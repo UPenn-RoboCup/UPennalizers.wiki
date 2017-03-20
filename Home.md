@@ -49,9 +49,9 @@
 
 <li> Debugging Tools
 <ol type="a">
-<li> [[Fixing crashed processes and Debugging tips]]
-<li> [[Logging]]
 <li> [[Monitor | Monitor]]
+<li> [[Logging]]
+<li> [[Fixing crashed processes and Debugging tips]]
 <li> [[Testing and Debugging Localization]]
 <li> More advanced debugging, for reference
 <ol type="1">
