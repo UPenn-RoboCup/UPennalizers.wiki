@@ -72,7 +72,7 @@
 </ol>
 
 
-###**Additional resources available at:**###
+###**Additional resources available at (Most of this is outdated):**###
 
 * [Mailing List](http://myro.roboteducation.org/mailman/listinfo/luar-users) for discussing this code
 * [IPRE Wiki](http://wiki.roboteducation.org/Luar) - additional documentation for this code
