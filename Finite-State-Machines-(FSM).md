@@ -1,4 +1,0 @@
-Based upon changing conditions in the environment, the robot will transition between a series of 'states'. Think of it like a massive flowchart. These interconnected states form a **finite state machine**. Using these, we can abstract and generalize the robot's behavior for any given condition, and program responses accordingly. In our code, we use separate FSMs for the Head and the Body.
-
-Linked below is the BodyFSM module used on the Naos for the 2013 Robocup in Eindhoven. On the left are the states that pertain to a general player, while on the right are the states that pertain to the goalie.
-![Massive flow chart!](https://www.lucidchart.com/publicSegments/view/51afc5c8-e9dc-44eb-a61b-3f4e0a009535/image.png)
