@@ -10,7 +10,11 @@ To effectively play soccer, it is important that different players have differen
 
 These roles are designed so that one player will always be attacking the ball and that other players will try to be in positions where the ball might likely come. If the ball comes close to one of the other players, they will switch to be the attacker and try to kick the ball towards the goal. When our players can get to the ball and kick towards the goal quickly, this strategy works very well. An example of this strategy in action is shown below.
 
+First, player 2 is the Attacker and is close to the ball with the Supporter (player 3) nearby. The opponent is about to kick the ball.
+
 ![](https://fling.seas.upenn.edu/~robocup/files/figures/Role1.png)
+
+Once the opponent kicks the ball, it is close to player 3, so they become the Attacker and player 2 takes over the Support role.
 
 ![](https://fling.seas.upenn.edu/~robocup/files/figures/Role2.png)
 
