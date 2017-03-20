@@ -27,7 +27,7 @@
 <li> [[Walk Engine]]
 <li> [[Kick Engine]]
 <li> [[Team Strategy and Coordination]]
-<li> [[Finite State Machines (FSM)]]
+<li> [[Behavior]]
 </ol>
 
 <li> Implementation/Tutorials
