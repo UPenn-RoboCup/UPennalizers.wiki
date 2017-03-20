@@ -11,7 +11,7 @@
 <li> [[Webots Simulation (With License)]]
 <li> [[DARwIn OP | Darwin OP Setup]]
 <li> [[Nao V3 | NaoV3 Setup]]
-<li> [[Nao V4 | NaoV4 Setup]]
+<li> [[Nao V4 | NaoV4 and V5 (current) Setup]]
 </ol>
 <li> [[Networking]]
 <li> [[Compiling and Updating the Code | Compiling and Updating Code]]
