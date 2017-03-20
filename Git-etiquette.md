@@ -1,12 +1,14 @@
-When implementing a major feature change, it is imperative to make use of _branch-driven development_. First, create a branch for the feature change and develop the feature on that branch. It is important to merge **master** _into_ your development branch on a regular basis (once a week or so). If you do this, your development branch will stay up to date with **master** and you can be sure that your change will not break anything that has changed in master since you created your branch.
+Every team member should strictly follow the rules for git.
 
-Once you are fairly confident in the feature change you have implemented, you may merge your branch into **master**. Once you have done this, it is expected that there will still be bugs in your code--this is fine; just try and catch as many as you can before you merge. When others run across problems they can let you know.
++ Branch management: 
+  + There is a **"master"** branch for every period of UPennalizers development. The name follows `Robocup20xx` for overall development, `USOpen20xx` for branch used during U.S.Open competition, `Germany2016` for competition branch during Robocup World Competition. In addition, we occasionally have `VisionDev20xx` for vision-related developments, `MotionDev20xx` for locomotion-related developments. Other branches that individuals created will be deleted after finish. Lastly, we use demo for demos in the lab.
+  + **Official branches are expected NOT to contain any broken code, we will inspect using git commit log.**
 
-Whenever you make a commit, make sure you _do not_ use the `-m` syntax. This will produce a one-line commit message that is of no use to anyone. Instead, set your preferred editor for git and create a full commit message. A full commit message may look something like the following:
++ Mandatory rules:
+  + Check branch and pull on robot / personal computer before starting to work.
+  + Commit changes at least on a daily basis
+  + Test related processes to make sure everything is working BEFORE committing your changes. NO broken code should be committed on git.
+  + All commits must include <person name> <filename> <conceptual description> (e.g. rachel dcm.lua fixed merge conflict, added detailed comments)
+  + Make sure to include your name in any commits, and never have uncommitted, local changes on a robot. (save files to your local machines as backup if you also don't want to commit the files / changes)
 
-              This commit details a change in the ball-tracking state.
 
-              -Added a few new calculations to ballTrack.lua which helps robot to better track ball
-              -Removed unnecessary comments in ballTrack.lua
-              -Removed erroneous calculations from headSweep.lua
-              -Made major changes to headStop.lua
