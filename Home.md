@@ -53,6 +53,7 @@
 <li> [[Logging]]
 <li> [[Fixing crashed processes and Debugging tips]]
 <li> [[Testing and Debugging Localization]]
+<li> [[Testing and Debugging Role Switching]]
 <li> More advanced debugging, for reference
 <ol type="1">
 <li> [[Webots Controller | Webots Controller]]
