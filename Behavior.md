@@ -14,3 +14,5 @@ The body state machine controls the general actions of each player. [bodyPositio
 
 ![](https://fling.seas.upenn.edu/~robocup/files/figures/BodyState.png)
 
+
+For more detailed information please refer to [[Testing and Debugging Behavior]].
