@@ -11,7 +11,7 @@ log.error("Some string")
 log.fatal("Some string")
 ```
 
-In the Config_NaoV4.lua file you will see a section on logging like this:
+In the [Config_NaoV4.lua](https://github.com/UPenn-RoboCup/UPennDev/blob/Dev2017/Player/Config/Config_NaoV4.lua) file you will see a section on logging like this:
 
 ```
 log = {};
