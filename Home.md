@@ -63,6 +63,7 @@
 <li> Misc.
 <ol type="a">
 <li> [[Useful Links]]
+<li> [[Bash, Lua, and Git | Basic Tutorials]]
 </ol>
 
 </ol>
@@ -76,4 +77,3 @@
 * [RoboCup 2011 Humanoid League Winners](http://www.springer.com/computer/ai/book/978-3-642-32059-0)
 * [Unified Humanoid Robotics Software Platform](http://www.humanoidsoccer.org/ws10/program.html)
 * [Comparison of Obstacle Avoidance Behaviors for a Humanoid Robot in Real and Simulated Environments](http://www.humanoidsoccer.org/ws12/program.html)
-* [[Basic Tutorials]]
