@@ -33,28 +33,31 @@
 <li> Implementation/Tutorials
 <ol type="a">
 <li> [[Directory Structure]]
-<li> System Level
-<ol type="1">
-<li> [[Config File | Config File Parameters]]
-<li> [[Shared Memory]]
-<li> <a href="http://www.seas.upenn.edu/~robocup/files/docs/index.html">Platform Specific Library APIs</a>
-</ol>
 <li> [[Colortables | Colortable (LUT)]]
-<li> [[Colortables - DarwinOP | Colortable - DarwinOP]]
 <li> [[World Model]]
 <li> [[Keyframing | Keyframing-Motion]]
 <li> [[Inter-Robot Communication | Inter Robot Communication]]
+<li> [[Config File | Config File Parameters]]
 <li> [[Git Etiquette]]
+<li> Advanced
+<ol type="1">
+<li> [[Colortables - DarwinOP | Colortable - DarwinOP]]
+<li> [[Shared Memory]]
+<li> <a href="http://www.seas.upenn.edu/~robocup/files/docs/index.html">Platform Specific Library APIs</a>
+</ol>
 </ol>
 
 <li> Debugging Tools
 <ol type="a">
 <li> [[Fixing crashed processes and Debugging tips]]
+<li> [[Logging]]
+<li> [[Monitor | Monitor]]
+<li> More advanced debugging, for reference
+<ol type="1">
+<li> [[Webots Controller | Webots Controller]]
 <li> [[Debug Printing]]
 <li> [[Shared Memory Debugging]]
-<li> [[Logging]]
-<li> [[Webots Controller | Webots Controller]]
-<li> [[Monitor | Monitor]]
+</ol>
 </ol>
 
 <li> Misc.
