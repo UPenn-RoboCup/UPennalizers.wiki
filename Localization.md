@@ -1,14 +1,12 @@
-The problem of knowing the location of the robots on the field is handled by a probabilistic model incorporating information from visual landmarks such as goals and lines, as well as odometry information from the effectors. Recently, probabilistic models for pose estimation such as extended Kalman filters, grid-based Markov models, and Monte Carlo particle filters have been successfully deployed. Unfortunately, complex probabilistic models can be difficult to implement in real-time due to a lack of processing power on board the robots. We address this issue with a new pose estimation algorithm that incorporates a hybrid Rao-Blackwellized representation that reduces computational time, while still providing for a high level of accuracy. Our algorithm models the pose uncertainty as a distribution over a discrete set of heading angles and continuous translational coordinates. The distribution over poses _(x, y, &theta;)_, where _(x, y)_ are the two-dimensional translational coordinates of the robot on the field, and _&theta;_ is the heading angle, is first generically decomposed into the product:
+To maintain robot localization during the game, we employ a **particle filter**. This particle filter has two main components, a _prediction step_ and an _update step_. The particle filter maintains a large number (200 at the time of writing) of particles which are each an estimate of the robot's position and orientation on the field. Each of these particles also has an associated weight to it which represents how much the filter trusts that particular particle. 
 
-<p align="center"><i>
-P(x, y, &theta;)   =   P(&theta;) * P(x, y | &theta;)   =   &Sigma;<sub>i</sub><sup>n</sup>{ P(&theta;<sub>i</sub> ) * P(x, y | &theta;<sub>i</sub> ) }
-</i></p>
+In the _prediction step_, each of these particles are moved according to the odometry reported by the locomotion system. In addition to the odometry, artificial noise is added to the particles as well so that they spread out and capture uncertainty in the odometry estimate. 
 
-We model the distribution as a discrete set of weighted samples, and the conditional likelihood as simple two-dimensional Gaussians. This approach has the advantage of combining discrete Markov updates for the heading angle with Kalman filter updates for the translational degrees of freedom.
+When landmarks are detected by the vision system (i.e. lines, corners, center circle, etc.), an _update step_ is performed on the filter. This update step uses information about where the robot is relative to the landmark (which the vision system estimates) and adjusts the position, orientation, and weighting of each particle. If too many particles end up with very low weights, a _resample_ step is performed which removes very low weighted particles and adds in new particles to areas of higher weight.
 
-When the algorithm is implemented on the robots, they are able to quickly incorporate visual landmarks and motion information to consistently estimate both the heading angle and translational coordinates on the field. Even after the robots are lifted (kidnapped) by the referees, they are able to quickly re-localize their positions when they see new visual cues.
-
-Useful Links:
-
-* [Particle Filter](http://en.wikipedia.org/wiki/Particle_filter)
-* [Rao Blackwell Theroem](http://en.wikipedia.org/wiki/Rao%E2%80%93Blackwell_theorem)
+Some other notes about the localization system:
+* The Nao's gyroscope is also used to update the yaw angles. Due to noise and inaccuracy in the gyroscope measurements, the particle filter keeps track of the yaw error and uses this, along with the gyroscope, to compute the estimated yaw angle.
+* Initialization of the particles is very important. If the particles are initialized well, the filter will track the robot very accurately, but if they are not initialized well, the filter will not work. There are functions designed to handle every different initialization that the robots will encounter - starting from the sidelines, manual placement, returning from penalty, etc.
+* Since the field is symmetrical, it is very important to make sure the robot does not get too much error in the yaw direction, otherwise it can sometimes get flipped. With the gyroscope measurements, this should be much less of a problem now, but it is still a possible issue.
+* The robot does not use the goalposts for localization anymore. This used to be implemented but it was causing too many problems due to false detection once the rules changed to make the goalposts white so it was removed.
+* For more specific details about the code and tuning the localization system, please see [[Localization configuration guide]]
