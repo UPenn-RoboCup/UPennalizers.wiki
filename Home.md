@@ -15,6 +15,7 @@
 </ol>
 <li> [[Networking]]
 <li> [[Compiling and Updating the Code | Compiling and Updating Code]]
+<li> [[Connecting to Robot]]
 <li> [[Running the Code | Running the Code]]
 <li> [[Setup Development Repository (Member Only) | Setup-Development-Repository]]
 </ol>
