@@ -40,3 +40,6 @@ Ensure that you are connected to the robocup router and run
 password: nao
 
 
+## SSH Configuration
+If you don't want to remember all the numbers for each player, have a look at the [[SSH Configuration]] page for a tip on how to set up a config file to make your life simpler.
+
