@@ -41,5 +41,5 @@ password: nao
 
 
 ## SSH Configuration
-If you don't want to remember all the numbers for each player, have a look at the [[SSH Configuration]] page for a tip on how to set up a config file to make your life simpler.
+If you don't want to remember all the numbers for each player, have a look at the [[SSH Configuration]] page for a tip on how to set up a config file to make your life simpler. This step is totally optional.
 
