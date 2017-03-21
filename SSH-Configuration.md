@@ -1,4 +1,4 @@
-This step is not necessary but might make your life a bit easier. It's best to do this step after you know you can already connect to a robot via ssh.
+This step is not necessary but might make your life a bit easier. It's best to do this step after you have already connected to a robot at least once to verify everything works properly.
 
 Open a terminal and enter `cd ~/.ssh`
 Then use your favorite editor to create and open a file called config - `vim config` will work.
