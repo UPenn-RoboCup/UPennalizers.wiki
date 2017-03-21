@@ -7,6 +7,7 @@
 <li> [[Computer Setup]]
 <li> [[Compiling and Updating the Code | Compiling and Updating Code]]
 <li> [[Connecting to Robot]]
+<li> [[SSH Configuration]]
 <li> [[Running the Code | Running the Code]]
 <li> [[Setup GitHub Repository for Development (Member Only) | Setup-Development-Repository]]
 </ol>
