@@ -31,6 +31,7 @@
 <li> [[Inter-Robot Communication | Inter Robot Communication]]
 <li> [[Config File | Config File Parameters]]
 <li> [[Git Etiquette]]
+<li> [[Whistle Detection]]
 </ol>
 
 <li> Debugging Tools
