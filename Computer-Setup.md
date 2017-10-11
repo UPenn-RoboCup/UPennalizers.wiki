@@ -95,6 +95,7 @@ $ make prep
 $ make -j4
 $ sudo make install
 ```
+Alternatively for torch, you can follow the official torch [website](http://torch.ch/docs/getting-started.html) for installation.
 ***
 **Update the Libraries**
 ```
