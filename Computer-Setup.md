@@ -8,7 +8,7 @@ Notice: You will have to use Linux or Unix-like operating system to work on Robo
 
 ## SETTING UP LINUX 
 
-HOW TO INSTALL: go to the Ubuntu Website, http://www.ubuntu.com/download/desktop, select your computer architecture (32 or 64bits) and choose the version of Ubuntu you would like to install. We are using 14.04 and it works well. Read through the instructions. The website explains everything better than I do, so read carefully and follow the instructions.
+HOW TO INSTALL: go to the Ubuntu Website, http://www.ubuntu.com/download/desktop, select your computer architecture (32 or 64bits) and choose the version of Ubuntu you would like to install. We are using 14.04 / 16.04 and it works well. Read through the instructions. The website explains everything better than I do, so read carefully and follow the instructions.
 
 ### Note: Windows 8/10 Users
 If you have Windows 8/10 installed on your computer or if you have a UEFI motherboard, the wubi installer won’t work. You will need to dual boot your computer. Also, if you have a hybrid SATA disk, i.e, a hard drive with solid-state drive caching, you will need to go into your BIOS and turn SATA operation from RAID to AHCI.
@@ -37,7 +37,7 @@ $ sudo apt-get install build-essential
 $ sudo apt-get install lua5.1
 $ sudo apt-get install liblua5.1-0-dev (please make sure to download this specific version of lua5.1.5)
 $ sudo apt-get install swig (this is necessary for running Matlab vision debugger)
-$ sudo apt-get install libboost1.55-dev
+$ sudo apt-get install libboost-dev
 $ sudo apt-get install git-core (this is necessary to run git on your computer)
 $ sudo apt-get install vim (vim is the default command line text editor on robots and it's recommended that you know basic commands for vim)
 $ sudo apt-get install cmake (this is necessary for compiling library code on your computer)
