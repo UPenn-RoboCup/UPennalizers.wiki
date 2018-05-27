@@ -161,5 +161,9 @@ $ make (LINUX user) or $ make 15b (MAC user)
 
 COMMENT 1: For MAC User, if your xcode version is 7 or higher, follow [this thread](http://www.mathworks.com/matlabcentral/answers/246507-why-can-t-mex-find-a-supported-compiler-in-matlab-r2015b-after-i-upgraded-to-xcode-7) to resolve your compiling issues: 
 COMMENT 2: Ingore the msgpack error when compiling the mex files for now.
+COMMENT 3: If you have a more recent version of MATLAB, be sure to update the Makefile in UPennDev/Tools/Matlab/util, for example:
+
+`16b: MATMEX=/Applications/MATLAB_R2016b.app/bin/mex`
+`16b: all`
 
 If you have been able to complete all the steps above, congratulations, your machine is now ready for RoboCup. Please check out [[Connect to a robot]]
