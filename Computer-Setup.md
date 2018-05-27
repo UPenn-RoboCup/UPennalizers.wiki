@@ -163,7 +163,9 @@ COMMENT 1: For MAC User, if your xcode version is 7 or higher, follow [this thre
 COMMENT 2: Ingore the msgpack error when compiling the mex files for now.
 COMMENT 3: If you have a more recent version of MATLAB, be sure to update the Makefile in UPennDev/Tools/Matlab/util, for example:
 
-```16b: MATMEX=/Applications/MATLAB_R2016b.app/bin/mex
-16b: all```
+```
+16b: MATMEX=/Applications/MATLAB_R2016b.app/bin/mex
+16b: all
+```
 
 If you have been able to complete all the steps above, congratulations, your machine is now ready for RoboCup. Please check out [[Connect to a robot]]
