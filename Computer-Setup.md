@@ -120,6 +120,7 @@ $ git config --global user.name “YOUR_USERNAME”
 $ git config --global user.email “YOUR_EMAIL”
 ```
 
+if using github
 ```
 $ cd ~/Documents/ (or where you'd like your repo to be)
 $ git init
@@ -129,7 +130,7 @@ $ git checkout Dev2017
 $ git pull
 ```
 
-edit as of 14/03/2019
+edit as of 14/03/2019, run these lines instead if using gitlab
 ```
 $ cd ~/Documents/ (or where you'd like your repo to be)
 $ git init
