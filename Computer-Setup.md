@@ -136,7 +136,7 @@ $ cd ~/Documents/ (or where you'd like your repo to be)
 $ git init
 $ git clone https://gitlab.com/upennalizers_robocup/upenndev.git
 $ cd UPennDev/ (if it exists, else ignore this step)
-$ git checkout RoboCup2019
+$ git checkout Dev2018
 $ git pull
 ```
 
