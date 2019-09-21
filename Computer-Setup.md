@@ -120,23 +120,13 @@ $ git config --global user.name “YOUR_USERNAME”
 $ git config --global user.email “YOUR_EMAIL”
 ```
 
-if using github
-```
-$ cd ~/Documents/ (or where you'd like your repo to be)
-$ git init
-$ git clone https://github.com/UPenn-RoboCup/UPennDev.git
-$ cd UPennDev/
-$ git checkout Dev2017
-$ git pull
-```
-
-edit as of 14/03/2019, run these lines instead if using gitlab
+if using gitlab
 ```
 $ cd ~/Documents/ (or where you'd like your repo to be)
 $ git init
 $ git clone https://gitlab.com/upennalizers_robocup/upenndev.git
 $ cd UPennDev/ (if it exists, else ignore this step)
-$ git checkout Dev2018
+$ git checkout Dev2020
 $ git pull
 ```
 
