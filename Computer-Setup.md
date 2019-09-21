@@ -151,7 +151,10 @@ MAC User:
 $ vim ~/.bash_profile
 $ export PATH=$PATH:/Applications/MATLAB_R2015b.app/bin/
 ```
-restart terminal,
+
+*NOTE* There is a high probability that the following steps dont work for you (based on your GCC version and Matlab version etc.) There is also a high probability that your specific UPennalizers projects dont need this set up. If it crashes dont worry, just stop here and if you end up needing it we'll help you personally
+
+restart terminal, 
 ```
 $ cd UPennDev/Tools/Matlab/util
 $ make (LINUX user) or $ make 15b (MAC user)
