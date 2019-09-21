@@ -103,7 +103,7 @@ $ sudo ldconfig
 ```
 
 ## Git Setup
-1. If you haven't gained the access, fill out the [form](https://docs.google.com/forms/d/1kGJMZ79iHtj9PoQzlU-d6dPgXiaCnSXVijKq2o-aXv4/viewform?usp=send_form) to get access to the private repo. You will need your github account username to do so. 
+1. If you haven't gained the access, send us an email with your gitlab account to get access to the private repo. You will need your gitlab account username to do so. 
 
 2. Assign your computer’s SSH key with your github account. Follow the instructions [here](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/). If you don’t know what a public key/SSH key is, read the Wikipedia page: http://en.wikipedia.org/wiki/Public-key_cryptography 
 
