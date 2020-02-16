@@ -29,6 +29,7 @@ Make sure your laptop is connected to the robot via ethernet and then run
 * hook: 119
 * pockets: 120
 * dickens: 121
+* wendy: 125
 
 password: nao
 
