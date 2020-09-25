@@ -8,7 +8,7 @@ Notice: You will have to use Linux or Unix-like operating system to work on Robo
 
 ## SETTING UP LINUX 
 
-HOW TO INSTALL: go to the Ubuntu Website, http://www.ubuntu.com/download/desktop, select your computer architecture (32 or 64bits) and choose the version of Ubuntu you would like to install. We are using 14.04 / 16.04 and it works well. Read through the instructions. The website explains everything better than I do, so read carefully and follow the instructions.
+HOW TO INSTALL: go to the Ubuntu Website, http://www.ubuntu.com/download/desktop, select your computer architecture (32 or 64bits) and choose the version of Ubuntu you would like to install. We are using 16.04 / 18.04 and it works well. Read through the instructions. The website explains everything better than I do, so read carefully and follow the instructions.
 
 ### Note: Windows 8/10 Users
 If you have Windows 8/10 installed on your computer or if you have a UEFI motherboard, the wubi installer won’t work. You will need to dual boot your computer. Also, if you have a hybrid SATA disk, i.e, a hard drive with solid-state drive caching, you will need to go into your BIOS and turn SATA operation from RAID to AHCI.
@@ -103,7 +103,7 @@ $ sudo ldconfig
 ```
 
 ## Git Setup
-1. If you haven't gained the access, send us an email with your gitlab account to get access to the private repo. You will need your gitlab account username to do so. 
+1. If you haven't gained the access, send us an email (or reply to our slack thread) with your gitlab account to get access to the private repo. You will need your gitlab account username to do so. 
 
 2. Assign your computer’s SSH key with your github account. Follow the instructions [here](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/). If you don’t know what a public key/SSH key is, read the Wikipedia page: http://en.wikipedia.org/wiki/Public-key_cryptography 
 
@@ -152,7 +152,7 @@ $ vim ~/.bash_profile
 $ export PATH=$PATH:/Applications/MATLAB_R2015b.app/bin/
 ```
 
-*NOTE* There is a high probability that the following steps dont work for you (based on your GCC version and Matlab version etc.) There is also a high probability that your specific UPennalizers projects dont need this set up. If it crashes dont worry, just stop here and if you end up needing it we'll help you personally
+*NOTE* There is a high probability that the following matlab steps don't work for you (based on your GCC version and Matlab version etc.) There is also a high probability that your specific UPennalizers projects don't need this set up. **If it crashes don't worry, just stop here and continue to the next section.** If you end up needing this we'll help you individually.
 
 restart terminal, 
 ```
@@ -172,5 +172,11 @@ COMMENT 3: If you have a more recent version of MATLAB, be sure to update the Ma
 16b: MATMEX=/Applications/MATLAB_R2016b.app/bin/mex
 16b: all
 ```
+
+## Installing Webots Simulator (2020 onwards):
+
+Download webots from here [https://cyberbotics.com/](https://cyberbotics.com/), we use version 2019A but the newer versions could work fine too. You will need this simulator to run code remotely. Follow the instruction in UPennDev/WebotsProj/README.txt under "Setting Up Webots on a New Computer" to link your simulator with our codebase.
+
+
 
 If you have been able to complete all the steps above, congratulations, your machine is now ready for RoboCup. Please check out [[Connect to a robot]]
