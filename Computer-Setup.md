@@ -179,4 +179,4 @@ Download webots from here [https://cyberbotics.com/](https://cyberbotics.com/), 
 
 
 
-If you have been able to complete all the steps above, congratulations, your machine is now ready for RoboCup. Please check out [[Connect to a robot]]
+If you have been able to complete all the steps above, congratulations, your machine is now ready for RoboCup. Please check out [[Connecting to Robot]]
