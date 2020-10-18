@@ -175,7 +175,7 @@ COMMENT 3: If you have a more recent version of MATLAB, be sure to update the Ma
 
 ## Installing Webots Simulator (2020 onwards):
 
-Download webots from here [https://cyberbotics.com/](https://cyberbotics.com/), we use version 2019A but the newer versions could work fine too. You will need this simulator to run code remotely. Follow the instruction in UPennDev/WebotsProj/README.txt under "Setting Up Webots on a New Computer" to link your simulator with our codebase.
+Download webots from here [https://cyberbotics.com/](https://cyberbotics.com/), we use version 2019A (recommended) but you can adapt newer versions to work too. You will need this simulator to run code remotely. Follow the instruction in UPennDev/WebotsProj/README.txt under "Setting Up Webots on a New Computer" to link your simulator with our codebase.
 
 
 
