@@ -177,6 +177,20 @@ COMMENT 3: If you have a more recent version of MATLAB, be sure to update the Ma
 
 Download webots from here [https://cyberbotics.com/](https://cyberbotics.com/), we use version 2019A (recommended) but you can adapt newer versions to work too. You will need this simulator to run code remotely. Follow the instruction in UPennDev/WebotsProj/README.txt under "Setting Up Webots on a New Computer" to link your simulator with our codebase.
 
+To compile the codebase to be setup for webots run the following
+```
+$ cd UPennDev/Lib/
+$ make clean
+$ make setup_webots_nao
+```
+In the future, you can alternate between 
+```
+$ make setup_naov4
+and
+$ make setup_webots_nao
+```
+to switch between running on robots and on webots
+
 
 
 If you have been able to complete all the steps above, congratulations, your machine is now ready for RoboCup. Please check out [[Connecting to Robot]] if you have lab access and want to learn how to connect to a robot.
