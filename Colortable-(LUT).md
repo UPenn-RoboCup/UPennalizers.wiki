@@ -133,7 +133,7 @@ __NOTE:__ Depending on the color classes you are using and the environment it ma
 
 ## Colortable Recommendations (2019 Onward)
 
-With the addition of sunlight to the field in 2018 as well as previous color changes, the vision module has moved away from handcrafted models and towards deep learning. Thus, the need for the Gaussian Mixture Model (GMM) to classify has diminished greatly and now is only used to distinguish between green and white (2019), mostly to detect field lines. However, it is still important to have high quality colortables, so below are some tips on how to make a high quality colortables.
+With the addition of sunlight to the field in 2018 as well as other prior color changes, the vision module has moved away from handcrafted models and towards deep learning. Thus, the need for the Gaussian Mixture Model (GMM) to classify has diminished greatly and now is only used to distinguish between green and white (2019), mostly to detect field lines. However, it is still important to have high quality colortables, so below are some tips on how to make a high quality colortables.
 
 The GMM is a semi-supervised method, it has close to zero-ability to reject False Negatives. As a result, you should avoid at all costs mislabeling more than a handful of pixels for the entire training process. It is FAR better to not label, than to include a mislabel so don't worry about missing a bunch of pixels in an image.
 
